@@ -1,0 +1,51 @@
+{
+  "nome": "vmf-titulo-vidro",
+  "duracao": 6,
+  "fps": 30,
+  "formatos": [[1920, 1080]],
+  "marca": "vmf",
+  "laco": true,
+  "fundo": {"tipo": "faixas", "angulo": 28, "quantidade": 14, "forca": 1.35, "tempo": 1},
+  "atras": [{"tipo": "linhas", "passo": 0.04, "angulo": -30, "cor": "rgba(255,255,255,.12)", "velocidade": 0.5}],
+  "vidros": [
+    {
+      "id": "titulo",
+      "passo": 0,
+      "preset": "Signature",
+      "texto": {"texto": "VIDRO", "x": 0.5, "y": 0.44, "tamanho": 0.36, "espaco": -0.01},
+      "entra": {"em": 0.3, "dur": 0.9, "tipo": "sobe", "dist": 0.3},
+      "sai": {"em": 5.3, "dur": 0.5, "tipo": "some"},
+      "chaves": {"params.strength": [[0.3, 420, "peso"], [1.6, 169]]},
+      "params": {"tintOpacity": 10, "intensity": 160, "rimLight": 40}
+    },
+    {
+      "id": "botao",
+      "passo": 0,
+      "preset": "Signature",
+      "params": {"tint": [0.91, 0.96, 0.42], "tintOpacity": 38},
+      "formas": [{"forma": "pilula", "x": 0.5, "y": 0.76, "l": 0.5, "a": 0.12}],
+      "entra": {"em": 1.2, "dur": 0.6, "tipo": "escala"},
+      "sai": {"em": 5.2, "dur": 0.45, "tipo": "escala"},
+      "porcima": [
+        {"tipo": "texto", "texto": "Peça o seu", "fonte": "texto", "peso": 700, "dx": -0.03, "tamanho": 0.042},
+        {"tipo": "icone", "nome": "seta", "dx": 0.17, "tamanho": 0.045}
+      ]
+    }
+  ],
+  "frente": [
+    {
+      "tipo": "legenda",
+      "texto": "de verdade, no seu site",
+      "destaque": ["verdade"],
+      "de": 1.7,
+      "ate": 5.1,
+      "y": 0.615,
+      "tamanho": 0.045,
+      "fonte": "texto",
+      "peso": 700
+    }
+  ],
+  "camera": {"chaves": {"zoom": [[0, 1.05, "suave"], [1.4, 1], [5.2, 1, "suave"], [6, 1.05]]}},
+  "acabamento": {"vinheta": 0.25, "grao": 0.012},
+  "som": {"cama": true, "auto": true, "efeitos": [{"em": 5.3, "tipo": "sopro", "dur": 0.6, "volume": 0.5}]}
+}

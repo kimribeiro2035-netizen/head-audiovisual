@@ -1,0 +1,142 @@
+{
+ "nome": "Lote 1 · criativo 3 · R02 Site no ar em minutos · sem a intro em pixel, pedido no Liquid Glass (A14 aprovado)",
+ "tema": "luna-vidro",
+ "formato": {
+  "largura": 1080,
+  "altura": 1920
+ },
+ "acento": "#C8E06A",
+ "ritmo_cenas": {
+  "troca": 0.42,
+  "passo": 1.15
+ },
+ "transicao": {
+  "tipo": "fade",
+  "dur": 0.35
+ },
+ "duracao_max": 35,
+ "blocos": [
+  {
+   "fase": "gancho, problema e virada (base aprovada)",
+   "motor": "retencao",
+   "plano": "luna-criativo-v01.json",
+   "de": 0,
+   "ate": 5.96
+  },
+  {
+   "fase": "o pedido: digitado no Liquid Glass, o time sai em pílulas (A14 v2, aprovado)",
+   "motor": "video",
+   "arquivo": "/mnt/project-files/knowledge/claude/motion-vmf/cenas-prontas/a14_prompt-vidro_r02-site.mp4",
+   "ini": 0.3,
+   "fim": 6.6,
+   "previa_tempos": [
+    0.8,
+    2.5,
+    4.5,
+    6.0
+   ]
+  },
+  {
+   "fase": "tela do app: o time monta ao vivo",
+   "motor": "montagem",
+   "plano": "luna_site_padaria_camera-calma.json",
+   "ini": 2.2,
+   "fim": 13.5,
+   "ritmo": {},
+   "moldura": {
+    "kicker": "O time da Luna",
+    "texto": "monta o site.",
+    "destaque": "site",
+    "topo": 220,
+    "tamanho": 112
+   },
+   "previa_tempos": [
+    0.5,
+    2.5,
+    5.0,
+    7.5,
+    10.0,
+    11.0
+   ]
+  },
+  {
+   "fase": "prova: cada agente faz a sua parte",
+   "motor": "cenas",
+   "cenas": [
+    {
+     "tipo": "painel",
+     "titulo": "Cada um faz a sua parte",
+     "subtitulo": "o time da Luna, ao mesmo tempo",
+     "espera": "na fila",
+     "pronto": "feito",
+     "itens": [
+      "Pipa · escreve o título",
+      "Bento · escreve o texto",
+      "Mia · monta o botão",
+      "Luna · revisa tudo"
+     ],
+     "revisao": "Antes de ir ao ar",
+     "revisao_sub": "você só aprova",
+     "checks": [
+      "Revisado",
+      "Aprovado por você"
+     ]
+    },
+    {
+     "tipo": "vitrine",
+     "titulo": "Site, CRM, anúncio e post.",
+     "sub": "A partir de um pedido.",
+     "cartas": [
+      {
+       "img": "a/cards/crm.jpg",
+       "rotulo": "CRM"
+      },
+      {
+       "img": "a/cards/site.jpg",
+       "rotulo": "Site"
+      },
+      {
+       "img": "a/cards/anuncio.jpg",
+       "rotulo": "Anúncio"
+      },
+      {
+       "img": "a/cards/post.jpg",
+       "rotulo": "Post"
+      },
+      {
+       "img": "a/cards/automacao.jpg",
+       "rotulo": "Automação"
+      }
+     ]
+    }
+   ],
+   "ritmo": {
+    "troca": 0.42,
+    "passo": 1.4
+   },
+   "previa_tempos": [
+    0.5,
+    1.6,
+    2.8,
+    3.6,
+    5.0,
+    6.5
+   ]
+  },
+  {
+   "fase": "CTA (base aprovada)",
+   "motor": "retencao",
+   "plano": "luna-criativo-v01.json",
+   "de": 5.96,
+   "ate": 7.43,
+   "previa_tempos": [
+    0.3,
+    1.2
+   ]
+  }
+ ],
+ "fonte_resolutiva": {
+  "arquivo": "/mnt/project-files/motor-resolutiva/resolutivas-luna_lista-viva.json",
+  "id": "R02"
+ }
+}

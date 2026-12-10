@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Luna · montagem da automação</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<div id="stage">
+  <div id="bg">
+    <div class="aurora"></div><div id="poeira"></div>
+    <div class="dots"></div>
+    <div class="glow g1"></div><div class="glow g2"></div>
+  </div>
+
+  <div id="cam"><div id="world">
+
+    <!-- pedido -->
+    <div class="lay3" id="promptL"><div id="prompt" class="glass">
+      <img src="a/cats/cat-9.png" alt="">
+      <div><small>Você pediu</small><b id="promptTxt"></b></div>
+    </div></div>
+
+    <!-- janela do navegador -->
+    <div id="winwrap">
+      <div id="win">
+        <div class="pagebg"></div><div class="papel"></div>
+        <div class="chrome lay" data-z="10">
+          <i></i><i></i><i></i>
+          <div class="url" id="url">localhost:5173 · resposta-na-hora</div>
+          <div class="live" id="live"><span></span>No ar</div>
+        </div>
+        <div class="sel" id="selWin"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Moldura 880 × 960</tag></div>
+        <div class="lay" data-z="70" id="h1L"><h1 id="h1"><span id="h1a"></span><span class="qw"><em id="h1b"></em><svg class="swoosh" viewBox="0 0 300 40" preserveAspectRatio="none"><path id="swooshP" pathLength="1" d="M6 28 C 60 20, 150 12, 294 16"/></svg></span><i class="caret" id="caret"></i>
+          <div class="sel" id="selH1"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Título</tag></div></h1></div>
+        <div class="lay" data-z="160" id="badgeL"><div id="badge"><div class="raysW"><svg class="raios" id="raios" viewBox="-500 -500 1000 1000"></svg></div><i>✓</i>Fluxo válido</div></div>
+        <div class="lay" data-z="60" id="wiresL"><svg id="wires" viewBox="0 0 880 960"><path class="w" id="w0" pathLength="1" d="M210 346 C210 390 440 380 440 420"/><path class="w" id="w1" pathLength="1" d="M440 516 C440 560 210 560 210 610"/><path class="w" id="w2" pathLength="1" d="M440 516 C440 560 670 560 670 610"/><path class="w" id="w3" pathLength="1" d="M210 706 C210 760 440 750 440 800"/><path class="w" id="w4" pathLength="1" d="M670 706 C670 760 440 750 440 800"/><circle id="pulse" r="11"/></svg></div>
+        <div class="lay" data-z="120" id="nodesL"><div class="node gat" id="n0" style="left:60px;top:250px"><span class="ni">📥</span><div><small>Gatilho</small><b>Lead novo no Instagram</b></div><span class="ok">✓</span><div class="sel"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Gatilho</tag></div></div><div class="node cond" id="n1" style="left:290px;top:420px"><span class="ni">❓</span><div><small>Condição</small><b>Pediu preço?</b></div><span class="ok">✓</span><span class="rw3"><svg class="anel" viewBox="0 0 220 130"><path id="anelP" pathLength="1" d="M150 14 C 100 2, 22 14, 12 60 C 4 102, 84 124, 150 112 C 206 100, 222 52, 186 26 C 160 8, 110 10, 78 18"/></svg><i class="cruz c1"></i><i class="cruz c2"></i><i class="cruz c3"></i></span><div class="sel"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Condição</tag></div></div><div class="node acao" id="n2" style="left:60px;top:610px"><span class="ni">💬</span><div><small>Sim</small><b>Mandar a tabela no WhatsApp</b></div><span class="ok">✓</span><div class="sel"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Sim</tag></div></div><div class="node acao" id="n3" style="left:520px;top:610px"><span class="ni">👋</span><div><small>Não</small><b>Responder com um oi</b></div><span class="ok">✓</span><div class="sel"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Não</tag></div></div><div class="node fim" id="n4" style="left:290px;top:800px"><span class="ni">🔔</span><div><small>Avisar</small><b>Avisar o time no canal</b></div><span class="ok">✓</span><div class="sel"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Avisar</tag></div></div></div>
+        <div class="lay" data-z="300" id="toastL"><div id="toast" class="glass"><i>✓</i><div><b>Tabela enviada</b><small>WhatsApp da Fê</small></div></div></div>
+        <div class="sweep" id="sweep"></div>
+      </div>
+    </div>
+
+    <!-- a Luna quer -->
+    <div class="lay3" id="askL"><div id="ask" class="glass">
+      <div class="ask-h"><img src="a/cats/cat-0.png" alt=""><small>A Luna quer</small></div>
+      <b>Ligar a automação</b>
+      <div class="ask-b"><span id="aprovar">Aprovar</span><span class="ghost">Ver antes</span></div>
+    </div></div>
+
+  </div></div>
+
+  <!-- fim -->
+  <div id="end">
+    <div class="halo"></div>
+    <div id="lock">
+      <div id="iconW"><div id="endIcon" class="gcard"><canvas id="gatoC" width="460" height="460"></canvas><i class="ledge"></i><i class="brilho"></i></div>
+        <svg class="anel" id="endAnel" viewBox="0 0 300 300"><path id="endAnelP" pathLength="1" d="M228 52 C 180 8, 64 14, 34 104 C 8 190, 92 282, 176 270 C 258 258, 300 168, 262 96 C 240 56, 196 36, 150 32"/></svg>
+        <i class="cruz e1"></i><i class="cruz e2"></i><i class="cruz e3"></i>
+      </div>
+      <div id="wordW"><span id="word">Luna</span></div>
+    </div>
+    <div id="endCta" class="glass"><b>Baixar grátis</b><span>lunathecat.com</span></div>
+  </div>
+
+  <div id="hud"></div>
+  <div id="agPill"><span class="dot"></span><span class="av"><img src="a/cats/cat-0.png"><img src="a/cats/cat-1.png"><img src="a/cats/cat-4.png"><img src="a/cats/cat-6.png"><img src="a/cats/cat-7.png"></span><span><b>5</b> gatos</span><span class="sep">·</span><span><b id="agN">0</b> / 34 camadas</span><span class="st" id="agSt"></span></div>
+  <div id="fx"><div id="leak"></div><div id="streak"></div><div class="grain" id="grain"></div><div class="vig"></div><div class="flash" id="flash"></div></div>
+</div>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vazamento de créditos · ranking</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: diagnóstico direto, um assunto por bloco
+   IDEA: ranking de vazamentos como um painel de canos com a vazão de cada um
+   PICTURE: barras horizontais grandes do ranking
+   COLOUR and TYPE: cobalto + cores fixas do Kim; Space Grotesk + Inter
+   LAYOUT: faixa de título, números, ranking, cortes, o que não deu para medir */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a0d18);--ink:light-dark(#111,#eef0f8);--mut:light-dark(#555,#a7adc4);--zone:light-dark(#eef2ff,#141a30);--line:light-dark(#d5dbef,#28304d);--co:#1240e0;--g:#14a44d;--y:#e0a400;--r:#e0352b;--b:#2f7de1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 12px}
+h1{font-size:clamp(26px,4.2vw,42px)}h2{font-size:22px}
+.top{background:var(--co);color:#fff;padding:22px max(5vw,16px)}.top p{margin:4px 0 0;opacity:.9}
+.band{padding:clamp(20px,3.2vw,40px) max(5vw,16px);max-width:1240px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.card b.big{font:600 30px/1 "Space Grotesk",sans-serif;display:block;margin:6px 0}
+.row{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;margin:12px 0;align-items:start}
+.n{font:600 22px/1 "Space Grotesk";color:var(--mut)}
+.bar{height:22px;border-radius:6px;margin:4px 0 2px}
+.r{background:var(--r)}.y{background:var(--y)}.g{background:var(--g)}.b{background:var(--b)}
+.note{font-size:14px;color:var(--mut);margin:2px 0}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:13px;color:var(--mut)}
+.ask{border:2px solid var(--r);border-radius:12px;padding:14px 16px}
+ul{margin:6px 0;padding-left:20px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<div class="top"><h1>O vazamento está nas conversas do Claude, não nos agentes do Luna</h1><p>Créditos · segunda 07/12/2026, 16h10 (Brasília) · semana com 41% livre</p></div>
+
+<div class="band grid">
+<div class="card">🔴 Cota da semana<b class="big">59% usada</b>Medidor do próprio Luna: "41% livre na semana".</div>
+<div class="card">🔵 Luna desde sábado<b class="big">~US$ 180</b>Domingo ~140M tokens + hoje 30,7M (US$ 30, 382 turnos). Preço de API, não cobrança.</div>
+<div class="card">🟢 Luna já cortado<b class="big">101 agentes</b>No Sonnet 5.5 desde sábado. Fora da prioridade, quase não gastam.</div>
+<div class="card">🔴 Conversas do Claude<b class="big">Opus 5.5</b>Todas as conversas do projeto usam o modelo mais forte, com históricos enormes.</div>
+</div>
+
+<div class="band">
+<h2>🚰 Ranking do vazamento (estimado)</h2>
+<div class="row"><span class="n">1</span><div><b>Conversas longas do Claude, em Opus, acordando sozinhas</b><div class="bar r" style="width:100%"></div><p class="note">Cada vez que uma conversa acorda (lembrete, mensagem de outra conversa, rodada), ela relê o histórico inteiro, com todos os prints do Mac. Hoje estão ativas: posts, destravar Gestora, som do motor, Squad, coordenador e esta. A conversa da Luna de sábado ficou 10 h acordando a cada ~25 min.</p></div></div>
+<div class="row"><span class="n">2</span><div><b>Prints do Mac (controle do computador)</b><div class="bar r" style="width:70%"></div><p class="note">Cada print do Luna vira imagem grande que fica no histórico e é relida em todo passo seguinte. As conversas de posts e de destravar a Gestora trabalham assim o tempo todo.</p></div></div>
+<div class="row"><span class="n">3</span><div><b>Time da Agência Luna (prioridade)</b><div class="bar y" style="width:35%"></div><p class="note">Luna Gestora 106,9M e Motion 78,8M nos 7 dias, +10,8M e +10,5M desde sábado. A Gestora está em Opus 5.5 · Alto, o Motion em Fable 5.2.</p></div></div>
+<div class="row"><span class="n">4</span><div><b>Repasses entre conversas</b><div class="bar y" style="width:25%"></div><p class="note">Cada mensagem entre conversas acorda as duas. Uma ida e volta custa duas releituras inteiras.</p></div></div>
+<div class="row"><span class="n">5</span><div><b>Rotinas agendadas</b><div class="bar g" style="width:10%"></div><p class="note">Central 6× por dia, ADS Radar 1× por dia, já em Sonnet 5.5. As outras estão pausadas.</p></div></div>
+</div>
+
+<div class="band">
+<h2>✂️ Cortes recomendados</h2>
+<table class="stack"><thead><tr><th>Corte</th><th>Quanto economiza</th><th>Quem faz</th></tr></thead><tbody>
+<tr><td>Conversas do projeto passam para Sonnet 5.5; Opus só no coordenador e no CIO de motion</td><td>🔴 o maior</td><td>Kim, nas configurações do projeto (não consigo trocar daqui)</td></tr>
+<tr><td>Regra nas conversas: lembrete no mínimo a cada 60 min, nunca a cada 25</td><td>🔴 alto</td><td>Claude, com o sim do Kim</td></tr>
+<tr><td>Regra: prints do Mac em tamanho reduzido; ler arquivo em vez de print sempre que der</td><td>🟡 médio</td><td>Claude, com o sim do Kim</td></tr>
+<tr><td>Conversa longa encerra e continua numa nova com um resumo curto</td><td>🟡 médio</td><td>Claude, com o sim do Kim</td></tr>
+<tr><td>Luna Gestora: Opus 5.5 · Alto → Opus 5.5 · Médio</td><td>🟡 médio</td><td>Claude, com o sim do Kim</td></tr>
+<tr><td>Não mexer: posts de hoje, som do motor, Motion no Fable</td><td>—</td><td>fica como está</td></tr>
+</tbody></table>
+</div>
+
+<div class="band">
+<h2>🔵 O que não deu para medir</h2>
+<ul>
+<li>Gasto de cada conversa do Claude: o Claude não mostra por conversa, só o total. O ranking 1, 2 e 4 é estimativa pelo modelo, tamanho do histórico e quantas vezes cada uma acordou.</li>
+<li>O dia exato do reset da cota.</li>
+<li>Uso do Remote Control no Mac (ADS Radar abre um por dia): não aparece no Luna.</li>
+</ul>
+</div>
+</body></html>

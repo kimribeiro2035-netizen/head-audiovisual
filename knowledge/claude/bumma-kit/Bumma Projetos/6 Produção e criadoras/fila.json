@@ -1,0 +1,41 @@
+{
+  "atualizado": "2026-12-05",
+  "itens": [
+    {
+      "id": "BUM-V01",
+      "tarefa": "Pauta da Karine: 1 meio período por semana, roteiros do mês, lista de takes, figurino, luz",
+      "donos": "Videomaker",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-V02",
+      "tarefa": "Decupagem dos 34 brutos (C1292 a C1325): conteúdo, tempo, uso, frames de capa",
+      "donos": "Videomaker",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-V03",
+      "tarefa": "Programa de criadoras: perfil, 8 a 12 nomes, roteiro, cupom, regras de publi (G2)",
+      "donos": "Criadoras e Comunidade",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-V04",
+      "tarefa": "Roteiro de captação dos splashes, do Gel e do Clareador (textura, spray contra a luz, gotas)",
+      "donos": "Videomaker",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-V05",
+      "tarefa": "Lapela escondida e checklist de gravação",
+      "donos": "Videomaker",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-V06",
+      "tarefa": "3D final dos 5 frascos quando chegarem arte aberta e medidas",
+      "donos": "Motion",
+      "status": "pauta"
+    }
+  ]
+}

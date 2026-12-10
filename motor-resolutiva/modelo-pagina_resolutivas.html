@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resolutivas da Luna · lista viva</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;700;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: direto, visual, um assunto por bloco (Kim lê por imagem)
+   IDEA: um quadro de produção de estúdio: fases como trilho, cada resolutiva um cartão de cena
+   PICTURE: trilho das 4 fases com lotes e critério; cartão antes → depois
+   COLOUR/TYPE: fundo grafite do Motor Resolutiva, lima de destaque; 🟢🟡🔴🔵 fixos; Inter Tight + Inter
+   LAYOUT: trilho no topo, fábrica, filtros, grade de cartões, fontes */
+:root{color-scheme:dark;--bg:#0E0F0C;--card:#17180F;--card2:#1E2016;--line:#2C2E23;--ink:#F2F2EA;--mut:#A6A799;--lima:#C8E06A;--ok:#6FD08A;--and:#F2C14E;--kim:#F26B5B;--info:#7DB8F2}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;margin:0;letter-spacing:-.02em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 max(4vw,16px)}
+header{padding:44px 0 18px}
+h1{font-size:clamp(32px,5.4vw,52px);line-height:1.05;text-wrap:balance}
+.sub{color:var(--mut);font-size:18px;margin:10px 0 0;max-width:62ch}
+.kpis{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 16px}
+.kpi b{font:800 26px "Inter Tight";display:block;line-height:1.1}
+.kpi span{color:var(--mut);font-size:13px}
+section{padding:30px 0;border-top:1px solid var(--line)}
+h2{font-size:24px;margin-bottom:6px;display:flex;gap:10px;align-items:center}
+.lead{color:var(--mut);margin:0 0 18px}
+.dot{width:12px;height:12px;border-radius:50%;display:inline-block;flex:none}
+/* trilho */
+.rail{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;position:relative}
+.rail:before{content:"";position:absolute;left:4%;right:4%;top:27px;height:4px;background:linear-gradient(90deg,var(--lima),var(--and) 40%,var(--line) 70%);border-radius:2px}
+.st{position:relative;padding-top:56px}
+.st .num{position:absolute;top:6px;left:0;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:800 20px "Inter Tight";color:#14150F;border:4px solid var(--bg)}
+.st .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+.st h3{font-size:18px;margin-bottom:4px}
+.st .lote{font:800 15px "Inter Tight";color:var(--lima)}
+.st .kits{color:var(--mut);font-size:14px;margin:6px 0 10px}
+.st ul{margin:0;padding:0;list-style:none;font-size:14px}
+.st li{padding:5px 0 5px 24px;position:relative;border-top:1px dashed var(--line)}
+.st li:before{content:"→";position:absolute;left:4px;color:var(--lima);font-weight:800}
+.st .gate{font-size:12px;color:var(--mut);margin:10px 0 2px;font-weight:600}
+@media(max-width:900px){.rail{grid-template-columns:1fr 1fr}.rail:before{display:none}}
+@media(max-width:560px){.rail{grid-template-columns:1fr}}
+/* bolha e níveis */
+.terr{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.tr{border-radius:18px;padding:18px;border:1px solid var(--line);background:var(--card)}
+.tr h3{font-size:19px;margin-bottom:2px}.tr .q{color:var(--mut);font-size:14px;margin-bottom:10px}
+.tr ul{margin:0 0 10px;padding-left:18px;font-size:15px}.tr .rg{font-size:14px;font-weight:600}
+.tr.lotado{border-color:#F26B5B77;background:#F26B5B10}.tr.disputado{border-color:#F2C14E77;background:#F2C14E0d}.tr.livre{border:2px solid var(--lima);background:#C8E06A10}
+.lv{display:grid;gap:10px;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end}
+.lv div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;font-size:14px}
+.lv b{display:block;font:800 18px "Inter Tight";color:var(--lima)}
+@media(max-width:700px){.lv{grid-template-columns:1fr 1fr}}
+.chain{display:flex;flex-wrap:wrap;gap:4px;align-items:center;font-size:13px}
+.chain span{background:var(--card2);border:1px solid var(--line);border-radius:8px;padding:3px 8px}
+.chain i{font-style:normal;color:var(--lima);font-weight:800}
+.ped{font:italic 600 16px Inter;color:var(--lima)}
+.note{font-size:13px;background:#7DB8F214;border:1px dashed var(--info);border-radius:10px;padding:6px 10px}
+.bz{font-size:12px;font-weight:700;border-radius:20px;padding:3px 9px}
+.bz.livre{background:#C8E06A;color:#14150F}.bz.disputado{background:#F2C14E;color:#14150F}.bz.lotado{background:#F26B5B;color:#14150F}
+/* fábrica */
+.fab{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;align-items:stretch}
+.fb{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;position:relative}
+.fb h3{font-size:16px;margin-bottom:6px}
+.fb p{margin:0;color:var(--mut);font-size:14px}
+.fb .tags{display:flex;flex-wrap:wrap;gap:5px}
+.fb .tags i{font-style:normal;font-size:12px;background:var(--card2);border:1px solid var(--line);border-radius:20px;padding:2px 8px}
+.fb.end{border:2px solid var(--lima)}
+.fb:not(:last-child):after{content:"→";position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--lima);font:800 20px "Inter Tight";z-index:1}
+@media(max-width:900px){.fab{grid-template-columns:1fr 1fr}.fb:after{display:none}}
+@media(max-width:560px){.fab{grid-template-columns:1fr}}
+/* filtros */
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.bar button{font:600 15px Inter;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:30px;padding:10px 16px;min-height:44px;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--lima);color:#14150F;border-color:var(--lima)}
+.bar button:focus-visible,.bar input:focus-visible{outline:3px solid var(--info);outline-offset:2px}
+.bar input{flex:1 1 220px;font:16px Inter;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:30px;padding:10px 16px;min-height:44px}
+/* cartões */
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))}
+.c{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.c.top{border:2px solid var(--lima)}
+.hd{display:flex;gap:12px;align-items:flex-start}
+.rk{font:800 28px/1 "Inter Tight";color:var(--lima);min-width:44px}
+.hd h3{font-size:20px;line-height:1.15}
+.ni{color:var(--mut);font-size:14px;margin-top:3px}
+.ab{display:grid;grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr);gap:6px;align-items:stretch}
+.ab div{border-radius:12px;padding:10px;font-size:14.5px}
+.ab .a{background:#F26B5B1A;border:1px solid #F26B5B55}
+.ab .d{background:#6FD08A1A;border:1px solid #6FD08A55}
+.ab b{display:block;font-size:12px;margin-bottom:3px}
+.ab .a b{color:var(--kim)}.ab .d b{color:var(--ok)}
+.ab .ar{display:grid;place-items:center;color:var(--lima);font:800 22px "Inter Tight";padding:0}
+@media(max-width:420px){.ab{grid-template-columns:1fr}.ab .ar{transform:rotate(90deg);height:20px}}
+.why{font-size:14.5px}
+.why a{color:var(--info)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;background:var(--card2);border:1px solid var(--line);border-radius:20px;padding:4px 10px}
+.score{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--mut)}
+.meter{flex:1;height:8px;background:var(--card2);border-radius:4px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--lima);border-radius:4px}
+.score b{color:var(--ink);font:800 16px "Inter Tight"}
+.stt{font-size:13px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.warn{font-size:13px;background:#F26B5B14;border:1px dashed var(--kim);border-radius:10px;padding:6px 10px}
+.empty{color:var(--mut);padding:30px 0}
+/* legenda e fontes */
+.leg{display:flex;flex-wrap:wrap;gap:16px;font-size:14px;color:var(--mut)}
+.leg span{display:flex;gap:6px;align-items:center}
+.src{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.src li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:14.5px}
+.src b{color:var(--lima);margin-right:6px}
+.src a{color:var(--info);overflow-wrap:anywhere}
+.src small{color:var(--mut);display:block}
+.how{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+footer{color:var(--mut);font-size:13px;padding:26px 0 50px;border-top:1px solid var(--line)}
+code{background:var(--card2);padding:1px 6px;border-radius:6px;font-size:13px;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:no-preference){.c{animation:in .35s ease both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>Resolutivas da Luna: uma dor, uma solução, um vídeo</h1>
+<p class="sub">A lista viva do Motor Resolutiva, refeita com o estudo da bolha. Primeiro vem o que só a Luna mostra: o time inteiro trabalhando, aprendendo, operando e decidindo. Cada cartão é um vídeo de 15 s.</p>
+<div class="kpis" id="kpis"></div>
+</header>
+
+<section>
+<h2><i class="dot" style="background:var(--info)"></i>A bolha da Luna: onde ela ganha</h2>
+<p class="lead">Quem fala com o mesmo público hoje, e o espaço que ninguém ocupa.</p>
+<div class="terr" id="terr"></div>
+</section>
+
+<section>
+<h2><i class="dot" style="background:var(--info)"></i>Os 4 níveis de resolutiva</h2>
+<p class="lead">A versão anterior ficou no nível 1 e 2. Agora a fila começa no 3 e no 4.</p>
+<div class="lv" id="lv"></div>
+</section>
+
+<section>
+<h2><i class="dot" style="background:var(--info)"></i>As fases de produção</h2>
+<p class="lead">A produção não é infinita: ela anda em lotes. Uma fase só abre quando o critério da anterior foi cumprido.</p>
+<div class="rail" id="rail"></div>
+</section>
+
+<section>
+<h2><i class="dot" style="background:var(--info)"></i>Como a lista nunca acaba</h2>
+<p class="lead">Uma fórmula gera resolutivas novas. Um filtro deixa passar só as que convencem. A nota decide a fila.</p>
+<div class="fab" id="fab"></div>
+</section>
+
+<section>
+<h2><i class="dot" style="background:var(--lima)"></i>As resolutivas</h2>
+<div class="leg" style="margin-bottom:14px">
+<span><i class="dot" style="background:var(--ok)"></i>pronto</span>
+<span><i class="dot" style="background:var(--and)"></i>em andamento</span>
+<span><i class="dot" style="background:var(--kim)"></i>precisa do Kim</span>
+<span><i class="dot" style="background:var(--info)"></i>na fila</span>
+</div>
+<div class="bar" id="bar"></div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section>
+<h2><i class="dot" style="background:var(--info)"></i>Como a nota é feita</h2>
+<div class="how">
+<div class="c"><h3>Dor ×2</h3><p class="why">Quanto dinheiro ou tempo o dono perde. Pesa em dobro.</p></div>
+<div class="c"><h3>Clareza em 1 s</h3><p class="why">O lead entende a cena sem ler nada?</p></div>
+<div class="c"><h3>Prova ao vivo</h3><p class="why">Dá para ver a Luna fazendo na tela?</p></div>
+<div class="c"><h3>Pronto no motor</h3><p class="why">5 = o kit já existe. 2 = precisa de tela nova.</p></div>
+<div class="c"><h3>Profundidade ×2</h3><p class="why">1 = uma tarefa. 5 = a empresa inteira rodando.</p></div>
+<div class="c"><h3>Espaço livre ×2</h3><p class="why">1 = todo concorrente fala disso. 5 = só a Luna mostra.</p></div>
+</div>
+<p class="lead" style="margin-top:14px">Máximo 45. É a nota do Claude a partir das fontes. Depois do primeiro lote, os números reais dos vídeos (retenção e cliques) substituem a nota.</p>
+</section>
+
+<section>
+<h2><i class="dot" style="background:var(--info)"></i>Fontes da pesquisa</h2>
+<ul class="src" id="src"></ul>
+</section>
+
+<footer>Lista viva em <code>motor-resolutiva/resolutivas-luna_lista-viva.json</code> (arquivos do projeto). Toda resolutiva nova entra lá e esta página é republicada. Pesquisa de 05/12/2026.</footer>
+</div>
+<script>
+{
+const D=__DATA__;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const R=D.resolutivas.map(r=>({...r,nota:r.D*2+r.X*2+r.B*2+r.C+r.P+r.M})).sort((a,b)=>a.fase-b.fase||b.nota-a.nota);
+const byNota=[...R].sort((a,b)=>b.nota-a.nota);
+byNota.forEach((r,i)=>r.rank=i+1);
+const col=['','#C8E06A','#F2C14E','#7DB8F2','#B79CFF','#6E7064'];
+const BZ={livre:'Só a Luna',disputado:'Disputado',lotado:'Lotado'};
+document.getElementById('terr').innerHTML=['lotado','disputado','livre'].map(k=>{const b=D.bolha[k];return `<div class="tr ${k}"><h3>${esc(b.titulo)}</h3><div class="q">${esc(b.quem)}</div><ul>${b.o_que.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><div class="rg">${esc(b.regra)}</div></div>`}).join('');
+document.getElementById('lv').innerHTML=Object.entries(D.niveis).map(([k,v])=>`<div style="padding-top:${10+k*12}px"><b>Nível ${k}</b>${esc(v)} · ${R.filter(r=>r.nivel==k).length}</div>`).join('');
+document.getElementById('kpis').innerHTML=[[R.length,'resolutivas'],[R.filter(r=>r.nivel>=3).length,'de nível 3 e 4'],[R.filter(r=>r.bolha==='livre').length,'no espaço livre'],['1/semana','novas entram']].map(k=>`<div class="kpi"><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('');
+document.getElementById('rail').innerHTML=D.fases.map(f=>{const n=R.filter(r=>r.fase===f.n).length;return `<div class="st"><span class="num" style="background:${col[f.n]}">${f.n}</span><div class="box"><h3>${esc(f.nome.split('·')[1]||f.nome)}</h3><div class="lote">${n} ${f.n===5?'pílulas':'vídeos'}</div><div class="kits">Kits: ${esc(f.kits)}</div><div class="gate">Passa para a próxima quando:</div><ul>${f.passa_quando.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div></div>`}).join('');
+const F=D.fabrica;
+document.getElementById('fab').innerHTML=[
+['Nicho',`<div class="tags">${F.nichos.map(x=>`<i>${esc(x)}</i>`).join('')}</div>`],
+['Momento da dor',`<div class="tags">${F.momentos.map(x=>`<i>${esc(x)}</i>`).join('')}</div>`],
+['Canal',`<div class="tags">${F.canais.map(x=>`<i>${esc(x)}</i>`).join('')}</div>`],
+['Filtro',`<p>${F.filtro.map(esc).join('<br>')}</p>`],
+['Fila',`<p>Entra no lote da próxima fase pela nota. Alimentada toda semana por:</p><div class="tags" style="margin-top:6px">${F.fontes_vivas.map(x=>`<i>${esc(x)}</i>`).join('')}</div>`]
+].map((b,i)=>`<div class="fb${i===4?' end':''}"><h3>${b[0]}</h3>${b[1]}</div>`).join('');
+let fase=0,q='';
+const bar=document.getElementById('bar');
+bar.innerHTML=`<button data-f="0" aria-pressed="true">Todas</button>${D.fases.map(f=>`<button data-f="${f.n}" aria-pressed="false">${f.n===5?'Pílulas':'Fase '+f.n}</button>`).join('')}<button data-f="-1" aria-pressed="false">Por nota</button><input id="q" type="search" placeholder="Buscar nicho ou dor" aria-label="Buscar">`;
+const st=r=>{if(r.confirmar)return['var(--kim)','Kim confirma se a Luna já faz'];if(r.status==='em produção')return['var(--and)','Em produção · 1º vídeo'];if(/aprovado|pronto/.test(r.status))return['var(--ok)',r.status==='anúncio aprovado'?'Kit pronto · anúncio aprovado':'Kit pronto'];return['var(--info)',r.fase===5?'Pílula (6 a 8 s)':'Na fila da fase '+r.fase]};
+const card=r=>{const s=st(r);return `<article class="c${r.rank<=3?' top':''}"><div class="hd"><span class="rk">#${r.rank}</span><div><h3>${esc(r.titulo)}</h3><div class="ni">${esc(r.nicho)}</div></div></div>
+${r.pedido?`<div class="ped">${esc(r.pedido)}</div>`:''}
+<div class="ab"><div class="a"><b>Antes</b>${esc(r.antes)}</div><div class="ar">→</div><div class="d"><b>Depois</b>${esc(r.depois)}</div></div>
+${r.cadeia?`<div class="chain">${r.cadeia.map(x=>`<span>${esc(x)}</span>`).join('<i>→</i>')}</div>`:''}
+<div class="why"><b>Convence porque:</b> ${esc(r.convence)} ${r.fontes.filter(k=>k!=='K').map(k=>D.fontes[k].u?`<a href="${esc(D.fontes[k].u)}" title="${esc(D.fontes[k].t)}">[${k}]</a>`:'').join(' ')}</div>
+<div class="chips"><span class="chip">🎬 ${esc(r.motor)}</span><span class="chip">🎯 ${esc(r.cena_chave)}</span><span class="chip">Nível ${r.nivel}</span><span class="bz ${r.bolha}">${BZ[r.bolha]}</span></div>
+<div class="score">Impacto <span class="meter"><i style="width:${r.nota/25*100}%"></i></span><b>${r.nota}</b>/45</div>
+<div class="stt"><i class="dot" style="background:${s[0]}"></i>${esc(s[1])}</div>
+${r.condicao?`<div class="note">${esc(r.condicao)}</div>`:''}${r.recado_bolha?`<div class="note">${esc(r.recado_bolha)}</div>`:''}${r.confirmar?'<div class="warn">Precisa de integração ainda não confirmada no app. Não vira vídeo antes do sim do Kim.</div>':''}</article>`};
+const draw=()=>{let L=fase===-1?byNota:R.filter(r=>!fase||r.fase===fase);if(q)L=L.filter(r=>(r.titulo+r.nicho+r.antes+r.depois).toLowerCase().includes(q));document.getElementById('grid').innerHTML=L.length?L.map(card).join(''):'<p class="empty">Nada encontrado com essa busca.</p>'};
+bar.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;fase=+b.dataset.f;bar.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()});
+document.getElementById('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();draw()});
+document.getElementById('src').innerHTML=Object.entries(D.fontes).map(([k,s])=>`<li><b>${k}</b>${esc(s.t)}<small>${esc(s.f)}${s.u?` · <a href="${esc(s.u)}">abrir</a>`:''}</small></li>`).join('');
+draw();
+}
+</script>
+</body>
+</html>

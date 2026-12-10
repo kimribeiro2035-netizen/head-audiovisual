@@ -1,0 +1,20 @@
+{
+ "resolutiva": {
+  "id": "R01",
+  "titulo": "Lead respondido na hora",
+  "antes": "Mensagem às 21h37: \"ainda tem horário?\". Ninguém responde. O cliente fecha com o concorrente.",
+  "depois": "A Luna responde em 3 s, tira a dúvida, qualifica e marca o horário.",
+  "cena_chave": "Relógio 21h37 → resposta em 3 s",
+  "cadeia": [
+   "Mensagem chega 21h37",
+   "Responde em 3 s",
+   "Qualifica",
+   "Marca horário",
+   "Avisa o dono"
+  ],
+  "recado_bolha": "Território lotado (Squad e RD falam disso). No vídeo, mostre o TIME passando o lead de mão em mão (atende → qualifica → agenda → avisa o dono), não um chatbot sozinho."
+ },
+ "avisos": [],
+ "lufs": -14.2,
+ "duracao": 25.3
+}

@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Central do Luna · 3 layouts navegáveis</title>
+<meta name="claude:search" content="Central do Luna, prévia navegável dos 3 layouts A Fluxo, B Vidro aéreo, C Campo lima, com Com você, Fila, Explorar, Ao vivo e Tudo">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:'Inter Tight',system-ui,sans-serif;color:var(--tx);background:var(--bg);transition:background .5s,color .3s;overflow:hidden}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+
+/* ---------- temas ---------- */
+body.A{--bg:#0b1410;--bg2:radial-gradient(1200px 700px at 70% -10%,#18392b 0%,#0b1410 60%);--pn:#101d17;--pn2:#14251d;--ln:#244334;--tx:#e6f2ea;--mu:#86a596;--ac:#4ade80;--ac2:#22c55e;--red:#f43f5e;--yel:#facc15;--blu:#60a5fa;--r:14px;--glass:none}
+body.B{--bg:#5d8fc4;--bg2:linear-gradient(160deg,#9cc4e8 0%,#5d8fc4 45%,#2d4d7a 100%);--pn:rgba(255,255,255,.16);--pn2:rgba(255,255,255,.24);--ln:rgba(255,255,255,.35);--tx:#fff;--mu:rgba(255,255,255,.78);--ac:#fff;--ac2:#dbeafe;--red:#ff5a7a;--yel:#ffd54a;--blu:#bfe0ff;--r:22px;--glass:blur(18px) saturate(1.4)}
+body.C{--bg:#2f4a1f;--bg2:linear-gradient(170deg,#6f8f45 0%,#3d5c27 40%,#1f3315 100%);--pn:rgba(20,32,12,.55);--pn2:rgba(255,255,255,.12);--ln:rgba(200,224,106,.35);--tx:#f6fbe9;--mu:#c9d9a8;--ac:#c8e06a;--ac2:#b5cf52;--red:#ff6b6b;--yel:#ffd43b;--blu:#9fd3ff;--r:20px;--glass:blur(14px)}
+
+.app{position:fixed;inset:0;display:grid;grid-template-columns:232px 1fr;background:var(--bg2)}
+/* troca de layout */
+.switch{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:60;display:flex;gap:4px;padding:4px;border-radius:999px;background:rgba(0,0,0,.55);backdrop-filter:blur(10px);box-shadow:0 6px 24px rgba(0,0,0,.35)}
+.switch button{padding:8px 14px;border-radius:999px;color:#fff;font-weight:600;font-size:13px;white-space:nowrap}
+.switch button.on{background:#fff;color:#111}
+.switch .lb{color:#bbb;font-size:12px;padding:8px 6px 8px 10px}
+
+/* barra lateral */
+.side{padding:66px 14px 18px;display:flex;flex-direction:column;gap:4px;border-right:1px solid var(--ln);background:var(--pn);backdrop-filter:var(--glass)}
+body.B .side{margin:14px 0 14px 14px;border-radius:26px;border:1px solid var(--ln)}
+body.C .side{margin:14px 0 14px 14px;border-radius:24px;border:1px solid var(--ln)}
+.brand{display:flex;align-items:center;gap:10px;margin:0 6px 16px;font-weight:800;font-size:17px}
+.brand i{width:30px;height:30px;border-radius:9px;background:var(--ac);display:grid;place-items:center;color:#10200a;font-style:normal;font-size:16px}
+.nav{display:flex;align-items:center;gap:10px;padding:11px 12px;border-radius:12px;font-weight:600;font-size:14.5px;color:var(--mu);text-align:left}
+.nav:hover{background:var(--pn2);color:var(--tx)}
+.nav.on{background:var(--pn2);color:var(--tx);box-shadow:inset 3px 0 0 var(--ac)}
+body.C .nav.on{background:var(--ac);color:#1b2a0c;box-shadow:none}
+.nav .ct{margin-left:auto;font-size:12px;padding:2px 8px;border-radius:99px;background:rgba(255,255,255,.12)}
+.nav .ct.r{background:var(--red);color:#fff}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 var(--red);animation:pulse 1.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,80,100,.7);opacity:1}70%{box-shadow:0 0 0 9px rgba(255,80,100,0);opacity:.55}100%{opacity:1}}
+.side .foot{margin-top:auto;font-size:12px;color:var(--mu);padding:10px;border-radius:12px;background:var(--pn2);line-height:1.45}
+
+/* área principal */
+.main{overflow:auto;padding:66px 28px 40px}
+.hd{display:flex;align-items:flex-end;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.hd h1{font-size:30px;font-weight:800;letter-spacing:-.02em}
+.hd p{color:var(--mu);font-size:14px}
+.hd .sp{flex:1}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:99px;background:var(--pn2);border:1px solid var(--ln)}
+.card{background:var(--pn);border:1px solid var(--ln);border-radius:var(--r);backdrop-filter:var(--glass)}
+
+/* faixa de números */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:18px}
+.kpi{padding:16px 18px;cursor:pointer;transition:transform .2s}
+.kpi:hover{transform:translateY(-2px)}
+.kpi b{display:block;font-size:34px;font-weight:800;letter-spacing:-.03em}
+body.B .kpi b{font-size:46px}
+.kpi span{font-size:13px;color:var(--mu);font-weight:600}
+.kpi.r b{color:var(--red)} .kpi.y b{color:var(--yel)} .kpi.g b{color:var(--ac)}
+body.A .kpis{display:none}
+
+/* A · mapa de nós */
+.flow{display:none;position:relative;height:250px;margin-bottom:18px}
+body.A .flow{display:block}
+.flow svg{position:absolute;inset:0;width:100%;height:100%}
+.node{position:absolute;transform:translate(-50%,-50%);padding:12px 16px;border-radius:14px;background:var(--pn2);border:1px solid var(--ln);font-weight:700;font-size:14px;text-align:center;cursor:pointer;min-width:120px}
+.node small{display:block;font-weight:500;color:var(--mu);font-size:12px}
+.node.r{border-color:var(--red);box-shadow:0 0 0 4px rgba(244,63,94,.15),0 0 32px rgba(244,63,94,.25)}
+.node.r b{color:var(--red);font-size:26px}
+.node b{font-size:22px;display:block}
+
+/* listas */
+.grid2{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.item{padding:16px 18px;display:flex;flex-direction:column;gap:10px}
+.item .top{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--mu);font-weight:600}
+.item h3{font-size:16.5px;line-height:1.3}
+.item p{font-size:13.5px;color:var(--mu);line-height:1.45}
+.tag{font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:99px}
+.t-r{background:rgba(255,90,110,.18);color:var(--red)} .t-y{background:rgba(250,204,21,.18);color:var(--yel)} .t-g{background:rgba(74,222,128,.16);color:var(--ac)} .t-b{background:rgba(96,165,250,.18);color:var(--blu)}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.btn{padding:9px 14px;border-radius:11px;font-weight:700;font-size:13.5px;background:var(--pn2);border:1px solid var(--ln)}
+.btn.p{background:var(--ac);color:#10200a;border-color:transparent}
+body.B .btn.p{color:#1d3d66}
+.btn.done{opacity:.5;pointer-events:none}
+.ok{font-size:13px;font-weight:700;color:var(--ac)}
+.mat{display:flex;gap:10px;align-items:center;padding:8px;border-radius:12px;background:rgba(0,0,0,.18);font-size:13px}
+.mat .th{width:46px;height:46px;border-radius:9px;background:linear-gradient(135deg,var(--ac),var(--blu));flex:none;display:grid;place-items:center;font-size:18px;color:#10200a}
+
+/* fila */
+.fila{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.pc{overflow:hidden;cursor:pointer}
+.pc .fr{display:grid;place-items:center;background:linear-gradient(135deg,rgba(255,255,255,.08),rgba(0,0,0,.25));position:relative}
+.pc .fr span{font-size:12px;font-weight:700;background:rgba(0,0,0,.45);color:#fff;padding:3px 8px;border-radius:99px}
+.pc .fr .pl{position:absolute;font-size:26px;color:#fff;opacity:.85}
+.pc .tx{padding:10px 12px;font-size:12.5px;line-height:1.35}
+.pc .tx b{display:block;font-size:13.5px;margin-bottom:3px}
+.pc .tx em{font-style:normal;color:var(--mu)}
+
+/* explorar */
+.exp{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:980px}
+.exp .tile{position:relative;overflow:hidden;cursor:pointer;aspect-ratio:4/5;border-radius:6px;background:#000}
+.exp .tile.tall{grid-row:span 2;aspect-ratio:auto}
+.exp .tile img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.exp .tile:hover img{transform:scale(1.04)}
+.badge{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.6);color:#fff;font-size:12px;font-weight:700;padding:4px 8px;border-radius:8px;display:flex;gap:5px;align-items:center}
+.badge.l{left:8px;right:auto}
+.bg-r{background:var(--red)} .bg-g{background:#16a34a}
+body.C .exp{gap:10px} body.C .exp .tile{border-radius:16px}
+body.B .exp .tile{border-radius:18px}
+
+/* ao vivo */
+.live{display:grid;grid-template-columns:1.4fr 1fr;gap:14px}
+.feed{padding:6px 0}
+.ev{display:flex;gap:12px;padding:12px 18px;border-bottom:1px solid var(--ln);align-items:flex-start;animation:in .5s}
+@keyframes in{from{opacity:0;transform:translateY(-6px)}}
+.ev .av{width:34px;height:34px;border-radius:50%;flex:none;display:grid;place-items:center;font-weight:800;font-size:13px;color:#10200a;background:var(--ac)}
+.ev .bd{flex:1;font-size:13.5px;line-height:1.4}
+.ev .bd b{display:block}
+.ev .bd em{font-style:normal;color:var(--mu);font-size:12px}
+.bar{height:6px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--ac);border-radius:9px;transition:width 1s}
+
+/* tudo */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;align-items:start}
+.col h2{font-size:15px;padding:14px 16px;display:flex;gap:8px;align-items:center;border-bottom:1px solid var(--ln)}
+.row{padding:11px 16px;border-bottom:1px solid var(--ln);font-size:13px;line-height:1.4}
+.row em{display:block;font-style:normal;color:var(--mu);font-size:11.5px;margin-bottom:2px;font-weight:600}
+
+/* C · cartão flutuante */
+.float{display:none;position:fixed;right:22px;bottom:22px;width:310px;padding:16px;z-index:40;box-shadow:0 18px 50px rgba(0,0,0,.4)}
+body.C .float,body.B .float{display:block}
+.float h4{font-size:15px;margin:6px 0}
+.float p{font-size:12.5px;color:var(--mu);margin-bottom:10px}
+.float .x{position:absolute;top:8px;right:10px;font-size:16px;color:var(--mu)}
+
+/* visor (lightbox) */
+.lb{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.55);backdrop-filter:blur(18px)}
+.lb.on{display:flex;animation:fd .25s}
+@keyframes fd{from{opacity:0}}
+.lbw{display:flex;max-width:94vw;max-height:90vh;background:#0f0f0f;border-radius:14px;overflow:hidden;color:#fff;animation:pop .38s cubic-bezier(.2,.9,.25,1.15)}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+.lbm{position:relative;background:#000;display:flex;align-items:center;justify-content:center}
+.lbm img,.lbm video{display:block;max-height:90vh;max-width:62vw;width:auto;height:auto}
+.lbi{width:320px;padding:18px;display:flex;flex-direction:column;gap:12px;font-size:13.5px;line-height:1.5}
+.lbi h3{font-size:15px}
+.lbi .meta{display:flex;flex-wrap:wrap;gap:6px}
+.lbi .cap{color:#ddd;white-space:pre-line}
+.lbi .nt{font-size:12px;color:#9aa;border-top:1px solid #222;padding-top:10px}
+.arr{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.85);color:#111;font-size:18px;font-weight:800}
+.arr.l{left:10px}.arr.r{right:10px}
+.dots{position:absolute;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:5px}
+.dots i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.45)}
+.dots i.on{background:#fff}
+.close{position:fixed;top:16px;right:20px;color:#fff;font-size:28px;z-index:81}
+
+.note{margin-top:22px;font-size:12.5px;color:var(--mu);padding:12px 14px;border-radius:12px;border:1px dashed var(--ln);max-width:980px;line-height:1.5}
+.view{display:none}.view.on{display:block}
+@media (max-width:820px){.app{grid-template-columns:1fr}.side{display:none}.kpis{grid-template-columns:repeat(2,1fr)}.live,.cols{grid-template-columns:1fr}.lbw{flex-direction:column}.lbm img,.lbm video{max-width:94vw;max-height:60vh}.lbi{width:auto}.switch .lb{display:none}}
+</style>
+</head>
+<body class="C">
+<div class="switch" role="tablist">
+  <span class="lb">Ver como:</span>
+  <button data-l="A">A · Fluxo</button>
+  <button data-l="B">B · Vidro aéreo</button>
+  <button data-l="C" class="on">C · Campo lima ⭐</button>
+</div>
+
+<div class="app">
+  <aside class="side">
+    <div class="brand"><i>☾</i>Central do Luna</div>
+    <button class="nav" data-v="voce">🔴 Com você <span class="ct r" id="n-voce">0</span></button>
+    <button class="nav" data-v="fila">📥 Fila <span class="ct" id="n-fila">0</span></button>
+    <button class="nav" data-v="explorar">🔍 Explorar <span class="ct" id="n-exp">0</span></button>
+    <button class="nav" data-v="aovivo"><span class="dot"></span> Ao vivo <span class="ct" id="n-live">0</span></button>
+    <button class="nav" data-v="tudo">📋 Tudo <span class="ct" id="n-tudo">0</span></button>
+    <div class="foot">🔵 Prévia navegável.<br>Dados de 08/12, 9h40.<br>Os botões aqui não gravam nada.</div>
+  </aside>
+
+  <main class="main">
+    <div class="hd">
+      <div><h1 id="ttl">Com você</h1><p id="sub"></p></div>
+      <div class="sp"></div>
+      <span class="pill"><span class="dot"></span> 6 agentes trabalhando agora</span>
+    </div>
+
+    <div class="flow" id="flow"></div>
+    <div class="kpis" id="kpis"></div>
+
+    <section class="view" id="v-voce"></section>
+    <section class="view" id="v-fila"></section>
+    <section class="view" id="v-explorar"></section>
+    <section class="view" id="v-aovivo"></section>
+    <section class="view" id="v-tudo"></section>
+
+    <div class="note">🔵 <b>O que é esta página:</b> a mesma Central, com o mesmo conteúdo, desenhada nos 3 layouts. Troque A, B e C no topo e navegue pelas abas.<br>
+    🟢 Real: os posts do Explorar (feed de 07/12), os pedidos, as demandas, a fila de peças e o painel Tudo.<br>
+    🟡 Ainda não real: legendas dos posts (ficam no Mac; aqui aparece o tema do post), miniaturas da Fila (os vídeos ficam no Mac; aqui aparece só o formato) e o movimento do Ao vivo (simulado).<br>
+    🔴 Nada aqui grava resposta. A Central de verdade é a do Mac (localhost:4747).</div>
+  </main>
+</div>
+
+<div class="card float" id="float"></div>
+
+<div class="lb" id="lb">
+  <button class="close" id="lbx">✕</button>
+  <div class="lbw" id="lbw"></div>
+</div>
+
+<script>
+const IMG='img/';
+const D={
+voce:[
+ {id:'layout',tag:'Decisão',proj:'Central',t:'Escolher o layout novo da Central do Luna',p:'Você está vendo as 3 versões agora. A escolha vai no cartão do chat.',mat:'Esta página · A, B e C',ops:['⭐ C · Campo lima','A · Fluxo','B · Vidro aéreo'],q:'hoje'},
+ {id:'apagar',tag:'Passo sem volta',proj:'Central',t:'Apagar a Central de aprovação antiga (claude.ai)',p:'Ela está fora de uso. Pergunto de novo hoje às 19h. Só apago com o seu sim no cartão.',mat:'Central de aprovação antiga',ops:['Apagar','Esperar mais 1 dia'],q:'19h'},
+ {id:'mem',tag:'Decisão',proj:'Créditos',t:'Luna independente com cérebro próprio',p:'Rotinas da Gestora mais baratas e páginas de memória da Agência Luna.',mat:'Plano A, B e C',ops:['⭐ Aprovar o plano','Ajustar'],q:'08/12'},
+ {id:'bumma',tag:'Decisão',proj:'Bumma',t:'Bumma · rota do rebranding, acessos e criadoras',p:'Acessos: Instagram, Meta Ads, Metricool e vendas. Criadoras: permuta ou cachê.',mat:'Rotas do rebranding',ops:['⭐ Rota A, peço os acessos, só permuta','Levar as rotas à cliente primeiro'],q:'05/12'},
+ {id:'antigos',tag:'Conferir',proj:'Central',t:'16 pedidos antigos de motion (05 e 06/12)',p:'Provavelmente já superados pela Fase 1 e 2. Conferir e fechar em Travas e decisões.',mat:'16 pedidos · lista',ops:['⭐ Fechar todos como superados','Ver um por um'],q:'07/12'}
+],
+fila:[
+ ['Site da Luna montado ao vivo','16:9 · anúncio','16:9',29.1,'04/12'],['Site da Luna montado ao vivo','9:16 · Instagram','9:16',29.2,'04/12'],
+ ['Reels 3 · Agora tem. (post de 16/12)','Final para o post','9:16',12,'04/12'],['Reels 3 · Agora tem. (post de 16/12)','Final 16:9','16:9',12,'04/12'],
+ ['Mecanismo ao vivo (institucional)','Mecanismo 28 s','9:16',28,'03/12'],['Mecanismo ao vivo (institucional)','Fecho 5 s','16:9',5.2,'03/12'],
+ ['Kit do motor (OS-M-001)','Legenda padrão','9:16',11.6,'04/12'],['Kit do motor (OS-M-001)','Cartela CTA Instagram','9:16',6.8,'04/12'],
+ ['Kit do motor (OS-M-001)','Luna 3D com o time','9:16',5,'04/12'],['Criativo 16 · A IA que manda mensagem primeiro','Gancho 1 · CTA Instagram','4:5',42.2,'04/12']
+],
+posts:[
+ {k:'p2',t:'Motion · Você pede. A Luna divide.',tipo:'motion',fmt:'9:16',quando:'07/12 · 16h30',st:'postado',video:'p2.mp4',cap:'Tema: você pede, e a Luna divide o trabalho entre o time de agentes.\nCTA: link da bio.',nt:'Vídeo aqui: prévia 360p v3 (voz Lívia + Som Luna v1).'},
+ {k:'p1',t:'Estático · Você vê o time trabalhando',tipo:'estático',fmt:'4:5',quando:'07/12 · 14h',st:'postado',cap:'Tema: você vê o time da Luna trabalhando, ao vivo.\nCTA: link da bio.'},
+ {k:'c',n:5,t:'Carrossel · Três perguntas (sem especialista)',tipo:'carrossel',fmt:'4:5',quando:'07/12 · 18h',st:'postado',cap:'Tema: três perguntas antes de contratar.\nCTA: link da bio (sem especialista).'},
+ {k:'a',n:6,t:'Carrossel · Antes de você perguntar',tipo:'carrossel',fmt:'4:5',quando:'07/12',st:'não postado',cap:'Versão anterior do carrossel. Foi trocada pelo "Três perguntas".'}
+],
+live:[
+ ['MC','Motion de criativos','Gerador de 15 s na nova ordem: roteiro narrado → diretor → roteirista → cena → motion',35],
+ ['GE','Gestora Luna','Rotinas mais baratas e páginas de memória da Agência Luna',55],
+ ['PR','Produção','Brutos FX30 subindo para o Drive (LUNA - VMF/fx30)',70],
+ ['MA','Motion Agência Luna','Site da Luna montado ao vivo pelos agentes · 20 a 30 s',60],
+ ['CE','Central','Central antiga fora de uso; pergunta de apagar às 19h',90],
+ ['MF','Motion de criativos','Motion dos agentes (25 s) e diagrama Como funciona',40]
+],
+tudo:{
+ g:[['07/12','Luna · motores','Fase 1 de motion fechada: 9 motions aprovados e catálogo de 52 motores'],['07/12','Luna · motores','Fase 2 aprovada: som no motor, gerador de 15 s, 3 posts por semana'],['07/12','Luna · motores','Som Luna v1 dentro do motor aprovado'],['07/12','Luna · voz','Voz padrão: Lívia. Também: Catarina, Tiago, Vinícius'],['07/12','Luna · anúncios','3 criativos "Saiba mais" aprovados'],['07/12','Luna · Instagram','Feed de 07/12 publicado: estático, motion e carrossel'],['08/12','Créditos','Mapas da Central, da memória e auditoria das 40 rotinas'],['07/12','Central','Central única com pedidos, 28 Decisões do Kim e Decidido sozinho'],['08/12','Central','Explorar e Demandas "Com você" com um toque'],['07/12','ADS Radar','ADS Radar portátil no Mac'],['06/12','Mac','Limpeza: 34,6 GB liberados']],
+ y:[['08/12','Luna · motores','Gerador de criativo de 15 s refeito na nova ordem'],['08/12','Créditos','Luna independente com cérebro próprio'],['06/12','Mac','Brutos FX30 subindo para o Drive'],['08/12','Central','Atualizar a Central do Mac e consertar o Ao vivo (espera o Mac acordar)']],
+ r:[['hoje','Central','Escolher o layout novo'],['19h','Central','Apagar a Central antiga?'],['08/12','Créditos','Luna independente: aprovar o plano'],['05/12','Bumma','Rota, acessos e criadoras'],['07/12','Central','16 pedidos antigos de motion']]
+}};
+D.feito=19;
+
+const $=s=>document.querySelector(s);
+const ratio=f=>{const [a,b]=f.split(':').map(Number);return b/a};
+let view='voce';
+
+function kpis(){
+ $('#kpis').innerHTML=[['r',D.voce.length,'🔴 Com você','voce'],['y',D.tudo.y.length,'🟡 Em andamento','tudo'],['g',D.feito,'🟢 Feito e aprovado','tudo'],['',D.posts.length,'🔍 Posts no Explorar','explorar']]
+ .map(([c,n,l,v])=>`<div class="card kpi ${c}" data-go="${v}"><b>${n}</b><span>${l}</span></div>`).join('');
+}
+function flow(){
+ const N=[['50%','50%','r','Com você',D.voce.length,'voce'],['16%','26%','','Fila',D.fila.length+' peças','fila'],['16%','76%','','Explorar',D.posts.length+' posts','explorar'],['84%','26%','','Ao vivo','6 agentes','aovivo'],['84%','76%','','Tudo','🟢19 🟡4','tudo']];
+ const w=N.slice(1).map(n=>`<path d="M${parseFloat(n[0])*10} ${parseFloat(n[1])*2.5} C ${500} ${parseFloat(n[1])*2.5}, ${500} 125, 500 125" fill="none" stroke="#2f6b4b" stroke-width="2" stroke-dasharray="5 5"><animate attributeName="stroke-dashoffset" from="20" to="0" dur="1s" repeatCount="indefinite"/></path>`).join('');
+ $('#flow').innerHTML=`<svg viewBox="0 0 1000 250" preserveAspectRatio="none">${w}</svg>`+N.map(n=>`<div class="node ${n[2]}" data-go="${n[5]}" style="left:${n[0]};top:${n[1]}"><b>${n[4]}</b>${n[3]}<small>${n[2]?'toque para resolver':'abrir'}</small></div>`).join('');
+}
+function vVoce(){
+ $('#v-voce').innerHTML='<div class="grid2">'+D.voce.map(x=>`<div class="card item" id="i-${x.id}">
+  <div class="top"><span class="tag t-r">🔴 ${x.tag}</span><span>${x.proj}</span><span style="margin-left:auto">${x.q}</span></div>
+  <h3>${x.t}</h3><p>${x.p}</p>
+  <div class="mat"><div class="th">▶</div><div><b>Material no cartão</b><br>${x.mat}</div></div>
+  <div class="btns">${x.ops.map((o,i)=>`<button class="btn ${i==0?'p':''}" data-ok="${x.id}">${o}</button>`).join('')}<button class="btn" data-ok="${x.id}">✎ Nota</button></div>
+ </div>`).join('')+'</div>';
+}
+function vFila(){
+ $('#v-fila').innerHTML='<div class="fila">'+D.fila.map(f=>`<div class="card pc"><div class="fr" style="aspect-ratio:${f[2].replace(':','/')}"><span class="pl">▶</span><span style="position:absolute;top:8px;left:8px">${f[2]} · ${f[3]} s</span></div><div class="tx"><b>${f[1]}</b>${f[0]}<br><em>${f[4]} · 🔴 aprovar</em></div></div>`).join('')+'</div>';
+}
+function vExp(){
+ $('#v-explorar').innerHTML='<div class="exp">'+D.posts.map((p,i)=>{
+  const img=p.n?`${p.k}1.jpg`:`${p.k}.jpg`;const tall=p.fmt==='9:16'?'tall':'';
+  return `<div class="tile ${tall}" data-post="${i}"><img src="${IMG}${img}" alt="${p.t}">
+  ${p.n?`<span class="badge">▦ ${p.n}</span>`:p.video?'<span class="badge">▶ Reel</span>':''}
+  <span class="badge l ${p.st==='postado'?'bg-g':''}">${p.st==='postado'?'🟢 Postado':'⚪ Não postado'}</span></div>`}).join('')+'</div>';
+}
+function vLive(){
+ $('#v-aovivo').innerHTML=`<div class="live"><div class="card feed" id="feed"></div><div class="card" style="padding:16px"><h3 style="font-size:15px;margin-bottom:10px">🔍 Últimos posts</h3><div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">${D.posts.slice(0,4).map((p,i)=>`<img data-post="${i}" src="${IMG}${p.n?p.k+'1':p.k}.jpg" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;cursor:pointer">`).join('')}</div></div></div>`;
+ $('#feed').innerHTML=D.live.map(l=>`<div class="ev"><div class="av">${l[0]}</div><div class="bd"><b>${l[1]}</b>${l[2]}<div class="bar"><i style="width:${l[3]}%"></i></div><em>trabalhando agora</em></div></div>`).join('');
+}
+function vTudo(){
+ const c=(k,t,cl)=>`<div class="card col"><h2>${t} <span class="tag ${cl}">${D.tudo[k].length}</span></h2>${D.tudo[k].map(r=>`<div class="row"><em>${r[0]} · ${r[1]}</em>${r[2]}</div>`).join('')}${k==='g'?'<div class="row"><em>e mais 8 itens</em>VMF, clientes, site, resolutivas…</div>':''}</div>`;
+ $('#v-tudo').innerHTML=`<div class="cols">${c('r','🔴 Com você','t-r')}${c('y','🟡 Em andamento','t-y')}${c('g','🟢 Feito e aprovado','t-g')}</div>`;
+}
+const SUB={voce:'O que espera o seu toque. Cada cartão mostra o material e as respostas.',fila:'Peças prontas para aprovar, no formato original. Aqui: 10 das 68 peças do Luna.',explorar:'Como no Instagram. Carrossel mostra só a capa. Toque para abrir.',aovivo:'O que os agentes estão fazendo agora.',tudo:'🔴 com você · 🟡 em andamento · 🟢 feito e aprovado'};
+const TT={voce:'Com você',fila:'Fila',explorar:'Explorar',aovivo:'Ao vivo',tudo:'Tudo'};
+function go(v){view=v;document.querySelectorAll('.nav').forEach(n=>n.classList.toggle('on',n.dataset.v===v));document.querySelectorAll('.view').forEach(s=>s.classList.toggle('on',s.id==='v-'+v));$('#ttl').textContent=TT[v];$('#sub').textContent=SUB[v];$('.main').scrollTop=0}
+function float(){const x=D.voce[0];$('#float').innerHTML=`<button class="x" onclick="this.parentNode.style.display='none'">✕</button><span class="tag t-r">🔴 Com você · ${x.q}</span><h4>${x.t}</h4><p>${x.p}</p><div class="btns">${x.ops.slice(0,2).map((o,i)=>`<button class="btn ${i==0?'p':''}" data-ok="${x.id}">${o}</button>`).join('')}</div>`}
+
+// visor
+let cur=null,slide=0;
+function open(i){cur=D.posts[i];slide=0;draw();$('#lb').classList.add('on')}
+function draw(){const p=cur;let m;
+ if(p.video)m=`<video src="${IMG}${p.video}" poster="${IMG}${p.k}.jpg" controls autoplay playsinline></video>`;
+ else if(p.n)m=`<img src="${IMG}${p.k}${slide+1}.jpg">${slide>0?'<button class="arr l" data-s="-1">‹</button>':''}${slide<p.n-1?'<button class="arr r" data-s="1">›</button>':''}<div class="dots">${Array.from({length:p.n},(_,j)=>`<i class="${j==slide?'on':''}"></i>`).join('')}</div>`;
+ else m=`<img src="${IMG}${p.k}.jpg">`;
+ $('#lbw').innerHTML=`<div class="lbm">${m}</div><div class="lbi"><h3>${p.t}</h3><div class="meta"><span class="tag ${p.st==='postado'?'t-g':'t-b'}">${p.st==='postado'?'🟢 Postado':'⚪ Não postado'}</span><span class="tag t-b">${p.tipo} · ${p.fmt}</span>${p.n?`<span class="tag t-b">lâmina ${slide+1} de ${p.n}</span>`:''}</div><div><b>📅 ${p.quando}</b></div><div class="cap">${p.cap}</div><div class="nt">🟡 Legenda real fica no Mac. Aqui aparece o tema do post.${p.nt?'<br>'+p.nt:''}</div></div>`}
+function shut(){$('#lb').classList.remove('on');$('#lbw').innerHTML=''}
+
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-l],[data-v],[data-go],[data-post],[data-s],[data-ok]');
+ if(e.target.id==='lb'||e.target.id==='lbx')return shut();
+ if(!t)return;
+ if(t.dataset.l){document.body.className=t.dataset.l;document.querySelectorAll('.switch button').forEach(b=>b.classList.toggle('on',b===t));$('#float').style.display='';}
+ else if(t.dataset.v)go(t.dataset.v);
+ else if(t.dataset.go)go(t.dataset.go);
+ else if(t.dataset.post)open(+t.dataset.post);
+ else if(t.dataset.s){slide+=+t.dataset.s;draw()}
+ else if(t.dataset.ok){document.querySelectorAll(`[data-ok="${t.dataset.ok}"]`).forEach(b=>b.classList.add('done'));const w=t.closest('.btns');if(!w.querySelector('.ok'))w.insertAdjacentHTML('beforeend','<span class="ok">✓ Prévia: no Mac isso grava a resposta</span>')}
+});
+document.addEventListener('keydown',e=>{if(!$('#lb').classList.contains('on'))return;if(e.key==='Escape')shut();if(cur&&cur.n){if(e.key==='ArrowRight'&&slide<cur.n-1){slide++;draw()}if(e.key==='ArrowLeft'&&slide>0){slide--;draw()}}});
+
+$('#n-voce').textContent=D.voce.length;$('#n-fila').textContent=D.fila.length;$('#n-exp').textContent=D.posts.length;$('#n-live').textContent=D.live.length;$('#n-tudo').textContent=D.feito+D.tudo.y.length+D.voce.length;
+kpis();flow();vVoce();vFila();vExp();vLive();vTudo();float();go('voce');
+{const q=new URLSearchParams(location.search);if(q.get('l')){document.querySelector(`.switch [data-l="${q.get('l')}"]`).click()}if(q.get('v'))go(q.get('v'));if(q.get('p'))open(+q.get('p'))}
+// Ao vivo: barras andando (simulado)
+setInterval(()=>{document.querySelectorAll('.bar i').forEach(b=>{let w=parseFloat(b.style.width);w=w>=96?20:w+Math.random()*4;b.style.width=w+'%'})},2500);
+</script>
+</body>
+</html>

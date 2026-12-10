@@ -1,0 +1,90 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+@font-face{font-family:IN;src:url(fonts/InterVariable.woff2);font-weight:100 900}
+@font-face{font-family:SER;src:url(fonts/InstrumentSerif-Italic.woff2);font-style:italic}
+@font-face{font-family:ARC;src:url(fonts/Archivo-wdth-wght.woff2);font-weight:100 900}
+html,body{margin:0;background:#080B05;overflow:hidden}
+#st{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:IN;color:#F8F8F8;
+background:radial-gradient(70% 38% at 50% 100%,rgba(200,224,106,.38),rgba(200,224,106,0) 70%),radial-gradient(60% 30% at 50% 0%,rgba(90,110,40,.35),rgba(0,0,0,0) 70%),linear-gradient(#0B0F07,#080B05)}
+.w{position:absolute;white-space:nowrap;transform-origin:0 100%}
+.lab{position:absolute;left:96px;bottom:120px;font:500 30px IN;color:rgba(248,248,248,.45);letter-spacing:.02em}
+.box{position:absolute;background:#C8E06A;border-radius:12px}
+.pl{position:absolute;left:96px;top:1180px;width:888px;height:420px;border-radius:44px;background:rgba(255,255,255,.05);border:1.5px solid rgba(255,255,255,.14)}
+</style></head><body><div id="st"></div><script>
+const q=new URLSearchParams(location.search),M=q.get("m")||"T1",st=document.getElementById("st");
+const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),sp=(t,a,b)=>cl((t-a)/(b-a)),oB=k=>1-Math.pow(1-k,3),
+ oBack=k=>{const c=1.7;return 1+(c+1)*Math.pow(k-1,3)+c*Math.pow(k-1,2)};
+const X=96,LIME="#C8E06A";
+// mede largura de texto
+const cv=document.createElement("canvas").getContext("2d");const mw=(s,f)=>{cv.font=f;return cv.measureText(s).width};
+function el(h){st.insertAdjacentHTML("beforeend",h)}
+function word(txt,x,y,size,opt={}){const w=opt.w||800,fam=opt.ser?"SER":"IN",col=opt.col||"#F8F8F8",o=opt.o??1,s=opt.s??1,dx=opt.dx||0,ls=opt.ser?"-0.01em":"-0.035em";
+ el(`<div class="w" style="left:${x+dx}px;top:${y-size}px;font:${opt.ser?"italic 400":w} ${size}px ${fam};line-height:1;height:${size*1.15}px;color:${col};opacity:${o};transform:scale(${s});letter-spacing:${ls}">${txt}</div>`)}
+const F=(w,s,f="IN")=>`${w} ${s}px ${f}`;
+const MOT={
+T1:{dur:3.2,lab:"T1 · palavra que cresce no meio da frase",draw(t){ // seu time trabalha junto
+  const k=oB(sp(t,0.9,1.15)),S=56,B=S+(S*2.6-S)*k; let x=X;const y=420;
+  const ws=[["seu time",S],["trabalha",B,1],["junto.",S]];
+  ws.forEach(([s,sz,st_],i)=>{const a=sp(t,0.15+i*0.18,0.35+i*0.18);word(s,x,y,sz,{o:a,col:st_&&k>0?LIME:"#F8F8F8"});x+=mw(s,F(800,sz))-0.035*sz*s.length+0.28*S});
+}},
+T1R:{dur:3.4,lab:"T1 · palavra que cresce · com as regras novas (desfoque, glow, flutuar)",draw(t){
+  const fl=6*Math.sin(t*0.9),k=oBack(sp(t,0.95,1.3)),S=64,B=S+(S*2.1-S)*cl(k,0,1.15),y1=380+fl,y2=380+S*0.35+B*0.95+fl;
+  const put=(s,x,y,sz,kk,acc)=>{const glow=acc&&k>0?`text-shadow:0 0 ${46*cl(k)}px rgba(200,224,106,.65);`:"";
+   el(`<div class="w" style="left:${x}px;top:${y-sz}px;font:800 ${sz}px IN;line-height:1;height:${sz*1.15}px;color:${acc&&k>0?LIME:"#F8F8F8"};opacity:${Math.min(1,kk*1.6)};filter:blur(${((1-kk)*10).toFixed(1)}px);transform:translateY(${(1-oB(kk))*18}px);letter-spacing:-0.035em;${glow}">${s}</div>`)};
+  const k0=sp(t,0.15,0.4),k1=sp(t,0.33,0.58),k2=sp(t,0.51,0.76);
+  if(k0>0)put("seu time",X,y1,S,k0,0);
+  if(k1>0)put("trabalha",X,y2,B,k1,1);
+  const wB=mw("trabalha",F(800,B))-0.035*B*8;if(k2>0)put("junto.",X+wB+0.28*S,y2,S,k2,0);
+}},
+T2:{dur:3.2,lab:"T2 · caixa de cor atrás da palavra",draw(t){
+  const S=96,y=430;const a=mw("é a ",F(800,S))-0.035*S*4+22;const wL=mw("Luna.",F(800,S))-0.035*S*5;
+  word("quem responde",X,y-110,64,{w:600,o:sp(t,0.1,0.3)});
+  const k=oB(sp(t,1.0,1.22));if(k>0)el(`<div class="box" style="left:${X+a-14}px;top:${y-S*0.86}px;width:${(wL+28)*k}px;height:${S*1.04}px;transform:rotate(-1.5deg)"></div>`);
+  word("é a",X,y,S,{o:sp(t,0.4,0.6)});word("Luna.",X+a,y,S,{o:sp(t,0.65,0.85),col:k>0.5?"#0E0E10":"#F8F8F8"});
+}},
+T2C:{dur:3.6,lab:"T2 · caixa de cor atrás da palavra · centralizado (ajuste do Kim)",draw(t){
+  const S=150,y=1000,fl=6*Math.sin(t*0.9);const wA=mw("é a ",F(800,S))-0.035*S*4+30;const wL=mw("Luna.",F(800,S))-0.035*S*5;const tot=wA+wL;const x0=540-tot/2;
+  const kw=mw("quem responde",F(600,72))-0.035*72*13;word("quem responde",540-kw/2,y-165+fl,72,{w:600,o:sp(t,0.1,0.3)});
+  const k=oB(sp(t,1.0,1.22));if(k>0)el(`<div class="box" style="left:${x0+wA-18}px;top:${y-S*0.86+fl}px;width:${(wL+36)*k}px;height:${S*1.04}px;transform:rotate(-1.5deg);box-shadow:0 0 ${60*k}px rgba(200,224,106,.55)"></div>`);
+  word("é a",x0,y+fl,S,{o:sp(t,0.4,0.6),s:0.9+0.1*oB(sp(t,0.4,0.62))});word("Luna.",x0+wA,y+fl,S,{o:sp(t,0.65,0.85),col:k>0.5?"#0E0E10":"#F8F8F8",s:0.9+0.1*oB(sp(t,0.65,0.87))});
+}},
+T3:{dur:3.2,lab:"T3 · a palavra troca para serifa itálica",draw(t){
+  const S=104,y=440;word("um time que",X,y-120,64,{w:600,o:sp(t,0.1,0.3)});const sw=t>1.0;
+  const k=oB(sp(t,1.0,1.25));word("entrega.",X,y,sw?S*1.18:S,{ser:sw,col:sw?LIME:"#F8F8F8",o:sw?k:sp(t,0.4,0.6),s:sw?0.9+0.1*k:1});
+}},
+T4:{dur:3.2,lab:"T4 · pequeno sobre grande, linhas encostadas",draw(t){
+  const S=118,y=330;word("O problema",X,y,50,{w:600,o:sp(t,0.15,0.3)});
+  word("não é o",X,y+S*0.98,S,{o:sp(t,0.45,0.62),s:0.92+0.08*oB(sp(t,0.45,0.67))});
+  word("Claude.",X,y+S*0.98+S*0.9,S,{o:sp(t,0.8,0.97),col:LIME,s:0.92+0.08*oB(sp(t,0.8,1.02))});
+}},
+T5:{dur:3.9,lab:"T5 · montagem palavra por palavra: fade, pop, slide",draw(t){
+  const rows=[["fade","rápido"],["pop","no tempo"],["slide","da voz"]];const S=96;
+  rows.forEach((r,ri)=>{const t0=0.2+ri*1.2,y=330+ri*S*0.95;let x=X;r.forEach((s,i)=>{const ta=t0+i*0.28,k=sp(t,ta,ta+(ri===1?0.22:0.18));if(k<=0){x+=mw(s+" ",F(800,S))-0.035*S*s.length;return}
+   const o=ri===1?Math.min(1,k*2):oB(k),sc=ri===1?0.7+0.3*oBack(k):1,dx=ri===2?(1-oB(k))*80:0;word(s,x,y,S,{o,s:sc,dx,col:i===0?LIME:"#F8F8F8"});x+=mw(s+" ",F(800,S))-0.035*S*s.length})});
+}},
+T6:{dur:3.2,lab:"T6 · marcador de número fixo",draw(t){
+  word("1.",X,250,56,{col:LIME,o:sp(t,0.1,0.25)});
+  word("Peça em",X,370,96,{o:sp(t,0.45,0.62)});word("uma frase.",X,370+96*0.92,96,{o:sp(t,0.75,0.92),s:0.9+0.1*oB(sp(t,0.75,0.97))});
+  if(t>2.0){const k=sp(t,2.0,2.15);st.lastChild.style.opacity=1;}
+}},
+T7:{dur:3.2,lab:"T7 · selo de aviso em cor chapada",draw(t){
+  word("Teste grátis",X,360,96,{o:sp(t,0.15,0.32)});
+  const k=sp(t,0.8,1.02),s=0.6+0.4*oBack(k);if(k>0)el(`<div style="position:absolute;left:${X}px;top:410px;transform:scale(${s});transform-origin:0 50%;opacity:${Math.min(1,k*2)};background:${LIME};color:#0E0E10;font:700 42px IN;padding:12px 26px;border-radius:12px">link na bio</div>`);
+}},
+T8:{dur:3.4,lab:"T8 · final: fundo escurece, marca na frente",draw(t){
+  const d=oB(sp(t,1.0,1.4));word("time",X,520,300,{col:LIME,o:1-0.75*d});
+  if(d>0){el(`<div style="position:absolute;inset:0;background:rgba(5,7,4,${0.55*d})"></div>`);
+   const k=oB(sp(t,1.3,1.6));el(`<div style="position:absolute;left:0;width:1080px;top:${880-30*(1-k)}px;text-align:center;opacity:${k};font:900 150px ARC;letter-spacing:-0.06em">Luna</div><div style="position:absolute;left:0;width:1080px;top:1060px;text-align:center;opacity:${sp(t,1.6,1.8)};font:600 40px IN;color:rgba(248,248,248,.75)">lunathecat.com</div>`)}
+}},
+T9:{dur:3.6,lab:"T9 · legenda do peito, pequena, no tempo da fala",draw(t){
+  word("Seu time",X,330,64,{w:600});word("de IA.",X,330+110,110,{col:LIME});
+  const fala=[["pede",0.3],["uma",0.55],["vez",0.75],["e",1.1],["o",1.25],["time",1.4,1],["entrega",1.75]];
+  // legenda centrada no peito, 2 a 4 palavras por vez
+  const grp=t<1.05?fala.slice(0,3):fala.slice(3);const S=46;const tot=grp.reduce((a,[s])=>a+mw(s+" ",F(700,S)),0);let x=540-tot/2;
+  grp.forEach(([s,ta,acc])=>{const k=sp(t,ta,ta+0.15);if(k>0)word(s,x,1350,S,{w:700,o:k,col:acc?LIME:"#F8F8F8"});x+=mw(s+" ",F(700,S))});
+}},
+};
+const m=MOT[M];
+window.SCENE={duration:m.dur,fps:30,width:1080,height:1920};
+window.renderAt=t=>{st.innerHTML="";m.draw(t);el(`<div class="lab">motor de letra · ${m.lab}</div>`);return true};
+document.fonts.load("800 40px IN").then(()=>document.fonts.load("italic 40px SER")).then(()=>document.fonts.load("900 40px ARC")).then(()=>{renderAt(0);window.ready=true});
+</script></body></html>

@@ -1,0 +1,5 @@
+{"canal":"padaria","pedido":"Luna, monta o site da minha padaria. Quero o cardápio e o botão do WhatsApp.","pedido_curto":"Luna, monta o site da minha padaria.",
+"t_pedido":"Você faz um pedido.","t_divide_curto":"A Luna divide em tarefas","t_divide":"A Luna, a líder, divide em tarefas e entrega cada uma pra quem sabe fazer.",
+"areas":["Pesquisa","Textos","Arte","Revisão"],"areas_agentes":["Zeca","Mia","Theo","Lola"],
+"areas_linhas":["olha as padarias do bairro","escreve o cardápio","monta as cores e o botão","confere antes de ir ao ar"],
+"agentes_cargos":["Líder","Pesquisa","Arte","Textos","Revisão","","","",""]}

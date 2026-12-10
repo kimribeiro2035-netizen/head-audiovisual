@@ -1,0 +1,365 @@
+{
+ "atualizado": "05/12/2026, 7h25",
+ "sua_vez": [],
+ "aprovados": [
+  {
+   "titulo": "Molde EN v3 · versão em inglês do motor Retention",
+   "quando": "05/12, 6h51",
+   "peca": "m105",
+   "nota": "Aprovado pela Central."
+  },
+  {
+   "titulo": "Molde EN e PT lado a lado v3",
+   "quando": "05/12, 5h32",
+   "peca": "m107",
+   "nota": "Aprovado pela Central."
+  },
+  {
+   "titulo": "Motor Luna · criativo sem apresentador v01",
+   "quando": "05/12, 1h57",
+   "video": "luna-v01-prev.mp4",
+   "poster": "luna-v01.jpg",
+   "nota": "Base do Motor Luna v1."
+  },
+  {
+   "titulo": "Motor Future Motion Retention Vertical Version 01",
+   "quando": "05/12, 1h24",
+   "peca": "m106",
+   "nota": "Era o Molde PT v3."
+  }
+ ],
+ "empresas": [
+  {
+   "n": "Luna",
+   "fase": "Fase 1 · Motor Luna v1",
+   "p": 25,
+   "time": [
+    {
+     "t": "Missão do Motor Luna v1 recebida (o Claude mandou às 4h36)",
+     "q": "Motion de criativos",
+     "volta": "Uma página com a combinação de motores para você aprovar"
+    },
+    {
+     "t": "Motor Luna v1: reunião com o VMF Conselheiro e proposta de combinação",
+     "q": "Motion de criativos",
+     "volta": "Uma página com a combinação para você aprovar"
+    },
+    {
+     "t": "Site da Luna montado ao vivo pelos agentes",
+     "q": "Motion da Agência Luna",
+     "volta": "Já aprovado por você, segue"
+    },
+    {
+     "t": "Baixar o bruto do Drive e subir no Drive kimribeiro2035",
+     "q": "Produção e institucional",
+     "volta": "Material todo upado até 18h de hoje"
+    },
+    {
+     "t": "ADS Radar: respostas de Publicidade e Instagram chegaram",
+     "q": "Cúpula dos CIOs",
+     "volta": "Estratégia reversa dos anúncios vencedores"
+    }
+   ],
+   "travas": [
+    {
+     "t": "Motor Luna v1",
+     "motivo": "Nenhum motion novo da Luna antes do motor aprovado. Depois vem uma lista do que fazer, para você aprovar.",
+     "presas": [
+      "Reels 3 · Agora tem.",
+      "Mecanismo ao vivo (institucional)",
+      "Curtos 19 a 24",
+      "Reels 5 · Você pede. Ela divide.",
+      "Kit do motor (OS-M-001)",
+      "Criativos 16 e 17",
+      "Motion dos agentes e Como funciona",
+      "Insertos de tela 10, 03 e 05B"
+     ],
+     "pecas": [
+      {
+       "demanda": "Criativo 16 · A IA que manda mensagem primeiro",
+       "total": 40,
+       "ultima": "m034",
+       "fmt": "4:5",
+       "prev": false,
+       "versoes": [
+        "m034",
+        "m033",
+        "m038",
+        "m026",
+        "m037",
+        "m030",
+        "m025",
+        "m029",
+        "m018",
+        "m017",
+        "m022",
+        "m021",
+        "m010",
+        "m014",
+        "m009",
+        "m013",
+        "m002",
+        "m001",
+        "m006",
+        "m005",
+        "m036",
+        "m040",
+        "m035",
+        "m039",
+        "m028",
+        "m027",
+        "m032",
+        "m031",
+        "m020",
+        "m019",
+        "m024",
+        "m023",
+        "m012",
+        "m011",
+        "m016",
+        "m015",
+        "m003",
+        "m004",
+        "m007",
+        "m008"
+       ]
+      },
+      {
+       "demanda": "Criativo 17 · O limite acabou no meio do projeto",
+       "total": 40,
+       "ultima": "m074",
+       "fmt": "4:5",
+       "prev": false,
+       "versoes": [
+        "m074",
+        "m073",
+        "m078",
+        "m066",
+        "m077",
+        "m070",
+        "m065",
+        "m058",
+        "m069",
+        "m057",
+        "m062",
+        "m050",
+        "m061",
+        "m054",
+        "m049",
+        "m042",
+        "m053",
+        "m041",
+        "m046",
+        "m076",
+        "m045",
+        "m080",
+        "m075",
+        "m079",
+        "m068",
+        "m067",
+        "m072",
+        "m071",
+        "m060",
+        "m064",
+        "m059",
+        "m063",
+        "m052",
+        "m051",
+        "m056",
+        "m055",
+        "m044",
+        "m048",
+        "m043",
+        "m047"
+       ]
+      },
+      {
+       "demanda": "Kit do motor (OS-M-001)",
+       "total": 12,
+       "ultima": "m087",
+       "fmt": "4:5",
+       "prev": true,
+       "versoes": [
+        "m087",
+        "m085",
+        "m091",
+        "m081",
+        "m083",
+        "m089",
+        "m088",
+        "m086",
+        "m092",
+        "m082",
+        "m084",
+        "m090"
+       ]
+      },
+      {
+       "demanda": "Mecanismo ao vivo (institucional)",
+       "total": 6,
+       "ultima": "m096",
+       "fmt": "9:16",
+       "prev": true,
+       "versoes": [
+        "m096",
+        "m095",
+        "m094",
+        "m093",
+        "m098",
+        "m097"
+       ]
+      },
+      {
+       "demanda": "Reels 3 · Agora tem. (post de 16/12)",
+       "total": 5,
+       "ultima": "m099",
+       "fmt": "16:9",
+       "prev": true,
+       "versoes": [
+        "m099",
+        "m100",
+        "m102",
+        "m101",
+        "m103"
+       ]
+      }
+     ],
+     "pid": "p-trava-motor-luna"
+    }
+   ]
+  },
+  {
+   "n": "VMF",
+   "fase": "Fase 1 · Motores e moldes",
+   "p": 55,
+   "time": [
+    {
+     "t": "9 propostas do Treinador, de novo e com material",
+     "q": "VMF Treinador de Agentes",
+     "volta": "Cada proposta com o material para aprovar"
+    },
+    {
+     "t": "Páginas em rolagem: o que é, se escala algo e a urgência",
+     "q": "VMF Motion e 3D",
+     "volta": "Resposta antes de seguir"
+    },
+    {
+     "t": "Apresentar os motores a todos os CIOs de motion",
+     "q": "VMF Motion e 3D",
+     "volta": "Confirmação de que estão nos projetos"
+    },
+    {
+     "t": "Confirmar se o GPT VMF foi todo coletado (antes de 11/12)",
+     "q": "VMF Conselheiro",
+     "volta": "Sim ou o que falta"
+    },
+    {
+     "t": "ADS Radar: resposta do VMF chegou (140 anúncios lidos)",
+     "q": "Cúpula dos CIOs",
+     "volta": "Estratégia reversa dos anúncios vencedores"
+    }
+   ]
+  },
+  {
+   "n": "FutureCut",
+   "fase": "Fase 1 · Ferramenta",
+   "p": 60,
+   "time": [
+    {
+     "t": "Dividir o trabalho em fases por time e canal",
+     "q": "Cut Motion",
+     "volta": "Fases para você aprovar"
+    }
+   ],
+   "fora": [
+    "Logo animada, promo do app e anúncio de 15 s (só depois da ferramenta aprovada)"
+   ]
+  },
+  {
+   "n": "Future Sound",
+   "fase": "Fase 1 · Ferramenta 100%",
+   "p": 50,
+   "time": [
+    {
+     "t": "Fases de execução com prioridade",
+     "q": "FS Motion",
+     "volta": "Fases para você aprovar"
+    },
+    {
+     "t": "Organizar as 7 perguntas do lançamento (Render, Mercado Pago, data, Developer ID, domínio, licenças, Instagram)",
+     "q": "FS Braço Direito",
+     "volta": "Perguntas para você responder"
+    }
+   ],
+   "travas": [
+    {
+     "t": "Motor de conteúdo do Future Sound",
+     "motivo": "O Future Sound ainda não tem motor de conteúdo aprovado.",
+     "presas": [
+      "Criativo P-10 · animatic v1",
+      "Reels fs07 e fs10, promo e anúncio"
+     ],
+     "pecas": [
+      {
+       "demanda": "Publicidade · criativo P-10",
+       "total": 1,
+       "ultima": "m000",
+       "fmt": "9:16",
+       "prev": true,
+       "versoes": [
+        "m000"
+       ]
+      }
+     ],
+     "pid": "p-trava-motor-fs"
+    }
+   ]
+  },
+  {
+   "n": "Future Club",
+   "fase": "Fase 1 · Produto",
+   "p": 30,
+   "time": [
+    {
+     "t": "Dividir em fases e ver se dá renda em 30 dias",
+     "q": "FC Motion",
+     "volta": "Fases para você aprovar"
+    },
+    {
+     "t": "Anamnese do Future Motion Ads: nome, formato e preço",
+     "q": "Head audiovisual",
+     "volta": "Perguntas para você responder"
+    }
+   ]
+  },
+  {
+   "n": "CRM Ribeiro",
+   "fase": "Fase 1 · Layout",
+   "p": 40,
+   "time": [
+    {
+     "t": "Apresentar os 4 layouts para você escolher",
+     "q": "Maia",
+     "volta": "Os 4 layouts abertos aqui"
+    },
+    {
+     "t": "Guarda de dados permanente (sua resposta)",
+     "q": "Helena",
+     "volta": "Aplicar no CRM"
+    }
+   ]
+  },
+  {
+   "n": "Dev Secret",
+   "fase": "Fase 1 · Central no canvas",
+   "p": 20,
+   "time": [
+    {
+     "t": "Central dentro do CRM do Videomaker do Futuro, como app web no canvas do Dev Secret",
+     "q": "DS Chefe",
+     "volta": "Primeira versão para você ver"
+    }
+   ]
+  }
+ ]
+}

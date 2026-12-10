@@ -1,0 +1,221 @@
+{
+ "formato": "16:9",
+ "bpm": 128,
+ "titulo": "O seu negócio, agora, tem um time.",
+ "marca": {
+  "nome": "Luna",
+  "cor": "#C8E06A",
+  "cor2": "#0E0E10",
+  "fundo": "aurora",
+  "pontos": true,
+  "fonte": "InterDisplay",
+  "fonteLogo": "Archivo",
+  "pesoLogo": 400,
+  "marcaImg": "assets/luna/luna.png",
+  "tinta": "#0E0E10",
+  "tintaClara": "#F8F8F8",
+  "destaqueClaro": "#4A6310",
+  "destaqueEscuro": "#C8E06A",
+  "botaoCor": "#C8E06A",
+  "botaoTexto": "#0E0E10",
+  "site": "lunathecat.com",
+  "paleta": [
+   "#C8E06A",
+   "#E07020",
+   "#2F6BEB",
+   "#1FA56B",
+   "#7A4DE8",
+   "#D9363E",
+   "#EC5FA2",
+   "#0E8F9C",
+   "#E5B021"
+  ]
+ },
+ "itens": [
+  {
+   "titulo": "Luna",
+   "imagem": "assets/luna/luna.png",
+   "cor": "#2a2b33",
+   "cor2": "#0E0E10"
+  },
+  {
+   "titulo": "Pipa",
+   "imagem": "assets/luna/pipa.png",
+   "cor": "#E07020",
+   "cor2": "#7a3a10"
+  },
+  {
+   "titulo": "Theo",
+   "imagem": "assets/luna/theo.png",
+   "cor": "#2F6BEB",
+   "cor2": "#173a85"
+  },
+  {
+   "titulo": "Lola",
+   "imagem": "assets/luna/lola.png",
+   "cor": "#1FA56B",
+   "cor2": "#0e5a39"
+  },
+  {
+   "titulo": "Bento",
+   "imagem": "assets/luna/bento.png",
+   "cor": "#7A4DE8",
+   "cor2": "#3e2582"
+  },
+  {
+   "titulo": "Fred",
+   "imagem": "assets/luna/fred.png",
+   "cor": "#D9363E",
+   "cor2": "#7a1a1f"
+  },
+  {
+   "titulo": "Mia",
+   "imagem": "assets/luna/mia.png",
+   "cor": "#EC5FA2",
+   "cor2": "#86305a"
+  },
+  {
+   "titulo": "Tom",
+   "imagem": "assets/luna/tom.png",
+   "cor": "#0E8F9C",
+   "cor2": "#064b52"
+  },
+  {
+   "titulo": "Zeca",
+   "imagem": "assets/luna/zeca.png",
+   "cor": "#E5B021",
+   "cor2": "#7f5f0d"
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "texto",
+   "modo": "subir",
+   "texto": "Todo negócio começa com uma *ideia*.",
+   "batidas": 6,
+   "tamanho": 92,
+   "peso": 900
+  },
+  {
+   "tipo": "texto",
+   "modo": "palavras",
+   "palavras": [
+    "Contratar?",
+    "Ou fazer",
+    "tudo *sozinho*?"
+   ],
+   "batidas": 5,
+   "tamanho": 150,
+   "peso": 900
+  },
+  {
+   "tipo": "texto",
+   "modo": "whip",
+   "texto": "Agora tem *outro* jeito.",
+   "batidas": 4,
+   "tamanho": 130,
+   "peso": 900,
+   "silencioAntes": true
+  },
+  {
+   "tipo": "logo",
+   "batidas": 5,
+   "fundo": "escuro",
+   "entrada": "zoom",
+   "silencioAntes": true,
+   "tagline": "Um time de inteligência *artificial*.",
+   "tamanho": 175
+  },
+  {
+   "tipo": "prompt",
+   "texto": "Cria os posts da semana da agência",
+   "rotulo": "Você *pede*.",
+   "batidas": 6,
+   "chips": [
+    "+ Arquivo",
+    "Agência",
+    "Instagram"
+   ]
+  },
+  {
+   "tipo": "cursores",
+   "texto": "a Luna divide as tarefas",
+   "batidas": 6,
+   "tamanho": 84,
+   "peso": 800,
+   "fonte": "InterDisplay",
+   "nomes": [
+    "Luna",
+    "Pipa",
+    "Bento",
+    "Mia",
+    "Tom"
+   ],
+   "cores": [
+    "#1B1C24",
+    "#E07020",
+    "#7A4DE8",
+    "#EC5FA2",
+    "#0E8F9C"
+   ],
+   "avatares": [
+    "assets/luna/luna.png",
+    "assets/luna/pipa.png",
+    "assets/luna/bento.png",
+    "assets/luna/mia.png",
+    "assets/luna/tom.png"
+   ]
+  },
+  {
+   "tipo": "grade",
+   "rotulo": "Nove gatos. Um *time*.",
+   "batidas": 6,
+   "fundo": "escuro",
+   "colunas": 9,
+   "largura": 172,
+   "quadrado": true
+  },
+  {
+   "tipo": "explosao",
+   "rotulo": "Todos ao mesmo *tempo*.",
+   "batidas": 4,
+   "fundo": "escuro",
+   "entrada": "zoom",
+   "n": 18
+  },
+  {
+   "tipo": "publicar",
+   "rotulo": "Você só *aprova*.",
+   "batidas": 6,
+   "botao": "Aprovar",
+   "botaoDepois": "Aprovado",
+   "selo": "Publicado",
+   "titulo": "Posts da semana",
+   "itens": [
+    {
+     "titulo": "5 TENDÊNCIAS DE DEZEMBRO",
+     "cor": "#C8E06A",
+     "cor2": "#1FA56B"
+    },
+    {
+     "titulo": "ROTEIRO: BASTIDORES",
+     "cor": "#EC5FA2",
+     "cor2": "#7A4DE8"
+    },
+    {
+     "titulo": "CARROSSEL: ANTES E DEPOIS",
+     "cor": "#2F6BEB",
+     "cor2": "#0E8F9C"
+    }
+   ]
+  },
+  {
+   "tipo": "logo",
+   "batidas": 8,
+   "fundo": "escuro",
+   "tagline": "O seu negócio, agora, tem um *time*.",
+   "cta": "Fale com um especialista",
+   "tamanho": 175
+  }
+ ]
+}

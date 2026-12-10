@@ -1,0 +1,21 @@
+{
+  "_sobre": "Cópia das PECAS do motor-luna-v1 (motor.js). Cada parte: [cena, início, fim, velocidade]. Quando uma peça nova entrar no motor, copie aqui com os mesmos números.",
+  "L": { "nome": "Você pede. A Luna divide.", "duracao": 15,
+    "p": "Monta a campanha de dezembro da loja.",
+    "partes": [["a14v", 0, 2.4], ["t2", 2.4, 5.4], ["l16", 5.4, 9.6, 1.1], ["t2b", 9.6, 12.8], ["cta", 12.8, 15]],
+    "t2":  [{"e": 1.5, "peq": ["Você"]}, {"s": 1.46, "peq": ["A", "Luna"]}],
+    "t2b": [{"e": 1.6, "peq": ["O", "time", "faz"]}, {"s": 1.56, "peq": ["Você"]}],
+    "l16": {"blocos": 3, "destaque": 2.3} },
+  "1": { "nome": "Contratar? Ou ter um time.", "duracao": 6,
+    "p": "Preciso de ajuda, mas não dá pra contratar agora.",
+    "partes": [["a14v", 0, 2.0], ["t2", 2.0, 6]],
+    "t2": [{"e": 1.1, "peq": []}, {"s": 1.06, "e": 2.3, "peq": ["Fazer", "tudo"]}, {"s": 2.26, "peq": ["Ou", "ter", "um"]}] },
+  "2": { "nome": "Quem faz tudo não cresce.", "duracao": 6,
+    "p": "Hoje sou eu que faço tudo.",
+    "partes": [["a14v", 0, 1.8], ["t2", 1.8, 6]],
+    "t2": [{"e": 2.42, "peq": ["Quem", "faz", "tudo", "não"]}, {"s": 2.38, "peq": ["Um", "time", "inteiro."], "pre": 1}] },
+  "3": { "nome": "Por onde eu começo?", "duracao": 6,
+    "p": "Por onde eu começo?",
+    "partes": [["a14v", 0, 1.7], ["l16", 1.7, 4.4, 1.4], ["cta", 4.4, 6]],
+    "l16": {"blocos": 3, "destaque": 2.3} }
+}

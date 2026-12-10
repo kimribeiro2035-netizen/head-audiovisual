@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proposta · Central de aprovação no celular · ideia do inversedg.com · v1</title>
+<style>
+:root{--bg:#06060b;--lima:#c8e06a;--txt:#f3f1ff;--mut:rgba(243,241,255,.6);--vidro:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.04));--borda:rgba(255,255,255,.18)}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(1100px 600px at 50% -10%,#1f1840,var(--bg) 60%);color:var(--txt);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display",Inter,system-ui,sans-serif;letter-spacing:-.01em}
+main{max-width:1180px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:clamp(30px,5vw,52px);margin:6px 0 6px;line-height:1}h1 em{color:var(--lima);font-style:normal}
+.sub{color:var(--mut);font-size:16px;margin:0 0 20px}
+.tag{display:inline-block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.leg{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 26px}.leg span{padding:7px 12px;border-radius:999px;background:var(--vidro);border:1px solid var(--borda);font-size:13px}
+h2{font-size:24px;margin:38px 0 12px}
+.telas{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px;align-items:start}
+.tela figcaption{margin-top:12px;font-size:15px;line-height:1.4}.tela figcaption b{display:block;font-size:17px;margin-bottom:4px}
+figure{margin:0}
+.fone{width:300px;height:620px;margin:0 auto;border-radius:44px;border:10px solid #15141c;background:#050509;position:relative;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.08)}
+.fone::before{content:"";position:absolute;top:8px;left:50%;transform:translateX(-50%);width:90px;height:24px;border-radius:20px;background:#000;z-index:5}
+.scr{position:absolute;inset:0;padding:40px 14px 14px;overflow:hidden;font-size:12px}
+.pontos{font-weight:900;font-size:64px;line-height:.9;letter-spacing:-.04em;color:transparent;background:radial-gradient(circle,#fff 1.3px,transparent 1.6px) 0 0/5px 5px;-webkit-background-clip:text;background-clip:text;margin:0 0 6px}
+.faixa{font-size:10px;text-align:center;padding:6px;border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1);color:var(--mut);margin-bottom:10px}.faixa b{color:#ff8f9c}
+.pills{display:flex;gap:5px;padding:4px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);margin-bottom:12px}
+.pills i{font-style:normal;flex:1;text-align:center;padding:6px 0;border-radius:999px;font-size:10.5px;background:var(--vidro);border:1px solid rgba(255,255,255,.12)}.pills i.on{background:linear-gradient(180deg,rgba(255,255,255,.32),rgba(255,255,255,.1));border-color:rgba(255,255,255,.4)}
+.heroC{border-radius:22px;border:1px solid rgba(255,255,255,.1);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.01));padding:12px;margin-bottom:10px}
+.heroC h3{margin:2px 0 4px;font-size:20px;line-height:1.05}.heroC h3 span{color:rgba(255,255,255,.5)}
+.leque{position:relative;height:190px;margin:8px 0 4px}
+.leque div{position:absolute;bottom:6px;left:50%;width:96px;height:160px;border-radius:14px;border:1px solid rgba(255,255,255,.25);transform-origin:50% 120%;box-shadow:0 10px 30px rgba(0,0,0,.6);overflow:hidden;display:flex;align-items:flex-end;padding:6px;font-size:9px;font-weight:700}
+.leque .a{transform:translateX(-50%) rotate(-24deg) translateY(10px);background:linear-gradient(160deg,#3a2c6e,#141026)}
+.leque .b{transform:translateX(-50%) rotate(-12deg);background:linear-gradient(160deg,#2b4a3a,#0d1712)}
+.leque .c{transform:translateX(-50%) scale(1.12);z-index:3;background:radial-gradient(120px 80px at 50% 40%,rgba(200,224,106,.55),transparent),linear-gradient(160deg,#20202e,#0b0b12);border-color:rgba(200,224,106,.7)}
+.leque .d{transform:translateX(-50%) rotate(12deg);background:linear-gradient(160deg,#5a2a33,#170b0e)}
+.leque .e{transform:translateX(-50%) rotate(24deg) translateY(10px);background:linear-gradient(160deg,#2a3b5a,#0b0f17)}
+.dots{display:flex;justify-content:center;align-items:center;gap:5px}.dots i{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.3)}.dots i.on{width:7px;height:7px;background:#fff}.dots b{width:26px;height:26px;border-radius:50%;border:1px solid rgba(200,224,106,.5);background:rgba(200,224,106,.12);display:grid;place-items:center;font-size:12px}
+.btnG{display:block;text-align:center;padding:11px;border-radius:999px;background:var(--vidro);border:1px solid var(--borda);font-weight:700;font-size:12px;margin-top:8px;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.btnG.lima{background:linear-gradient(180deg,#dcef8e,#a9c94a);color:#14120a;border-color:#e4f5a0;box-shadow:0 0 22px rgba(200,224,106,.45)}
+.chips{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.chips i{font-style:normal;padding:6px 9px;border-radius:12px;background:var(--vidro);border:1px solid rgba(255,255,255,.14);font-size:10.5px}.chips i small{opacity:.55;margin-left:3px}.chips i.on{border-color:rgba(255,255,255,.45);background:linear-gradient(180deg,rgba(255,255,255,.3),rgba(255,255,255,.08))}
+.busca{display:flex;justify-content:space-between;padding:8px 10px;border-radius:12px;border:1px solid rgba(255,255,255,.14);color:var(--mut);font-size:10.5px}
+.grade{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.card .th{height:112px;border-radius:12px;border:1px solid rgba(255,255,255,.14);position:relative;overflow:hidden}
+.card .th::after{content:"▶";position:absolute;left:8px;bottom:6px;font-size:10px;opacity:.8}
+.card .st{position:absolute;right:6px;top:6px;font-size:9px;padding:2px 6px;border-radius:999px;background:rgba(0,0,0,.55)}
+.card .nm{display:flex;justify-content:space-between;align-items:center;margin-top:5px;font-size:10.5px;font-weight:600}.card .nm span{display:flex;gap:3px}.card .nm span i{font-style:normal;width:20px;height:20px;border-radius:7px;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;font-size:9px}
+.card small{color:var(--mut);font-size:9.5px}
+.g1{background:linear-gradient(160deg,#3a2c6e,#120f22)}.g2{background:linear-gradient(160deg,#2b4a3a,#0b140f)}.g3{background:linear-gradient(160deg,#5a2a33,#150a0d)}.g4{background:linear-gradient(160deg,#2a3b5a,#0a0e16)}
+.migalha{font-size:9.5px;color:var(--mut);margin-bottom:8px}
+.det .vid{height:250px;border-radius:16px;border:1px solid rgba(255,255,255,.15);background:radial-gradient(160px 120px at 50% 45%,rgba(200,224,106,.35),transparent),linear-gradient(160deg,#20202e,#08080d);display:grid;place-items:center;font-size:26px;position:relative}
+.det .vid small{position:absolute;bottom:8px;left:10px;font-size:9px;opacity:.7}
+.det h4{font-size:17px;margin:10px 0 2px}.det .sel{display:flex;gap:5px;margin:6px 0}.det .sel i{font-style:normal;font-size:9.5px;padding:4px 7px;border-radius:7px;border:1px solid rgba(255,255,255,.18);color:var(--mut)}
+.tres{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin-top:8px}.tres b{text-align:center;padding:12px 4px;border-radius:14px;font-size:11px;border:1px solid var(--borda);background:var(--vidro)}.tres .g{background:linear-gradient(180deg,#d6ec7e,#a9c94a);color:#14120a;box-shadow:0 0 18px rgba(200,224,106,.45)}.tres .r{color:#ffb3bd}.tres .a{color:#ffd166}
+.prog{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:10px;color:var(--mut)}.prog div{flex:1;height:5px;border-radius:9px;background:rgba(255,255,255,.12);overflow:hidden}.prog div i{display:block;height:100%;width:62%;background:var(--lima)}
+table{width:100%;border-collapse:collapse;font-size:15px;margin-top:6px}td,th{padding:11px 12px;border-bottom:1px solid rgba(255,255,255,.08);text-align:left;vertical-align:top}th{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);font-weight:600}
+.box{border-radius:20px;border:1px solid var(--borda);background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));padding:6px 14px;margin-top:8px}
+.fluxo{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:15px}.fluxo span{padding:10px 14px;border-radius:14px;background:var(--vidro);border:1px solid var(--borda)}.fluxo em{font-style:normal;opacity:.6}
+.nota{font-size:13px;color:var(--mut);margin-top:10px}
+</style></head><body><main>
+<span class="tag">Central de aprovação · celular · proposta v1 · ideia do Kim</span>
+<h1>A Central no celular, <em>no jeito do inversedg.com</em></h1>
+<p class="sub">O que achei no site e como fica na Central. 3 telas, uma por tarefa.</p>
+<div class="leg"><span>🟢 pronto</span><span>🟡 em andamento</span><span>🔴 precisa do Kim</span><span>🔵 informação</span></div>
+
+<h2>👀 O que o site faz bem</h2>
+<div class="box"><table>
+<tr><th>No inversedg.com</th><th>Por que funciona</th><th>Na Central</th></tr>
+<tr><td>Título gigante feito de pontos</td><td>Marca forte sem foto</td><td>"Central" em pontos no topo</td></tr>
+<tr><td>Faixa fina de aviso em cima</td><td>Uma linha, sempre visível</td><td>🔴 "3 pedidos esperam você"</td></tr>
+<tr><td>Menu em pílulas de vidro</td><td>Tudo à vista, um toque</td><td>Fila · Slides · Notas · Regras</td></tr>
+<tr><td>Carrossel em leque com bolinhas</td><td>Dá vontade de passar</td><td>As peças que esperam você, em leque</td></tr>
+<tr><td>Filtros com número</td><td>Você sabe o tamanho antes</td><td>Motion 6 · Luna 2 · Outros 1</td></tr>
+<tr><td>Grade de cards com ❤ e ⬇</td><td>Ação rápida sem abrir</td><td>Cards com ✓ e ✏️ direto</td></tr>
+<tr><td>Página do item: foto grande + 2 botões largos</td><td>Decisão clara</td><td>Vídeo grande + Entra / Ajustar / Não</td></tr>
+</table></div>
+
+<h2>📱 As 3 telas</h2>
+<div class="telas">
+<figure class="tela"><div class="fone"><div class="scr">
+<div class="pontos">Central</div>
+<div class="faixa"><b>🔴 3 pedidos esperam você</b> · abrir ›</div>
+<div class="pills"><i class="on">Início</i><i>Fila</i><i>Notas</i><i>Regras</i></div>
+<div class="heroC"><span class="tag" style="font-size:8.5px">✳ prioridade nº 1 · motores de motion</span><h3>Aprovar <span>em</span> 1 toque.</h3>
+<div class="leque"><div class="a">Kit 5</div><div class="b">Kit 1</div><div class="c">R01 v2 · 25 s</div><div class="d">Kit 2</div><div class="e">Squad</div></div>
+<div class="dots"><b>‹</b><i></i><i></i><i class="on"></i><i></i><i></i><b>›</b></div>
+<span class="btnG lima">▶ Começar a aprovar · 9</span></div>
+</div></div><figcaption><b>1 · Início</b>Abre e já mostra o que espera você, em leque. Deslize para os lados. O botão lima abre os slides.</figcaption></figure>
+
+<figure class="tela"><div class="fone"><div class="scr">
+<div class="pills"><i>Início</i><i class="on">Fila</i><i>Notas</i><i>Regras</i></div>
+<div style="font-size:22px;font-weight:800">A fila <small style="font-size:11px;padding:2px 7px;border:1px solid rgba(255,255,255,.2);border-radius:999px;vertical-align:middle">9</small></div>
+<div class="chips"><i class="on">Todos<small>9</small></i><i>Motion<small>6</small></i><i>Luna<small>2</small></i><i>Outros<small>1</small></i><i>⏸<small>0</small></i></div>
+<div class="busca"><span>🔍 Ache um pedido</span><span>Mais novo ▾</span></div>
+<div class="grade">
+<div class="card"><div class="th g1"><span class="st">🔴 novo</span></div><div class="nm">Kit 1 · Insta<span><i>✓</i><i>✏️</i></span></div><small>Motion · 6 kits</small></div>
+<div class="card"><div class="th g2"><span class="st">🔴 novo</span></div><div class="nm">R01 v2<span><i>✓</i><i>✏️</i></span></div><small>Motion · 25 s</small></div>
+<div class="card"><div class="th g3"><span class="st">🟡 2 de 27</span></div><div class="nm">Squad · motores<span><i>✓</i><i>✏️</i></span></div><small>Motion · 27 motores</small></div>
+<div class="card"><div class="th g4"><span class="st">🔴 novo</span></div><div class="nm">Intro pixelate<span><i>✓</i><i>✏️</i></span></div><small>Future Club</small></div>
+</div></div></div><figcaption><b>2 · Fila</b>Filtros com número, grade de 2 colunas com o vídeo tocando mudo. ✓ aprova sem abrir. ✏️ abre a nota.</figcaption></figure>
+
+<figure class="tela"><div class="fone"><div class="scr det">
+<div class="migalha">Fila › Motion › Kits de letra › Kit 2</div>
+<div class="vid">▶<small>tocando · 5 s · 9:16</small></div>
+<span class="tag" style="font-size:8.5px">Motion · Kits de letra v2</span>
+<h4>Kit 2 · Mecanismo ao vivo</h4>
+<div class="sel"><i>L2 · T5 · T7</i><i>Texto de interface</i></div>
+<div class="tres"><b class="g">Entra ⭐</b><b class="a">Ajustar ✍️</b><b class="r">Não entra</b></div>
+<span class="btnG">📎 Nota com print</span>
+<div class="prog"><span>2 de 6</span><div><i></i></div><span>faltam 4</span></div>
+</div></div><figcaption><b>3 · Pedido aberto</b>Vídeo grande em cima, 3 botões largos no polegar, nota com print e "2 de 6 · faltam 4" sempre à vista.</figcaption></figure>
+</div>
+
+<h2>🔁 Como o Kim usa</h2>
+<div class="fluxo"><span>📲 Abre no celular</span><em>→</em><span>👀 Leque com o que espera</span><em>→</em><span>▶ Começar a aprovar</span><em>→</em><span>👆 Entra · Ajustar · Não</span><em>→</em><span>🏁 Posso enviar?</span><em>→</em><span>🟢 Times recebem</span></div>
+
+<h2>🧭 O que muda e o que não muda</h2>
+<div class="box"><table>
+<tr><th>Fica igual</th><th>Muda só no celular</th><th>⚠️ Limites e riscos</th></tr>
+<tr><td>Banco, rascunhos salvos na hora, "Posso enviar?" no fim, slides no computador</td><td>Início em leque, menu em pílulas, fila em grade de 2, botões no polegar</td><td>Muitos vídeos tocando juntos pesam no celular: na grade só toca o que está na tela. Publicar recarrega a Central, então só publico quando você não estiver aprovando. Ainda não testei no seu iPhone.</td></tr>
+</table></div>
+
+<h2>🔵 Antes de construir</h2>
+<div class="box"><table>
+<tr><th>Ponto</th><th>Minha recomendação</th></tr>
+<tr><td>Título gigante em pontos</td><td>Usar só no Início. Nas outras telas, título normal para caber mais.</td></tr>
+<tr><td>Cores</td><td>As da Central (lima, vidro, fundo escuro). Do site levo o jeito, não a marca.</td></tr>
+<tr><td>Prazo</td><td>Não passa na frente da prioridade nº 1 (motores de motion). Faço nas brechas.</td></tr>
+</table></div>
+<p class="nota">Referência: inversedg.com (estudado em 06/12). Nada do site é copiado: nem logo, nem imagens, nem textos.</p>
+</main></body></html>

@@ -1,0 +1,26 @@
+{
+ "palavras": [
+  {"de": 0.70, "ate": 2.15, "linha": "chegou a", "palavra": "Temporada", "pos": "atras"},
+  {"de": 5.30, "ate": 6.35, "linha": "agora com a", "palavra": "VMF", "pos": "atras", "tamanho": 330},
+  {"de": 7.15, "ate": 8.45, "linha": "o reel sai", "palavra": "Editado", "pos": "atras"},
+  {"de": 11.90, "ate": 13.25, "linha": "me", "palavra": "Acompanha", "pos": "atras"}
+ ],
+ "icones": [
+  {"de": 2.05, "ate": 4.55, "itens": [
+    {"icone": "stethoscope_3d.png", "em": 2.36},
+    {"icone": "scissors_3d.png", "em": 2.96},
+    {"icone": "clapper_board_3d.png", "em": 3.64}]}
+ ],
+ "contadores": [
+  {"de": 8.55, "ate": 11.70, "titulo": "Tempo de edição por reel", "barras": [
+    {"rotulo": "Antes", "valor": 240, "formato": "tempo", "cor": "neutra", "em": 9.75},
+    {"rotulo": "Com a VMF", "valor": 3, "formato": "tempo", "cor": "marca", "em": 10.50}]}
+ ],
+ "zoom": [
+  {"de": 0.70, "ate": 2.00, "escala": 1.12},
+  {"de": 5.30, "ate": 6.20, "escala": 1.18},
+  {"de": 7.15, "ate": 8.30, "escala": 1.10},
+  {"de": 11.90, "ate": 13.30, "escala": 1.14}
+ ],
+ "assinatura": {"de": 12.05}
+}

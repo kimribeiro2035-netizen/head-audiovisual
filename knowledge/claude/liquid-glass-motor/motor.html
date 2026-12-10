@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VMF · motor Liquid Glass</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body { margin: 0; height: 100%; background: #000; color: #f5f5f7; font: 14px/1.4 system-ui, "Segoe UI", sans-serif; overflow: hidden; }
+  canvas#saida { display: block; }
+  body.previa { display: flex; flex-direction: column; align-items: center; background: #0b0c0d; }
+  body.previa canvas#saida { margin: auto; }
+  #barra { display: none; width: 100%; box-sizing: border-box; gap: 12px; align-items: center; padding: 10px 14px; background: #131416; border-top: 1px solid #ffffff14; }
+  body.previa #barra { display: flex; }
+  #tocar { width: 40px; height: 34px; border: 0; border-radius: 9px; background: #E9F56A; color: #0a0a0a; font-size: 13px; cursor: pointer; }
+  #cursor { flex: 1; accent-color: #E9F56A; }
+  #tempo { font: 500 12px ui-monospace, Menlo, monospace; min-width: 62px; text-align: right; color: #ffffffb0; }
+  #nome { font-weight: 600; white-space: nowrap; }
+  #erro, #solte { position: fixed; inset: 0; display: grid; place-items: center; text-align: center; padding: 32px; font-size: 16px; }
+  #solte { display: none; color: #ffffffb0; }
+  body.espera #solte { display: grid; }
+  #erro { background: #150606; color: #ffb4a8; }
+  #erro[hidden] { display: none; }
+</style>
+</head>
+<body>
+<canvas id="saida"></canvas>
+<div id="barra"><button id="tocar" type="button" aria-label="Tocar ou pausar">❚❚</button><span id="nome"></span><input id="cursor" type="range" min="0" value="0" aria-label="Tempo"><span id="tempo">0.00 s</span></div>
+<div id="solte">Arraste um plano (.json) para cá.<br>Ou abra pelo gravador: python3 gravar.py planos/vmf-demo.json --previa</div>
+<div id="erro" hidden></div>
+<script src="lib/own-presets.js"></script>
+<script src="lib/agentic-liquid-glass.js"></script>
+<script src="lib/vp-glass-3d.js"></script>
+<script src="motor.js"></script>
+</body>
+</html>

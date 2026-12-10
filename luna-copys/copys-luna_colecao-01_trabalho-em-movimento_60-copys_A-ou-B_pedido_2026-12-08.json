@@ -1,0 +1,1634 @@
+{
+ "pedido_id": "p-luna-copys-colecao01-0812",
+ "titulo": "Copys Luna · Coleção 01 \"Trabalho em movimento\" · 60 copys · A ou B",
+ "para_que_serve": "Escolher quais copys entram no fluxo de criativos Luna (leva de 3 criativos por semana). Cada copy: A = como está no PDF, B = versão um pouco maior feita pelo Claude, R = reprovar.",
+ "fonte": "Luna-Motion.pdf (Coleção 01 · 6 campanhas × 10 copys)",
+ "como_responder": "{\"escolhas\":{\"1\":\"A\",\"2\":\"B\",\"3\":\"R\",...},\"nota\":\"\"}",
+ "avisos": [
+  "Marca no feminino, \"a Luna\", nas versões A e B (decisão do Kim, 08/12). A versão A só muda nisso em relação ao PDF.",
+  "Todas fecham com \"Luna. Começar 7 dias grátis.\" (sem especialista, sem link da bio).",
+  "Itens com risco estão marcados em vermelho: citam marcas (Claude, ChatGPT), \"10x\" ou promessas a confirmar."
+ ],
+ "itens": [
+  {
+   "n": 1,
+   "id": "copy-01",
+   "campanha": "01 / SOZINHO",
+   "titulo": "Três trabalhos, uma manhã",
+   "tela_primeiro_segundo": "O trabalho de três pessoas. Antes de você sentar.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "três blocos se formam ao mesmo tempo: e-mail, página, suporte. O sol sobe por cima. Quando amanhece, os três já estão prontos.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Um escreve os e-mails. Outro monta a página. Outro responde o suporte. A Luna faz os três enquanto você dorme. Você só revisa.",
+     "palavras": 23,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Um escreve os e-mails. Outro monta a página. Outro responde o suporte. A Luna faz os três ao mesmo tempo, antes de você começar o dia. Quando você senta, está tudo pronto. Você só revisa e aprova.",
+     "palavras": 37,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "\"enquanto você dorme\": só vale se a Luna roda com o computador ligado e sem você. Confirmar."
+  },
+  {
+   "n": 2,
+   "id": "copy-02",
+   "campanha": "01 / SOZINHO",
+   "titulo": "O e-mail que era seu",
+   "tela_primeiro_segundo": "Esse e-mail era seu. Não é mais.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma caixa de entrada vazia se enche de rascunhos prontos, um após o outro, sem ninguém digitando.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Responder, cobrar, agradecer. O que você fazia um por um, um agente faz de manhã. Automatiza o e-mail. Você aprova o que sai.",
+     "palavras": 23,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Responder, cobrar, agradecer. O que você fazia um por um, todo dia, um agente faz de manhã, no tom que você já usa. A Luna automatiza o e-mail. Nada sai sem você ver. Você aprova o que sai.",
+     "palavras": 38,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 3,
+   "id": "copy-03",
+   "campanha": "01 / SOZINHO",
+   "titulo": "A página que ficou para depois",
+   "tela_primeiro_segundo": "A página não ficou para depois.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um retângulo vazio vira página: título, oferta, botão. Ao lado, o e-mail e o suporte terminam no mesmo tempo.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Enquanto você faria uma coisa, a Luna faz as outras. Página, e-mail e suporte, juntos. O trabalho de um time pequeno, no seu computador.",
+     "palavras": 24,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Enquanto você faria uma coisa, a Luna faz as outras. A página ganha título, oferta e botão. Ao lado, o e-mail e o suporte andam juntos. O trabalho de um time pequeno, no seu computador, sem esperar a sua vez.",
+     "palavras": 40,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 4,
+   "id": "copy-04",
+   "campanha": "01 / SOZINHO",
+   "titulo": "O suporte não espera você",
+   "tela_primeiro_segundo": "O cliente perguntou. A resposta já está pronta.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma pergunta entra. Uma resposta se escreve sozinha e para numa etiqueta: Esperando você.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna automatiza a resposta de suporte com o tom que você já ensinou. Você não explica de novo. Você só solta o que está certo.",
+     "palavras": 26,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "O cliente pergunta. A Luna escreve a resposta de suporte com o tom que você já ensinou. Você não explica de novo, não começa do zero. A resposta fica esperando você. Você só solta o que está certo.",
+     "palavras": 38,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 5,
+   "id": "copy-05",
+   "campanha": "01 / SOZINHO",
+   "titulo": "Você é uma pessoa",
+   "tela_primeiro_segundo": "Você é uma pessoa. O expediente não precisa ser.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma figura vira três faixas de trabalho correndo juntas.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "E-mail, página e suporte não cabem numa pessoa só de manhã. Cabem em três agentes. A Luna faz o trabalho de várias pessoas. Você entra para revisar.",
+     "palavras": 27,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "E-mail, página e suporte não cabem numa pessoa só de manhã. Cabem em três agentes, cada um na sua função. A Luna faz o trabalho de várias pessoas ao mesmo tempo. Você deixa de produzir tudo e entra só para revisar.",
+     "palavras": 41,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 6,
+   "id": "copy-06",
+   "campanha": "01 / SOZINHO",
+   "titulo": "Antes do café",
+   "tela_primeiro_segundo": "O café ainda não ficou pronto. O trabalho, sim.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "três entregas se completam mais rápido do que uma xícara enche.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna automatiza a produção da manhã. Quando você abre o computador, o e-mail, a página e o suporte já estão feitos.",
+     "palavras": 22,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna automatiza a produção da manhã. Enquanto o café passa, os agentes trabalham. Quando você abre o computador, o e-mail, a página e o suporte já estão feitos. Seu dia começa na revisão, não no zero.",
+     "palavras": 37,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 7,
+   "id": "copy-07",
+   "campanha": "01 / SOZINHO",
+   "titulo": "A segunda não começa do zero",
+   "tela_primeiro_segundo": "Segunda de novo. O trabalho, não.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "o calendário vira. As mesmas três tarefas caem prontas, com conteúdo novo.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Você pediu uma vez. A Luna repete toda semana: escreve, monta, responde. Automatiza o que você refaria na mão.",
+     "palavras": 19,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Você pediu uma vez. A Luna repete toda semana: escreve, monta, responde, com conteúdo novo a cada segunda. Automatiza o que você refaria na mão. A semana começa com o trabalho andando, não com uma lista.",
+     "palavras": 36,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 8,
+   "id": "copy-08",
+   "campanha": "01 / SOZINHO",
+   "titulo": "Sem abrir o chat",
+   "tela_primeiro_segundo": "Zero chat. Três entregas.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma janela de chat se desfaz. No lugar, três arquivos prontos.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Você não cola pedido no Claude. A Luna pega a função que já está salva e faz o trabalho. E-mail, página, suporte.",
+     "palavras": 22,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Você não cola pedido no Claude toda manhã. A Luna pega a função que já está salva e faz o trabalho sozinho. E-mail, página, suporte. Três entregas prontas, sem abrir uma janela de chat.",
+     "palavras": 34,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "Cita a marca Claude no anúncio."
+  },
+  {
+   "n": 9,
+   "id": "copy-09",
+   "campanha": "01 / SOZINHO",
+   "titulo": "O que você repetia",
+   "tela_primeiro_segundo": "O que você repetia todo dia, a Luna faz.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "a mesma sequência de cliques toca sozinha e vira três resultados diferentes.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Automatiza o serviço manual da manhã. Vários agentes, várias entregas, ao mesmo tempo. Você revisa o que sai.",
+     "palavras": 18,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna automatiza o serviço manual da manhã. Os mesmos cliques que você repetia todo dia, agora feitos por agentes. Vários agentes, várias entregas, ao mesmo tempo. Você só revisa o que sai.",
+     "palavras": 33,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 10,
+   "id": "copy-10",
+   "campanha": "01 / SOZINHO",
+   "titulo": "A manhã deixa de ser produção",
+   "tela_primeiro_segundo": "A manhã chega feita.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "a palavra PRODUZIR sai do quadro. Entra REVISAR, em cima de três entregas prontas.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna faz o trabalho de quem produziria o e-mail, a página e o suporte. Você acorda e escolhe o que revisar.",
+     "palavras": 22,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna faz o trabalho de quem produziria o e-mail, a página e o suporte. Os três ficam prontos antes de você precisar deles. Você acorda, abre o computador e escolhe o que revisar. A manhã deixa de ser produção.",
+     "palavras": 40,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 11,
+   "id": "copy-11",
+   "campanha": "02 / CLAUDE",
+   "titulo": "Você paga uma conversa",
+   "tela_primeiro_segundo": "Você paga o Claude para uma conversa. O trabalho precisa de três.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um balão de chat se divide em três agentes trabalhando na mesma conta.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Um pesquisa o cliente. Outro escreve a proposta. Outro revisa o preço. Ao mesmo tempo. Claude ou ChatGPT. A Luna faz os três na conta que você já tem.",
+     "palavras": 29,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Um pesquisa o cliente. Outro escreve a proposta. Outro revisa o preço. Tudo ao mesmo tempo, não um depois do outro. Claude ou ChatGPT. A Luna faz os três na conta que você já tem, sem pagar outra IA.",
+     "palavras": 39,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "Cita Claude e ChatGPT. Afirma que roda na conta que a pessoa já tem: confirmar."
+  },
+  {
+   "n": 12,
+   "id": "copy-12",
+   "campanha": "02 / CLAUDE",
+   "titulo": "Você era o meio de campo",
+   "tela_primeiro_segundo": "Parar de copiar do Claude e colar no ChatGPT.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um texto salta de uma janela para outra, na sua mão. A mão sai. Os dois agentes se passam o texto sozinhos. Nota de produção · Claude e ChatGPT são contas distintas.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Hoje você é quem liga um chat no outro. A Luna automatiza essa passagem. O trabalho de duas pessoas, numa conta só.",
+     "palavras": 22,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Hoje você é quem liga um chat no outro: copia daqui, cola ali, ajusta, repete. A Luna automatiza essa passagem. Os agentes se passam o texto sozinhos. O trabalho de duas pessoas, numa conta só, sem você no meio.",
+     "palavras": 39,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "Cita Claude e ChatGPT. O próprio PDF avisa: são contas distintas."
+  },
+  {
+   "n": 13,
+   "id": "copy-13",
+   "campanha": "02 / CLAUDE",
+   "titulo": "O preço errado",
+   "tela_primeiro_segundo": "Um escreveu. Outro achou o preço errado.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "R$ 900 não encaixa em R$ 600. O terceiro agente troca o número. A proposta fecha.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Sozinho no chat, o erro passa. Com a Luna, um agente revisa o que o outro fez. O trabalho de um revisor, na mesma assinatura.",
+     "palavras": 25,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Sozinho no chat, o erro passa e chega no cliente. Com a Luna, um agente escreve e outro revisa o que ele fez. O preço errado é corrigido antes de sair. O trabalho de um revisor, na mesma assinatura.",
+     "palavras": 39,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 14,
+   "id": "copy-14",
+   "campanha": "02 / CLAUDE",
+   "titulo": "Uma conta, três cargos",
+   "tela_primeiro_segundo": "Uma conta de IA. Três pessoas de trabalho.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um cabo só acende três cargos: Pesquisa, Redação, Revisão. Cada um entrega a sua parte.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna não te dá outra IA. Ela transforma a que você já paga em vários agentes. Cada um com uma função. Todos ao mesmo tempo.",
+     "palavras": 26,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna não te dá outra IA. Ela transforma a que você já paga em vários agentes: pesquisa, redação, revisão. Cada um com uma função. Todos ao mesmo tempo. Uma conta trabalhando como três pessoas.",
+     "palavras": 35,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 15,
+   "id": "copy-15",
+   "campanha": "02 / CLAUDE",
+   "titulo": "Explicar três vezes",
+   "tela_primeiro_segundo": "Você explica uma vez. Os três já sabem.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um briefing entra. Três agentes usam o mesmo texto sem você repetir.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "No chat, cada conversa nova esquece. Na Luna, a função fica salva. Pesquisa, escrita e revisão andam sem você reexplicar.",
+     "palavras": 20,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "No chat, cada conversa nova esquece o que você explicou. Na Luna, a função fica salva. Você explica uma vez, e pesquisa, escrita e revisão andam juntas, sem você reexplicar nada. O briefing vale para os três.",
+     "palavras": 37,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 16,
+   "id": "copy-16",
+   "campanha": "02 / CLAUDE",
+   "titulo": "Não é uma coisa de cada vez",
+   "tela_primeiro_segundo": "Uma conversa faz uma coisa. A Luna faz três.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma fila de tarefas se abre em três pistas.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Automatiza o que você faria em três conversas seguidas. Claude ou ChatGPT, pelo Codex. O trabalho sai junto.",
+     "palavras": 18,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Automatiza o que você faria em três conversas seguidas, esperando uma terminar para começar a outra. Claude ou ChatGPT, pelo Codex. Os agentes trabalham juntos, e o trabalho sai de uma vez.",
+     "palavras": 32,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "\"pelo Codex\": confirmar se é assim que a Luna funciona hoje."
+  },
+  {
+   "n": 17,
+   "id": "copy-17",
+   "campanha": "02 / CLAUDE",
+   "titulo": "A proposta inteira",
+   "tela_primeiro_segundo": "A proposta não é um chat. É três trabalhos.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "pesquisa, texto e revisão se empilham num único documento.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna bota um agente em cada parte. Você deixa de ser quem monta a proposta na mão. Eles montam. Você lê o resultado.",
+     "palavras": 24,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna bota um agente em cada parte da proposta: um pesquisa, um escreve, um revisa. Você deixa de ser quem monta tudo na mão. Eles montam, juntos. Você lê o resultado pronto e decide o que envia.",
+     "palavras": 38,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 18,
+   "id": "copy-18",
+   "campanha": "02 / CLAUDE",
+   "titulo": "Frase genérica morre",
+   "tela_primeiro_segundo": "“Soluções para seu negócio” não sai mais.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "a frase genérica é empurrada por um dado do cliente. O revisor sublinha a frase nova.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Um agente pesquisa o cliente. Outro escreve com esse dado. Outro corta o genérico. Três funções. Uma conta.",
+     "palavras": 18,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Um agente pesquisa o cliente. Outro escreve com esse dado. Outro corta o genérico e sublinha o que importa. Três funções. Uma conta. A proposta sai com a cara do cliente, não com frase de modelo.",
+     "palavras": 36,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 19,
+   "id": "copy-19",
+   "campanha": "02 / CLAUDE",
+   "titulo": "Claude ou ChatGPT",
+   "tela_primeiro_segundo": "Claude ou ChatGPT. O trabalho é o mesmo: vários ao mesmo tempo.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "dois nomes acendem. De cada um saem três agentes.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna usa a conta que você já paga. Não troca a sua IA. Multiplica o que ela faz. O trabalho de várias pessoas, na mesma assinatura.",
+     "palavras": 27,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna usa a conta que você já paga. Não troca a sua IA. Multiplica o que ela faz: em vez de uma conversa, vários agentes trabalhando juntos. O trabalho de várias pessoas, na mesma assinatura.",
+     "palavras": 36,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "Cita Claude e ChatGPT."
+  },
+  {
+   "n": 20,
+   "id": "copy-20",
+   "campanha": "02 / CLAUDE",
+   "titulo": "Três chats viram uma entrega",
+   "tela_primeiro_segundo": "Três conversas. Uma proposta.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "três janelas se fecham e sobra um arquivo.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Você não administra os chats. A Luna administra os agentes. Pesquisa, escrita, revisão. Automatiza a passagem entre eles.",
+     "palavras": 18,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Você não administra os chats. A Luna administra os agentes. Pesquisa, escrita, revisão, cada um no seu lugar. Ela automatiza a passagem entre eles. Três conversas viram uma proposta só, pronta para você ler.",
+     "palavras": 34,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 21,
+   "id": "copy-21",
+   "campanha": "03 / MANUAL",
+   "titulo": "O que você faz na internet",
+   "tela_primeiro_segundo": "O que você faz na internet, a Luna faz.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma frase desce e vira cliques: abrir, filtrar, baixar. O arquivo cai na pasta.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Automatiza o serviço manual. Você pede. O agente abre o site, preenche, baixa e deixa o arquivo pronto. O trabalho chato sai da sua mão.",
+     "palavras": 25,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna automatiza o serviço manual. Você pede. O agente abre o site, filtra, preenche, baixa e deixa o arquivo pronto na pasta certa. O trabalho chato sai da sua mão e você fica com o resultado.",
+     "palavras": 37,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 22,
+   "id": "copy-22",
+   "campanha": "03 / MANUAL",
+   "titulo": "A frase vira arquivo",
+   "tela_primeiro_segundo": "Você pede. O arquivo cai na pasta.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "“Baixe o relatório de maio” se parte em ações. BAIXE executa. MAIO recorta. O PDF aterrissa em Maio.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Não é um chat explicando o passo a passo. A Luna faz o passo a passo no seu computador. Você pediu uma vez.",
+     "palavras": 23,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Não é um chat explicando o passo a passo para você fazer. A Luna faz o passo a passo no seu computador: abre, baixa, salva. Você pediu uma vez. O arquivo cai na pasta, com o nome certo.",
+     "palavras": 38,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 23,
+   "id": "copy-23",
+   "campanha": "03 / MANUAL",
+   "titulo": "Os cliques saem de você",
+   "tela_primeiro_segundo": "Abrir. Filtrar. Baixar. Isso era você.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma fila de cliques anda sozinha e termina num arquivo nomeado.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna automatiza a sequência que você repetia. O trabalho de quem operava o site, feito por um agente.",
+     "palavras": 19,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna automatiza a sequência que você repetia: abrir, filtrar, baixar. O trabalho de quem operava o site, feito por um agente, do primeiro clique ao arquivo nomeado. Você só abre o resultado.",
+     "palavras": 33,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 24,
+   "id": "copy-24",
+   "campanha": "03 / MANUAL",
+   "titulo": "A planilha se preenche",
+   "tela_primeiro_segundo": "A planilha não espera você.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "números saem de uma tabela e entram nas células vazias.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Copiar de um site para uma planilha é serviço manual. A Luna faz essa passagem. Você confere o resultado, não digita linha por linha.",
+     "palavras": 24,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Copiar de um site para uma planilha é serviço manual, linha por linha. A Luna faz essa passagem para você. Os números saem da tabela e entram nas células certas. Você confere o resultado, não digita.",
+     "palavras": 36,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 25,
+   "id": "copy-25",
+   "campanha": "03 / MANUAL",
+   "titulo": "O chat só explica",
+   "tela_primeiro_segundo": "O Claude explica. A Luna faz.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um balão de \"veja como fazer\" vira uma esteira. O documento chega do outro lado.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Se dá para fazer no computador, um agente faz. Automatiza o que você faria com o tutorial aberto do lado.",
+     "palavras": 20,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "O chat te dá o tutorial. Você ainda faz cada passo. Com a Luna, se dá para fazer no computador, um agente faz. Automatiza o que você faria com o tutorial aberto do lado. O documento chega pronto.",
+     "palavras": 38,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "Cita a marca Claude (\"O Claude explica\")."
+  },
+  {
+   "n": 26,
+   "id": "copy-26",
+   "campanha": "03 / MANUAL",
+   "titulo": "Vários manuais ao mesmo tempo",
+   "tela_primeiro_segundo": "Um de você. Vários trabalhos manuais.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "quatro tarefas de computador andam juntas: baixar, cadastrar, renomear, responder.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna põe um agente em cada serviço manual. O que levaria a sua tarde inteira anda em paralelo.",
+     "palavras": 19,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna põe um agente em cada serviço manual: baixar, cadastrar, renomear, responder. O que levaria a sua tarde inteira anda em paralelo, tudo ao mesmo tempo. Sua tarde volta para você.",
+     "palavras": 32,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 27,
+   "id": "copy-27",
+   "campanha": "03 / MANUAL",
+   "titulo": "O cadastro",
+   "tela_primeiro_segundo": "O último campo não fica para você.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um formulário se completa sozinho a partir da ficha do produto. Para antes de enviar.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Cadastrar, preencher, repetir dado. A Luna automatiza o formulário. O envio fica com você.",
+     "palavras": 14,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Cadastrar, preencher, repetir o mesmo dado em cada campo. A Luna automatiza o formulário a partir da ficha que você já tem. Ela preenche até o último campo e para. O envio fica com você.",
+     "palavras": 35,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 28,
+   "id": "copy-28",
+   "campanha": "03 / MANUAL",
+   "titulo": "Chega de final_final",
+   "tela_primeiro_segundo": "Chega de arquivo final_final_agora_vai.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um nó de nomes se desenrola. Cada mês cai na pasta certa.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Organizar o que você baixou também é trabalho manual. A Luna faz. Você pede a regra uma vez.",
+     "palavras": 18,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Organizar o que você baixou também é trabalho manual: renomear, separar, mover. A Luna faz. Você pede a regra uma vez, e cada arquivo cai na pasta certa, com o nome certo. Acabou o final_final.",
+     "palavras": 35,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 29,
+   "id": "copy-29",
+   "campanha": "03 / MANUAL",
+   "titulo": "Em português, sem código",
+   "tela_primeiro_segundo": "Você pede em português. Ela clica.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma frase comum vira cursor, clique, download.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Sem código. Sem montar fluxo. A Luna automatiza o que você descreveria para um assistente. O trabalho sai feito.",
+     "palavras": 19,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Sem código. Sem montar fluxo. Sem aprender ferramenta. A Luna automatiza o que você descreveria para um assistente, em português, do seu jeito. Ela clica, preenche e baixa. O trabalho sai feito.",
+     "palavras": 32,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 30,
+   "id": "copy-30",
+   "campanha": "03 / MANUAL",
+   "titulo": "O trabalho manual acaba",
+   "tela_primeiro_segundo": "Pare de fazer o trabalho manual da internet.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma lista de tarefas risca sozinha. No lugar, arquivos prontos.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "É isso que a Luna é. Automatiza o que você faz no computador. Vários agentes, várias tarefas, ao mesmo tempo.",
+     "palavras": 20,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "É isso que a Luna é. Automatiza o que você faz no computador: os cliques, as cópias, os downloads, os cadastros. Vários agentes, várias tarefas, ao mesmo tempo. A sua lista se risca sozinha.",
+     "palavras": 34,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 31,
+   "id": "copy-31",
+   "campanha": "04 / ORQUESTRAR",
+   "titulo": "Uma frase monta o time",
+   "tela_primeiro_segundo": "Você diz o que quer. A Luna monta o time.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "“Toda segunda quero uma proposta revisada” vira cargos, ligações e um relógio. Uma entrega percorre o caminho.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Ela cria os agentes, dá um cargo a cada um e liga um no outro. O trabalho de várias pessoas, montado numa frase.",
+     "palavras": 23,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Ela cria os agentes, dá um cargo a cada um e liga um no outro: pesquisa, redação, revisão. Você não desenha nada. O trabalho de várias pessoas, montado numa frase, rodando no horário que você pediu.",
+     "palavras": 36,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 32,
+   "id": "copy-32",
+   "campanha": "04 / ORQUESTRAR",
+   "titulo": "Você não é o fio",
+   "tela_primeiro_segundo": "Você deixou de ser quem passa o trabalho.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "copiar e colar entre janelas para. Uma seta liga pesquisa a redação, redação a revisão.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna orquestra. Um termina, o próximo começa. Automatiza a passagem que hoje é você.",
+     "palavras": 15,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna orquestra. Um agente termina, o próximo começa, sem ninguém copiar e colar. Pesquisa passa para redação, redação passa para revisão. Automatiza a passagem que hoje é você.",
+     "palavras": 29,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 33,
+   "id": "copy-33",
+   "campanha": "04 / ORQUESTRAR",
+   "titulo": "Toda segunda, sozinho",
+   "tela_primeiro_segundo": "Montou uma vez. Roda toda segunda.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "a trilha dá a volta. A data muda. O fluxo não.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Você não remonta o time toda semana. A Luna marca a hora e os agentes fazem de novo. O trabalho recorrente de várias pessoas, automático.",
+     "palavras": 25,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Você não remonta o time toda semana. Montou uma vez, e a Luna marca a hora. Toda segunda, os agentes fazem de novo, com a data nova. O trabalho recorrente de várias pessoas, automático.",
+     "palavras": 34,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 34,
+   "id": "copy-34",
+   "campanha": "04 / ORQUESTRAR",
+   "titulo": "Sem código",
+   "tela_primeiro_segundo": "Orquestrar agentes, sem escrever código.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma linha de código se desfaz. No lugar, cargos ligados por uma frase.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Você pede. A Luna cria, liga e faz rodar. O trabalho de quem montaria o fluxo, feito na conversa.",
+     "palavras": 19,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Você pede, em português. A Luna cria os agentes, liga um no outro e faz rodar. Sem linha de código, sem diagrama. O trabalho de quem montaria o fluxo, feito na própria conversa.",
+     "palavras": 33,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 35,
+   "id": "copy-35",
+   "campanha": "04 / ORQUESTRAR",
+   "titulo": "O pedido cria os cargos",
+   "tela_primeiro_segundo": "O pedido vira cargo. O cargo faz o trabalho.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "palavras do pedido ganham nome: Pesquisa, Redação, Revisão. Cada uma entrega a sua parte.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Não é você contratando um por um. A Luna separa a ideia em tarefas e põe um agente em cada uma.",
+     "palavras": 21,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Não é você contratando um por um nem explicando para cada um. A Luna separa a ideia em tarefas e põe um agente em cada uma: pesquisa, redação, revisão. Cada um entrega a sua parte.",
+     "palavras": 35,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 36,
+   "id": "copy-36",
+   "campanha": "04 / ORQUESTRAR",
+   "titulo": "Passa sozinho",
+   "tela_primeiro_segundo": "Pesquisa passa. Redação recebe. Revisão fecha.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um pacote muda de forma em cada estação e vira arquivo no fim.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Isso é orquestrar. A Luna automatiza a passagem entre os agentes. Você não fica no meio.",
+     "palavras": 16,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Isso é orquestrar. Cada agente faz a sua parte e entrega para o próximo. A Luna automatiza a passagem entre eles, do pedido ao arquivo final. Você não fica no meio. Só recebe o resultado.",
+     "palavras": 35,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 37,
+   "id": "copy-37",
+   "campanha": "04 / ORQUESTRAR",
+   "titulo": "Uma regra, o time inteiro",
+   "tela_primeiro_segundo": "Você explica a regra uma vez. Todos seguem.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma instrução vira onda e atravessa três documentos. Os três ficam no mesmo padrão.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna guarda o que você ensinou e aplica em cada agente. O trabalho de alinhar várias pessoas, automático.",
+     "palavras": 19,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna guarda o que você ensinou e aplica em cada agente, em cada entrega. Uma regra, explicada uma vez, e o time inteiro segue o mesmo padrão. O trabalho de alinhar várias pessoas, automático.",
+     "palavras": 35,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 38,
+   "id": "copy-38",
+   "campanha": "04 / ORQUESTRAR",
+   "titulo": "Encaixa uma etapa",
+   "tela_primeiro_segundo": "Quer mais uma pessoa no fluxo? Uma frase.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "o trilho abre. Uma etapa nova encaixa entre redação e entrega. O percurso roda de novo.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna remonta a orquestração quando você pede. Sem recomeçar do zero. Sem código.",
+     "palavras": 14,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Quer mais uma etapa no fluxo? Uma frase. A Luna remonta a orquestração quando você pede e encaixa a etapa nova no lugar certo. Sem recomeçar do zero. Sem código. O percurso roda de novo.",
+     "palavras": 35,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 39,
+   "id": "copy-39",
+   "campanha": "04 / ORQUESTRAR",
+   "titulo": "O trabalho de um time, numa conta",
+   "tela_primeiro_segundo": "O trabalho de um time. Na IA que você já paga.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "vários cargos acendem a partir de um único cabo: sua conta.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna não troca a sua IA. Ela faz essa conta trabalhar como várias pessoas, cada uma na sua função, ao mesmo tempo.",
+     "palavras": 23,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna não troca a sua IA. Ela faz a conta que você já paga trabalhar como várias pessoas, cada uma na sua função, ao mesmo tempo. Pesquisa, redação, revisão. Um time inteiro, numa assinatura só.",
+     "palavras": 36,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 40,
+   "id": "copy-40",
+   "campanha": "04 / ORQUESTRAR",
+   "titulo": "Diga uma vez",
+   "tela_primeiro_segundo": "Diga uma vez. Ela roda toda semana.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma frase entra. A trilha se monta e dá a primeira volta completa até a entrega.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "É a orquestração fácil. A Luna cria os agentes, liga um no outro e automatiza o que esse time faria toda semana.",
+     "palavras": 22,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "É a orquestração fácil. Você diz uma vez o que quer. A Luna cria os agentes, liga um no outro e automatiza o que esse time faria toda semana. Ela roda sozinho, e a entrega chega pronta.",
+     "palavras": 37,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 41,
+   "id": "copy-41",
+   "campanha": "05 / VELOCIDADE",
+   "titulo": "10x",
+   "tela_primeiro_segundo": "10x. Porque não é uma coisa de cada vez.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma fila única se abre em dez pistas. As tarefas largam juntas. Nota de produção · Paralelismo não comprova ganho de 10×.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Você já usa o Claude para produzir. A Luna põe um agente em cada parte. O trabalho de várias pessoas anda ao mesmo tempo, na sua conta.",
+     "palavras": 27,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Você já usa o Claude para produzir, uma coisa de cada vez. A Luna põe um agente em cada parte. O trabalho de várias pessoas anda ao mesmo tempo, na sua conta. O que era fila vira paralelo.",
+     "palavras": 38,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "\"10x\": o próprio PDF avisa que paralelismo não comprova ganho de 10×."
+  },
+  {
+   "n": 42,
+   "id": "copy-42",
+   "campanha": "05 / VELOCIDADE",
+   "titulo": "A fila é o seu dia",
+   "tela_primeiro_segundo": "Hoje o seu dia é uma fila.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "pesquisa espera texto, texto espera página, página espera planilha. A fila abre. As quatro andam juntas.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna automatiza a espera. O que não depende de você não espera você. Quatro frentes, um tempo.",
+     "palavras": 18,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Hoje o seu dia é uma fila: pesquisa espera texto, texto espera página. A Luna automatiza a espera. O que não depende de você não espera você. Quatro frentes andando no mesmo tempo.",
+     "palavras": 33,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 43,
+   "id": "copy-43",
+   "campanha": "05 / VELOCIDADE",
+   "titulo": "Uma pessoa, quatro frentes",
+   "tela_primeiro_segundo": "Uma pessoa não faz quatro coisas ao mesmo tempo. A Luna faz.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma silhueta se divide em quatro trilhas de trabalho.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Pesquisa, texto, página e planilha. Cada uma com um agente. É o trabalho de quatro pessoas, em paralelo, no seu computador.",
+     "palavras": 21,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Pesquisa, texto, página e planilha. Cada uma com um agente. É o trabalho de quatro pessoas, em paralelo, no seu computador. Você não precisa se dividir. A Luna se divide por você.",
+     "palavras": 32,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 44,
+   "id": "copy-44",
+   "campanha": "05 / VELOCIDADE",
+   "titulo": "A ideia não espera",
+   "tela_primeiro_segundo": "A ideia sai. O resto não entra na fila.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um briefing se parte em quatro impressões ao mesmo tempo.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Você produz a ideia. A Luna produz as partes juntas. Automatiza o que você faria uma conversa depois da outra.",
+     "palavras": 20,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Você produz a ideia. A Luna produz as partes juntas: pesquisa, texto, arte, planilha. Automatiza o que você faria uma conversa depois da outra. A ideia sai inteira, sem esperar na fila.",
+     "palavras": 32,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 45,
+   "id": "copy-45",
+   "campanha": "05 / VELOCIDADE",
+   "titulo": "Dez partes",
+   "tela_primeiro_segundo": "Dez partes. Juntas.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um X abre em caminhos paralelos. Os que podem andar juntos, andam. Nota de produção · Paralelismo não comprova ganho de 10×.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "O 10x é isto: a Luna não faz o seu trabalho mais rápido dentro de um chat. Ela faz várias partes ao mesmo tempo.",
+     "palavras": 24,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "O 10x é isto: a Luna não faz o seu trabalho mais rápido dentro de um chat. Ela faz várias partes ao mesmo tempo. O que pode andar junto, anda junto. O que dependia de esperar, deixa de esperar.",
+     "palavras": 39,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "\"10x\": o próprio PDF avisa que paralelismo não comprova ganho de 10×."
+  },
+  {
+   "n": 46,
+   "id": "copy-46",
+   "campanha": "05 / VELOCIDADE",
+   "titulo": "Uma trava não para o resto",
+   "tela_primeiro_segundo": "Uma pergunta não para o time.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um bloco espera uma data. Os outros três continuam.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "No chat, tudo para. Na Luna, o que já dá para fazer, faz. Automatiza o paralelo. Você só entra onde falta a sua palavra.",
+     "palavras": 24,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "No chat, uma pergunta trava tudo. Na Luna, o que já dá para fazer, faz. Automatiza o paralelo. Se um agente precisa de você, os outros continuam. Você só entra onde falta a sua palavra.",
+     "palavras": 35,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 47,
+   "id": "copy-47",
+   "campanha": "05 / VELOCIDADE",
+   "titulo": "O gargalo era você",
+   "tela_primeiro_segundo": "O gargalo era você entre as tarefas.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma pessoa no meio de quatro setas sai do quadro. As setas se ligam sozinhas.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna tira você do meio. Os agentes passam o trabalho. Várias frentes, ao mesmo tempo, na conta que você já paga.",
+     "palavras": 22,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna tira você do meio. Os agentes passam o trabalho entre eles, sem você copiar e colar. Várias frentes, ao mesmo tempo, na conta que você já paga. Você volta a pensar, não a carregar.",
+     "palavras": 36,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 48,
+   "id": "copy-48",
+   "campanha": "05 / VELOCIDADE",
+   "titulo": "Mesma conta, mais trabalho",
+   "tela_primeiro_segundo": "A mesma conta de IA. Muito mais trabalho feito.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um cabo só alimenta vários agentes em movimento.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Claude ou ChatGPT. A Luna usa o que você já tem e faz o trabalho de várias pessoas com ele. Não é outra assinatura de IA.",
+     "palavras": 26,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Claude ou ChatGPT. A Luna usa o que você já tem e faz o trabalho de várias pessoas com ele. Vários agentes, uma conta só. Não é outra assinatura de IA. É mais trabalho feito com a que você já paga.",
+     "palavras": 41,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "Cita Claude e ChatGPT."
+  },
+  {
+   "n": 49,
+   "id": "copy-49",
+   "campanha": "05 / VELOCIDADE",
+   "titulo": "Quatro verbos ao mesmo tempo",
+   "tela_primeiro_segundo": "Pesquisar. Escrever. Montar. Calcular. Agora.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "quatro palavras acendem juntas, cada uma com um resultado saindo.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Uma conversa faz um verbo. A Luna faz os quatro. É assim que o trabalho acelera: automatiza o paralelo.",
+     "palavras": 19,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Uma conversa faz um verbo de cada vez. A Luna faz os quatro: pesquisa, escreve, monta e calcula. Juntos, agora. É assim que o trabalho acelera: automatiza o paralelo.",
+     "palavras": 29,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 50,
+   "id": "copy-50",
+   "campanha": "05 / VELOCIDADE",
+   "titulo": "Você produz a ideia",
+   "tela_primeiro_segundo": "Você produz a ideia. A Luna produz o resto, junto.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma frase no topo. Embaixo, quatro entregas crescem ao mesmo tempo.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "É para quem já usa IA e ainda faz uma coisa de cada vez. A Luna separa, distribui e executa. O trabalho de um time, na sua velocidade.",
+     "palavras": 28,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "É para quem já usa IA e ainda faz uma coisa de cada vez. A Luna separa o trabalho em partes, distribui para os agentes e executa tudo junto. Você fica com a ideia. O trabalho de um time, na sua velocidade.",
+     "palavras": 42,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 51,
+   "id": "copy-51",
+   "campanha": "06 / VIAGEM",
+   "titulo": "Dez abas",
+   "tela_primeiro_segundo": "A viagem inteira, sem as dez abas.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "dez abas se dobram numa tira só: datas, preço, milhas, risco, roteiro.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "O que você faria numa noite de pesquisa, a Luna faz. Automatiza a comparação. Você escolhe.",
+     "palavras": 16,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "O que você faria numa noite de pesquisa, a Luna faz: datas, preço, milhas, risco, roteiro. As dez abas viram uma comparação só. A Luna automatiza a comparação. Você escolhe.",
+     "palavras": 30,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 52,
+   "id": "copy-52",
+   "campanha": "06 / VIAGEM",
+   "titulo": "Você diz o destino",
+   "tela_primeiro_segundo": "Você diz o destino. A viagem chega montada.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "“Lisboa em maio” vira quatro agentes: datas, milhas, riscos, roteiro. A tira fecha.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna faz o trabalho chato de várias pesquisas ao mesmo tempo. Extremamente fácil. Você pede como pediria a um amigo.",
+     "palavras": 21,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna faz o trabalho chato de várias pesquisas ao mesmo tempo: datas, milhas, riscos, roteiro. Extremamente fácil. Você pede como pediria a um amigo, e a viagem chega montada.",
+     "palavras": 30,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 53,
+   "id": "copy-53",
+   "campanha": "06 / VIAGEM",
+   "titulo": "Dinheiro ou milhas",
+   "tela_primeiro_segundo": "Dinheiro ou milhas. Os dois, com a letra miúda.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "duas etiquetas giram e mostram taxa, mala e horário.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna entra nas contas que você já usa e compara. O trabalho de quem pesquisaria cada programa, feito por agentes.",
+     "palavras": 21,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna entra nas contas que você já usa e compara, com a letra miúda: taxa, mala, horário. O trabalho de quem pesquisaria cada programa, feito por agentes, ao mesmo tempo. Você decide.",
+     "palavras": 33,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "\"entra nas contas que você já usa\": promessa de acesso a contas pessoais (milhas). Confirmar."
+  },
+  {
+   "n": 54,
+   "id": "copy-54",
+   "campanha": "06 / VIAGEM",
+   "titulo": "Ela compara por você",
+   "tela_primeiro_segundo": "Você não abre os sites. Ela abre.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "abas se abrem sozinhas, preços saem, a comparação se monta.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Automatiza a pesquisa da viagem. Datas, custos, riscos, roteiro. Várias frentes ao mesmo tempo. A compra fica com você.",
+     "palavras": 19,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna automatiza a pesquisa da viagem. Ela abre os sites, puxa os preços e monta a comparação. Datas, custos, riscos, roteiro. Várias frentes ao mesmo tempo. A compra fica com você.",
+     "palavras": 32,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 55,
+   "id": "copy-55",
+   "campanha": "06 / VIAGEM",
+   "titulo": "A conexão come o sábado",
+   "tela_primeiro_segundo": "Barato, e você perde o sábado.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "uma tarifa baixa empurra um pedaço do sábado para fora. Outra rota devolve o pedaço.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna não mostra só o preço. Mostra o que aquela passagem faz com a sua viagem. O trabalho de ler a letra miúda, automático.",
+     "palavras": 25,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna não mostra só o preço. Mostra o que aquela passagem faz com a sua viagem: a conexão longa, o dia perdido. O trabalho de ler a letra miúda, automático. Você escolhe sabendo o que perde.",
+     "palavras": 37,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 56,
+   "id": "copy-56",
+   "campanha": "06 / VIAGEM",
+   "titulo": "A mala decide",
+   "tela_primeiro_segundo": "Sem a mala, uma ganha. Com a mala, a outra.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "duas tarifas empatam. Uma mala cai num lado. O vencedor troca.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna soma o que o site esconde: taxa, bagagem, assento. Você vê o custo de verdade, não a tarifa bonita.",
+     "palavras": 21,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna soma o que o site esconde: taxa, bagagem, assento. Com a mala na conta, o vencedor pode trocar. Você vê o custo de verdade, não a tarifa bonita, antes de comprar.",
+     "palavras": 33,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 57,
+   "id": "copy-57",
+   "campanha": "06 / VIAGEM",
+   "titulo": "Não é só viagem",
+   "tela_primeiro_segundo": "Viagem, boleto, compra, documento. A mesma Luna.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "a tira da viagem se divide em outras quatro tarefas pessoais, todas andando.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "O que é chato de fazer no computador na sua vida, a Luna automatiza. Vários assuntos, vários agentes, ao mesmo tempo.",
+     "palavras": 21,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "O que é chato de fazer no computador na sua vida, a Luna automatiza: viagem, boleto, compra, documento. Vários assuntos, vários agentes, ao mesmo tempo. Você só decide e aprova.",
+     "palavras": 30,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": "\"boleto\": deixar claro que a Luna não paga sozinho."
+  },
+  {
+   "n": 58,
+   "id": "copy-58",
+   "campanha": "06 / VIAGEM",
+   "titulo": "Extremamente fácil",
+   "tela_primeiro_segundo": "Planejar a viagem ficou extremamente fácil.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "um pedido curto. Uma viagem montada do outro lado, sem passos no meio.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "Você não aprende ferramenta. Você pede. A Luna pesquisa datas, milhas, custos e riscos e deixa pronto.",
+     "palavras": 17,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Você não aprende ferramenta. Você pede, do seu jeito. A Luna pesquisa datas, milhas, custos e riscos, compara tudo e deixa pronto. Do pedido à viagem montada, sem passos no meio.",
+     "palavras": 31,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 59,
+   "id": "copy-59",
+   "campanha": "06 / VIAGEM",
+   "titulo": "Muda o dia, muda o preço",
+   "tela_primeiro_segundo": "Muda o dia. A Luna recalcula tudo.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "o calendário desliza. Preço, milhas e chegada mudam juntos.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "O que você refaria na mão a cada data, os agentes refazem juntos. Automatiza a comparação inteira.",
+     "palavras": 17,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "Mudou a data? O que você refaria na mão a cada dia novo, os agentes refazem juntos: preço, milhas, horário de chegada. A Luna automatiza a comparação inteira. Você só olha o resultado.",
+     "palavras": 33,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  },
+  {
+   "n": 60,
+   "id": "copy-60",
+   "campanha": "06 / VIAGEM",
+   "titulo": "Você escolhe",
+   "tela_primeiro_segundo": "Ela compara. Você escolhe.",
+   "fechamento": "Luna. Começar 7 dias grátis.",
+   "direcao_de_movimento": "duas viagens completas lado a lado. Uma mão só aponta. Nenhuma compra sozinha.",
+   "opcoes": [
+    {
+     "id": "A",
+     "nome": "A · como está no PDF (só com \"a Luna\")",
+     "texto": "A Luna faz o trabalho de pesquisar. Datas, contas, milhas, riscos, roteiro. A decisão é sua. O serviço manual não é.",
+     "palavras": 21,
+     "rec": false
+    },
+    {
+     "id": "B",
+     "nome": "B · versão Claude, um pouco maior",
+     "texto": "A Luna faz o trabalho de pesquisar: datas, contas, milhas, riscos, roteiro. Ela coloca as opções lado a lado e para ali. A decisão é sua. O serviço manual não é.",
+     "palavras": 31,
+     "rec": false
+    }
+   ],
+   "opcao_extra": "R · reprovar (não entra no fluxo)",
+   "risco": ""
+  }
+ ]
+}

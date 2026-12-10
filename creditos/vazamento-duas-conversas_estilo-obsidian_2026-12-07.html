@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Por que 2 conversas comem 41%</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: nota do Obsidian, calma e organizada
+   IDEA: cofre do Obsidian: grafo de notas ligadas + callouts coloridos
+   PICTURE: grafo com as 2 conversas no centro e o que as acorda em volta
+   COLOUR and TYPE: fundo grafite do Obsidian, roxo de link, cores fixas do Kim nos callouts; Inter
+   LAYOUT: cabeçalho de nota, grafo grande, callouts, comparação antes/depois, decisão */
+:root{color-scheme:dark;--bg:#1e1e1e;--side:#262626;--ink:#dcddde;--mut:#9a9a9a;--link:#a88bfa;--line:#3a3a3a;--g:#4caf50;--y:#e8b339;--r:#e5534b;--b:#4f8ff7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1100px;margin:0 auto;padding:clamp(18px,3vw,40px) max(4vw,16px)}
+.tag{display:inline-block;color:var(--link);background:#2d2540;border-radius:6px;padding:1px 8px;font-size:13px;margin-right:6px}
+h1{font-size:clamp(26px,4vw,40px);line-height:1.1;margin:10px 0 6px;text-wrap:balance}
+h2{font-size:22px;margin:30px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.meta{color:var(--mut);font-size:14px}
+.graph{background:var(--side);border:1px solid var(--line);border-radius:12px;margin-top:18px;position:relative;height:440px}
+.graph svg{position:absolute;inset:0;width:100%;height:100%}
+.co{border-left:4px solid;border-radius:6px;padding:10px 14px;margin:12px 0;background:#252525}
+.co b{display:block;margin-bottom:2px}
+.co.r{border-color:var(--r);background:#2e2120}.co.y{border-color:var(--y);background:#2e2a1c}.co.g{border-color:var(--g);background:#1f2b20}.co.b{border-color:var(--b);background:#1e2533}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.flow{font-family:"JetBrains Mono",monospace;font-size:14px;background:#252525;border:1px solid var(--line);border-radius:8px;padding:12px 14px;line-height:1.9}
+a,.wl{color:var(--link);text-decoration:none}
+table{width:100%;border-collapse:collapse;font-size:15px}td,th{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mut);font-size:13px}
+.num{text-align:right;white-space:nowrap}
+</style></head><body><div class="wrap">
+<span class="tag">#creditos</span><span class="tag">#cerebro-do-projeto</span>
+<h1>Por que 2 conversas comem 41% dos créditos</h1>
+<div class="meta">07/12/2026 · 19h30 (Brasília) · ligado a [[Créditos do Claude · plano da semana]] e [[Vazamento · ranking]]</div>
+
+<div class="graph"><svg id="g" role="img" aria-label="Grafo: o que acorda as duas conversas"></svg></div>
+
+<div class="co r"><b>🔴 [[Juntar pedidos e travas no app Central]] · 317 mi · 22%</b>A rotina da Central acorda <u>sempre a mesma conversa</u>, que existe desde 05/12. Foi 24× por dia até sábado e agora é 6×. Cada vez ela relê o histórico inteiro, com todas as rodadas anteriores. Ela ainda está em Opus: a troca para Sonnet não vale para uma rotina presa a uma conversa antiga.</div>
+<div class="co r"><b>🔴 [[Passar efeito de motion ao CIO]] · 278,8 mi · 19%</b>Conversa de 05/12 cheia de vídeos, prints e tabelas de motores. Ela é acordada por outras conversas: a Central (bolha), a da Luna, as Resolutivas e os lembretes. Cada recado curto custa uma releitura inteira, em Opus.</div>
+
+<h2>🔁 O que acontece a cada vez que ela acorda</h2>
+<div class="two">
+<div><div class="meta">Hoje</div><div class="flow">⏰ rotina ou recado<br>↓<br>📚 relê 3 dias de conversa + prints<br>↓<br>✍️ faz 1 tarefa pequena<br>↓<br>📚 o histórico fica ainda maior</div></div>
+<div><div class="meta">Com o cérebro do projeto</div><div class="flow">⚡ pulso (pergunta)<br>↓<br>🧠 lê 1 nota curta do cérebro<br>↓<br>✍️ faz a tarefa<br>↓<br>🧠 grava 3 linhas no cérebro e termina</div></div>
+</div>
+
+<h2>🧠 Cérebro do projeto (reaproveita o que já existe)</h2>
+<table><tr><th>Nota</th><th>De onde vem</th></tr>
+<tr><td><span class="wl">[[estado]]</span> fase, 🟢 pronto, 🟡 andando</td><td>arquivos ONDE-PAREI que já existem</td></tr>
+<tr><td><span class="wl">[[decisoes]]</span> o que você aprovou ou recusou</td><td>Decisões da Central (26 regras)</td></tr>
+<tr><td><span class="wl">[[materiais]]</span> só os links dos vídeos</td><td>pastas do Mac e da Central</td></tr>
+<tr><td><span class="wl">[[proximo-passo]]</span> quem faz o quê</td><td>checklists das conversas</td></tr></table>
+<div class="co b"><b>🔵 Quem cuida</b>A rotina Organização Cerebral e a skill organizacao-cerebral já organizam o Obsidian. Ela passa a manter um cérebro por projeto, a começar pela Luna · motores.</div>
+
+<h2>✂️ O que fazer para parar</h2>
+<table><tr><th>Ação</th><th class="num">Economia</th></tr>
+<tr><td>1. A rotina da Central abre uma conversa nova a cada rodada, em Sonnet, e lê só o cérebro e a fila da Central</td><td class="num">🔴 a maior</td></tr>
+<tr><td>2. A conversa do CIO é encerrada e começa uma nova com um resumo de 1 página</td><td class="num">🔴 alta</td></tr>
+<tr><td>3. Recados para o CIO vão para o cérebro. Ele só acorda para o que muda o motion</td><td class="num">🟡 média</td></tr>
+<tr><td>4. Toda conversa grava no cérebro ao terminar</td><td class="num">🟢 mantém a qualidade</td></tr></table>
+<div class="co y"><b>🟡 Cuidado</b>Se uma conversa esquecer de gravar no cérebro, a próxima perde o fio. A regra 4 é obrigatória. O conteúdo das peças (regras, motores aprovados, vídeos) não se perde: ele continua nas Decisões e nas pastas.</div>
+<div class="co b"><b>🔵 Não deu para medir</b>Os números 317 mi e 278,8 mi vêm do seu print. Não consigo ver quanto de cada um é prints e quanto é texto.</div>
+</div>
+<script>
+{const s=document.getElementById('g');
+const N=[{id:'c',t:'Central · 317 mi',x:.33,y:.5,r:46,c:'#e5534b'},{id:'m',t:'CIO motion · 278,8 mi',x:.67,y:.5,r:42,c:'#e5534b'},
+{id:'r',t:'⏰ rotina 6×/dia',x:.1,y:.22,r:16,c:'#e8b339'},{id:'h',t:'📚 histórico desde 05/12',x:.12,y:.82,r:16,c:'#e8b339'},
+{id:'o',t:'Opus 5.5',x:.5,y:.12,r:16,c:'#e8b339'},{id:'p',t:'🖼️ prints e vídeos',x:.5,y:.88,r:16,c:'#e8b339'},
+{id:'l',t:'conversa da Luna',x:.9,y:.2,r:14,c:'#9a9a9a'},{id:'s',t:'Resolutivas',x:.92,y:.62,r:14,c:'#9a9a9a'},{id:'k',t:'lembretes',x:.82,y:.88,r:14,c:'#9a9a9a'},
+{id:'b',t:'🧠 cérebro do projeto',x:.5,y:.5,r:22,c:'#a88bfa'}];
+const E=[['r','c'],['h','c'],['o','c'],['o','m'],['p','m'],['p','c'],['c','m'],['l','m'],['s','m'],['k','m'],['h','m']];
+const draw=()=>{const W=s.clientWidth,H=s.clientHeight,P=id=>N.find(n=>n.id==id),sm=W<560;
+s.innerHTML=E.map(([a,b])=>{const A=P(a),B=P(b);return `<line x1="${A.x*W}" y1="${A.y*H}" x2="${B.x*W}" y2="${B.y*H}" stroke="#4a4a4a" stroke-width="1.5"/>`}).join('')+
+`<line x1="${.33*W}" y1="${.5*H}" x2="${.5*W}" y2="${.5*H}" stroke="#a88bfa" stroke-dasharray="5 5" stroke-width="2"/><line x1="${.67*W}" y1="${.5*H}" x2="${.5*W}" y2="${.5*H}" stroke="#a88bfa" stroke-dasharray="5 5" stroke-width="2"/>`+
+N.map(n=>{const r=sm?n.r*.7:n.r;return `<circle cx="${n.x*W}" cy="${n.y*H}" r="${r}" fill="${n.c}" opacity=".9"/><text x="${n.x*W}" y="${n.y*H+r+16}" fill="#dcddde" font-size="${sm?11:13}" text-anchor="middle" font-family="Inter">${n.t}</text>`}).join('');};
+new ResizeObserver(draw).observe(s);}
+</script>
+</body></html>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Luna · gatinhos montando a página</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script>
+</head>
+<body>
+<div id="stage">
+  <div id="bg">
+    <div class="aurora"></div>
+    <div class="dots"></div>
+    <div class="glow g1"></div><div class="glow g2"></div>
+  </div>
+
+  <div id="cam"><div id="world">
+
+    <!-- pedido -->
+    <div class="lay3" id="promptL"><div id="prompt" class="glass">
+      <img src="a/cats/cat-9.png" alt="">
+      <div><small>Você pediu</small><b id="promptTxt"></b></div>
+    </div></div>
+
+    <!-- janela do navegador -->
+    <div id="winwrap">
+      <div id="win">
+        <div class="pagebg"></div>
+        <div class="chrome lay" data-z="10">
+          <i></i><i></i><i></i>
+          <div class="url" id="url">localhost:5173 · padaria-do-bairro</div>
+          <div class="live" id="live"><span></span>No ar</div>
+        </div>
+        <div class="sel" id="selWin"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Moldura 880 × 960</tag></div>
+
+        <div class="lay" data-z="50" id="navL"><nav id="nav">
+          <div class="brand">Padaria <em>do Bairro</em></div>
+          <div class="links"><span>Pães</span><span>Clube</span><span>Pedido</span></div>
+          <div class="sel" id="selNav"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Topo</tag></div>
+        </nav></div>
+
+        <div class="lay" data-z="70" id="eyeL"><div id="eye"><span></span>Forno aberto às 5h</div></div>
+
+        <div class="lay" data-z="150" id="h1L"><h1 id="h1"><span id="h1a"></span><span class="qw"><em id="h1b"></em><svg class="swoosh" viewBox="0 0 300 40" preserveAspectRatio="none"><path id="swooshP" pathLength="1" d="M6 28 C 60 20, 150 12, 294 16"/></svg></span><span id="h1c"></span><span class="rw"><span id="h1d"></span><svg class="anel" viewBox="0 0 220 130"><path id="anelP" pathLength="1" d="M150 14 C 100 2, 22 14, 12 60 C 4 102, 84 124, 150 112 C 206 100, 222 52, 186 26 C 160 8, 110 10, 78 18"/></svg><i class="cruz c1"></i><i class="cruz c2"></i><i class="cruz c3"></i></span><i class="caret" id="caret"></i>
+          <div class="sel" id="selH1"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Título</tag></div>
+        </h1></div>
+
+        <div class="lay" data-z="110" id="subL"><p id="sub"><span id="subT"></span><i id="subEnd"></i></p>
+          <div class="sel" id="selSub"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Texto</tag></div>
+        </div>
+
+        <div class="lay" data-z="200" id="btnL"><div id="btn">Fazer pedido <span>→</span>
+          <div class="sel" id="selBtn"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Botão</tag></div>
+          <div class="ring" id="ring"></div>
+        </div></div>
+
+        <div class="lay" data-z="260" id="breadL"><div id="bread">
+          <svg class="raios" id="raios" viewBox="-500 -500 1000 1000"></svg><div class="plate"></div>
+          <canvas id="pao" width="760" height="760"></canvas>
+          <div class="steam s1"></div><div class="steam s2"></div><div class="steam s3"></div>
+          <div class="sel" id="selBread"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Imagem 3D</tag></div>
+        </div></div>
+
+        <div class="lay" data-z="120" id="cardsL"><div id="cards">
+          <div class="card" id="c1"><div class="ic">🌾</div><h3>Fermentação natural</h3><p>48 horas de descanso.</p>
+            <div class="sel"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Card</tag></div></div>
+          <div class="card" id="c2"><div class="ic">🚲</div><h3>Entrega no bairro</h3><p>De bicicleta, até 2 km.</p>
+            <div class="sel"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Card</tag></div></div>
+          <div class="card" id="c3"><div class="ic">🥖</div><h3>Clube do pão</h3><p>Um pão por semana, sem fila.</p>
+            <div class="sel"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Card</tag></div></div>
+        </div></div>
+
+        <div class="lay" data-z="40" id="footL"><footer id="foot">Rua das Flores, 120 · aberto todo dia
+          <div class="sel" id="selFoot"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><tag>Rodapé</tag></div>
+        </footer></div>
+
+        <div class="lay" data-z="300" id="toastL"><div id="toast" class="glass"><i>✓</i><div><b>Pedido recebido</b><small>Retire amanhã às 7h</small></div></div></div>
+
+        <div class="sweep" id="sweep"></div>
+      </div>
+    </div>
+
+    <!-- a Luna quer -->
+    <div class="lay3" id="askL"><div id="ask" class="glass">
+      <div class="ask-h"><img src="a/cats/cat-0.png" alt=""><small>A Luna quer</small></div>
+      <b>Publicar a página nova</b>
+      <div class="ask-b"><span id="aprovar">Aprovar</span><span class="ghost">Ver antes</span></div>
+    </div></div>
+
+  </div></div>
+
+  <!-- fim -->
+  <div id="end">
+    <div class="halo"></div>
+    <div id="lock">
+      <div id="iconW"><img id="endIcon" src="a/marca/icon.png" alt="">
+        <svg class="anel" id="endAnel" viewBox="0 0 300 300"><path id="endAnelP" pathLength="1" d="M228 52 C 180 8, 64 14, 34 104 C 8 190, 92 282, 176 270 C 258 258, 300 168, 262 96 C 240 56, 196 36, 150 32"/></svg>
+        <i class="cruz e1"></i><i class="cruz e2"></i><i class="cruz e3"></i>
+      </div>
+      <div id="wordW"><span id="word">Luna</span></div>
+    </div>
+    <div id="endCta" class="glass"><b>Baixar grátis</b><span>lunathecat.com</span></div>
+  </div>
+
+  <div id="hud"></div>
+  <div id="agPill"><span class="dot"></span><span class="av"><img src="a/cats/cat-0.png"><img src="a/cats/cat-1.png"><img src="a/cats/cat-4.png"><img src="a/cats/cat-6.png"><img src="a/cats/cat-7.png"></span><span><b>5</b> gatos</span><span class="sep">·</span><span><b id="agN">0</b> / 34 camadas</span><span class="st" id="agSt"></span></div>
+  <div id="fx"><div class="grain" id="grain"></div><div class="vig"></div><div class="flash" id="flash"></div></div>
+</div>
+<script src="node_modules/gsap/dist/gsap.min.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>

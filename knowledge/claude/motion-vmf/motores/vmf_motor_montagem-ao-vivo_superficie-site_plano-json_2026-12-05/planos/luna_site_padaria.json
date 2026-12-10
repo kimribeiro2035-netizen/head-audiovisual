@@ -1,0 +1,47 @@
+{
+  "_sobre": "Plano do Motor Montagem ao Vivo · superfície site. Este plano refaz o anúncio Luna 'gatinhos montando o site' 4:5, final limpo com motores (05/12).",
+  "duracao": 13.0,
+  "formato": { "largura": 1080, "altura": 1350 },
+  "marca": { "acento": "#C8E06A", "icone": "a/marca/icon.png", "nome": "Luna", "botao": "Baixar grátis", "botao_sub": "lunathecat.com", "lider_titulo": "A Luna quer" },
+  "pedido": { "texto": "A página da padaria", "avatar": "a/cats/cat-9.png", "rotulo": "Você pediu" },
+  "agentes": {
+    "lider":  { "nome": "Luna",  "avatar": "a/cats/cat-0.png", "cor": "#1A1E14" },
+    "titulo": { "nome": "Pipa",  "avatar": "a/cats/cat-1.png", "cor": "#F08A3C" },
+    "texto":  { "nome": "Bento", "avatar": "a/cats/cat-4.png", "cor": "#8E6CF0" },
+    "botao":  { "nome": "Mia",   "avatar": "a/cats/cat-6.png", "cor": "#F07AA8" },
+    "cards":  { "nome": "Tom",   "avatar": "a/cats/cat-7.png", "cor": "#3FB6B0" },
+    "voce":   { "nome": "Você",  "avatar": "a/cats/cat-9.png", "cor": "#8B8F86" },
+    "pilula": "gatos",
+    "camadas": 34
+  },
+  "superficie": {
+    "tipo": "site",
+    "endereco_teste": "localhost:5173 · padaria-do-bairro",
+    "endereco_no_ar": "padariadobairro.com.br",
+    "moldura": "Moldura 880 × 960",
+    "marca_html": "Padaria <em>do Bairro</em>",
+    "links": ["Pães", "Clube", "Pedido"],
+    "selo": "Forno aberto às 5h",
+    "titulo": ["Pão ", "quentinho", " às ", "7h."],
+    "titulo_fontes": "Inter 900 · Fraunces itálico",
+    "texto": "Encomende até as 22h e retire no caminho.",
+    "botao": "Fazer pedido",
+    "cards": [
+      { "icone": "🌾", "titulo": "Fermentação natural", "texto": "48 horas de descanso." },
+      { "icone": "🚲", "titulo": "Entrega no bairro", "texto": "De bicicleta, até 2 km." },
+      { "icone": "🥖", "titulo": "Clube do pão", "texto": "Um pão por semana, sem fila." }
+    ],
+    "rodape": "Rua das Flores, 120 · aberto todo dia",
+    "prova": { "titulo": "Pedido recebido", "sub": "Retire amanhã às 7h" },
+    "heroi": { "tipo": "pao", "rotulo": "Imagem 3D" }
+  },
+  "aprovacao": "Publicar a página nova",
+  "falas": {
+    "lider": ["chamando o time", "{n} {pilula} montando o site", "revisando", "conferindo", "testando", "pedindo aprovação", "publicando", "desmontando", "esperando você"],
+    "titulo": ["escrevendo o título", "pronto", "apagando"],
+    "texto": ["escrevendo o texto", "montando o topo", "limpando"],
+    "botao": ["montando o botão", "imagem 3D", "levando"],
+    "cards": ["cards", "rodapé", "tirando"],
+    "voce": ["aprovando"]
+  }
+}

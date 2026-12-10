@@ -1,0 +1,504 @@
+{
+ "formato": "9:16",
+ "bpm": 118,
+ "marca": {
+  "nome": "Luna",
+  "cor": "#C8E06A",
+  "corDegrade": "#F1FAC8",
+  "cor2": "#0E0E10",
+  "fundo": "cromo",
+  "fonte": "InterDisplay",
+  "fonteFrase": "GSans",
+  "fonteLogo": "Archivo",
+  "pesoLogo": 400,
+  "marcaImg": "assets/luna/luna.png",
+  "tinta": "#0E0E10",
+  "tintaClara": "#F2F3F0",
+  "destaqueClaro": "#C8E06A",
+  "destaqueEscuro": "#C8E06A",
+  "botaoCor": "#C8E06A",
+  "botaoTexto": "#0E0E10"
+ },
+ "itens": [
+  {
+   "titulo": "Luna",
+   "imagem": "assets/luna/luna.png",
+   "cor": "#2a2b33",
+   "cor2": "#0E0E10",
+   "funcao": "Líder"
+  },
+  {
+   "titulo": "Pipa",
+   "imagem": "assets/luna/pipa.png",
+   "cor": "#E07020",
+   "cor2": "#7a3a10",
+   "funcao": "Pesquisa"
+  },
+  {
+   "titulo": "Theo",
+   "imagem": "assets/luna/theo.png",
+   "cor": "#2F6BEB",
+   "cor2": "#173a85",
+   "funcao": "Dados"
+  },
+  {
+   "titulo": "Lola",
+   "imagem": "assets/luna/lola.png",
+   "cor": "#1FA56B",
+   "cor2": "#0e5a39",
+   "funcao": "Atendimento"
+  },
+  {
+   "titulo": "Bento",
+   "imagem": "assets/luna/bento.png",
+   "cor": "#7A4DE8",
+   "cor2": "#3e2582",
+   "funcao": "Roteiros"
+  },
+  {
+   "titulo": "Fred",
+   "imagem": "assets/luna/fred.png",
+   "cor": "#D9363E",
+   "cor2": "#7a1a1f",
+   "funcao": "Anúncios"
+  },
+  {
+   "titulo": "Mia",
+   "imagem": "assets/luna/mia.png",
+   "cor": "#EC5FA2",
+   "cor2": "#86305a",
+   "funcao": "Design"
+  },
+  {
+   "titulo": "Tom",
+   "imagem": "assets/luna/tom.png",
+   "cor": "#0E8F9C",
+   "cor2": "#064b52",
+   "funcao": "Agenda"
+  },
+  {
+   "titulo": "Zeca",
+   "imagem": "assets/luna/zeca.png",
+   "cor": "#E5B021",
+   "cor2": "#7f5f0d",
+   "funcao": "Relatórios"
+  }
+ ],
+ "gatos": [
+  "assets/luna/pipa.png",
+  "assets/luna/bento.png",
+  "assets/luna/mia.png"
+ ],
+ "cenas": [
+  {
+   "tipo": "frase",
+   "texto": "Fazer o negócio crescer|sempre exigiu [contratar].",
+   "batidas": 5,
+   "cromo": "topo",
+   "entrada": "corte",
+   "tamanho": 84
+  },
+  {
+   "tipo": "frase",
+   "texto": "Hora de [mudar] isso.",
+   "batidas": 3,
+   "cromo": "canto",
+   "tom": "prata"
+  },
+  {
+   "tipo": "frase",
+   "modo": "grande",
+   "texto": "Conheça",
+   "batidas": 3,
+   "cromo": "nenhum",
+   "silencioAntes": true,
+   "entrada": "corte"
+  },
+  {
+   "tipo": "marca",
+   "batidas": 4,
+   "cromo": "base",
+   "entrada": "corte",
+   "tamanho": 200
+  },
+  {
+   "tipo": "frase",
+   "texto": "O seu time de|[agentes de IA]",
+   "batidas": 4,
+   "cromo": "topo"
+  },
+  {
+   "tipo": "ferramentas",
+   "icones": [
+    "assets/luna/luna.png",
+    "assets/luna/pipa.png",
+    "assets/luna/bento.png",
+    "assets/luna/mia.png",
+    "assets/luna/fred.png"
+   ],
+   "alvo": 1,
+   "batidas": 4,
+   "cromo": "nenhum",
+   "entrada": "zoom"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Trabalhando junto|com {gatos} [o time inteiro]",
+   "batidas": 4,
+   "cromo": "direita",
+   "tamanho": 96
+  },
+  {
+   "tipo": "app",
+   "batidas": 7,
+   "cromo": "esquerda",
+   "tom": "prata",
+   "projeto": "Campanha de dezembro",
+   "cards": [
+    {
+     "col": 0,
+     "titulo": "Tendências de dezembro",
+     "imagem": "assets/luna/pipa.png",
+     "tag": "Pipa",
+     "cor": "#E07020"
+    },
+    {
+     "col": 0,
+     "titulo": "Concorrentes da loja",
+     "imagem": "assets/luna/theo.png",
+     "tag": "Theo",
+     "cor": "#2F6BEB"
+    },
+    {
+     "col": 1,
+     "titulo": "Roteiro do reels",
+     "imagem": "assets/luna/bento.png",
+     "imagem2": "assets/luna/bento.png",
+     "tag": "Bento",
+     "cor": "#9b7bff"
+    },
+    {
+     "col": 1,
+     "titulo": "8 posts do mês",
+     "imagem": "assets/luna/mia.png",
+     "tag": "Mia",
+     "cor": "#EC5FA2"
+    },
+    {
+     "col": 2,
+     "titulo": "Anúncio de Natal",
+     "imagem": "assets/luna/fred.png",
+     "imagem2": "assets/luna/fred.png",
+     "tag": "Fred",
+     "cor": "#ff5a62"
+    },
+    {
+     "col": 3,
+     "titulo": "Relatório da semana",
+     "imagem": "assets/luna/zeca.png",
+     "tag": "Zeca",
+     "cor": "#E5B021"
+    }
+   ],
+   "cursores": [
+    {
+     "nome": "Pipa",
+     "cor": "#E07020",
+     "imagem": "assets/luna/pipa.png",
+     "rota": [
+      [
+       0.05,
+       0.55,
+       0.3
+      ],
+      [
+       0.18,
+       0.3,
+       1.6
+      ],
+      [
+       0.12,
+       0.42,
+       3.5
+      ]
+     ]
+    },
+    {
+     "nome": "Mia",
+     "cor": "#EC5FA2",
+     "imagem": "assets/luna/mia.png",
+     "rota": [
+      [
+       0.55,
+       0.85,
+       0.4
+      ],
+      [
+       0.62,
+       0.7,
+       3.4
+      ]
+     ]
+    },
+    {
+     "nome": "Bento",
+     "cor": "#7A4DE8",
+     "imagem": "assets/luna/bento.png",
+     "rota": [
+      [
+       0.95,
+       0.2,
+       0.6
+      ],
+      [
+       0.82,
+       0.45,
+       2.0
+      ],
+      [
+       0.88,
+       0.35,
+       3.5
+      ]
+     ]
+    }
+   ],
+   "arrasto": {
+    "card": 3,
+    "col": 2,
+    "cursor": 1,
+    "t0": 1.0,
+    "t1": 2.1
+   },
+   "camera": [
+    {
+     "t": 0,
+     "x": -0.02,
+     "y": 0.1,
+     "s": 0.72,
+     "rx": 42,
+     "rz": -24
+    },
+    {
+     "t": 1.6,
+     "x": -0.08,
+     "y": 0.14,
+     "s": 0.95,
+     "rx": 36,
+     "rz": -20
+    },
+    {
+     "t": 3.6,
+     "x": -0.14,
+     "y": 0.17,
+     "s": 1.15,
+     "rx": 30,
+     "rz": -16
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "modo": "troca",
+   "texto": "Chega de",
+   "trocas": [
+    "copiar e colar",
+    "montar relatório",
+    "ser babá da IA"
+   ],
+   "batidas": 6,
+   "cromo": "esquerda",
+   "tamanho": 84
+  },
+  {
+   "tipo": "frase",
+   "texto": "Você pede [uma vez].",
+   "batidas": 3,
+   "cromo": "base",
+   "tom": "prata"
+  },
+  {
+   "tipo": "pedido",
+   "texto": "Monte a campanha de dezembro da loja: posts, anúncios e o relatório.",
+   "chips": [
+    {
+     "texto": "Instagram"
+    },
+    {
+     "texto": "Meta Ads"
+    }
+   ],
+   "batidas": 6,
+   "cromo": "topo"
+  },
+  {
+   "tipo": "frase",
+   "modo": "grande",
+   "texto": "Pronto.",
+   "batidas": 3,
+   "cromo": "nenhum",
+   "lado": -1,
+   "entrada": "corte"
+  },
+  {
+   "tipo": "gerar",
+   "batidas": 5,
+   "cromo": "nenhum",
+   "itens": [
+    {
+     "titulo": "Pesquisa",
+     "sub": "Pipa",
+     "imagem": "assets/luna/pipa.png",
+     "cor": "#E07020",
+     "cor2": "#7a3a10"
+    },
+    {
+     "titulo": "8 posts",
+     "sub": "Mia",
+     "imagem": "assets/luna/mia.png",
+     "cor": "#EC5FA2",
+     "cor2": "#86305a"
+    },
+    {
+     "titulo": "Roteiro",
+     "sub": "Bento",
+     "imagem": "assets/luna/bento.png",
+     "cor": "#7A4DE8",
+     "cor2": "#3e2582"
+    },
+    {
+     "titulo": "Anúncios",
+     "sub": "Fred",
+     "imagem": "assets/luna/fred.png",
+     "cor": "#D9363E",
+     "cor2": "#7a1a1f"
+    },
+    {
+     "titulo": "E-mails",
+     "sub": "Lola",
+     "imagem": "assets/luna/lola.png",
+     "cor": "#1FA56B",
+     "cor2": "#0e5a39"
+    },
+    {
+     "titulo": "Relatório",
+     "sub": "Zeca",
+     "imagem": "assets/luna/zeca.png",
+     "cor": "#E5B021",
+     "cor2": "#7f5f0d"
+    }
+   ]
+  },
+  {
+   "tipo": "comentario",
+   "autor": {
+    "titulo": "Mia",
+    "funcao": "Design",
+    "imagem": "assets/luna/mia.png",
+    "cor": "#EC5FA2"
+   },
+   "texto": "Os 8 posts de dezembro estão prontos. Posso publicar?",
+   "anexo": [
+    {
+     "titulo": "",
+     "sub": "",
+     "imagem": "assets/luna/mia.png",
+     "cor": "#EC5FA2",
+     "cor2": "#86305a"
+    },
+    {
+     "titulo": "",
+     "sub": "",
+     "imagem": "assets/luna/pipa.png",
+     "cor": "#E07020",
+     "cor2": "#7a3a10"
+    },
+    {
+     "titulo": "",
+     "sub": "",
+     "imagem": "assets/luna/fred.png",
+     "cor": "#D9363E",
+     "cor2": "#7a1a1f"
+    }
+   ],
+   "batidas": 6,
+   "cromo": "direita",
+   "tom": "prata"
+  },
+  {
+   "tipo": "frase",
+   "texto": "Você só [aprova].",
+   "batidas": 3,
+   "cromo": "base",
+   "tamanho": 96
+  },
+  {
+   "tipo": "nos",
+   "batidas": 5,
+   "cromo": "canto",
+   "itens": [
+    {
+     "titulo": "Pesquisa",
+     "sub": "",
+     "imagem": "assets/luna/pipa.png",
+     "cor": "#E07020",
+     "cor2": "#7a3a10"
+    },
+    {
+     "titulo": "Posts",
+     "sub": "",
+     "imagem": "assets/luna/mia.png",
+     "cor": "#EC5FA2",
+     "cor2": "#86305a"
+    },
+    {
+     "titulo": "Roteiro",
+     "sub": "",
+     "imagem": "assets/luna/bento.png",
+     "cor": "#7A4DE8",
+     "cor2": "#3e2582"
+    },
+    {
+     "titulo": "Anúncios",
+     "sub": "",
+     "imagem": "assets/luna/fred.png",
+     "cor": "#D9363E",
+     "cor2": "#7a1a1f"
+    },
+    {
+     "titulo": "E-mails",
+     "sub": "",
+     "imagem": "assets/luna/lola.png",
+     "cor": "#1FA56B",
+     "cor2": "#0e5a39"
+    },
+    {
+     "titulo": "Relatório",
+     "sub": "",
+     "imagem": "assets/luna/zeca.png",
+     "cor": "#E5B021",
+     "cor2": "#7f5f0d"
+    }
+   ]
+  },
+  {
+   "tipo": "frase",
+   "modo": "digitar",
+   "texto": "Pronto para crescer|[sem contratar]?",
+   "batidas": 5,
+   "cromo": "topo",
+   "tamanho": 96
+  },
+  {
+   "tipo": "marca",
+   "batidas": 7,
+   "cromo": "base",
+   "tagline": "O seu negócio, agora, tem um *time*.",
+   "cta": "Fale com um especialista",
+   "silencioAntes": true,
+   "entrada": "corte",
+   "tamanho": 190,
+   "y": 0.46
+  }
+ ]
+}

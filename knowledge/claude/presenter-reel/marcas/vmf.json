@@ -1,0 +1,12 @@
+{
+  "nome": "VMF",
+  "degrade_titulo": ["#F8FFB8", "#E9F56A", "#B6D62A"],
+  "acento": "#E9F56A",
+  "texto": "#FFFFFF",
+  "barra_neutra": "#9AA0A6",
+  "fonte_titulo": "Archivo.ttf",
+  "eixos_titulo": {"Weight": 900, "Width": 100},
+  "fonte_texto": "PlusJakartaSans.ttf",
+  "eixos_texto": {"Weight": 600},
+  "assinatura": {"texto": "VMF", "sub": "edição automática"}
+}

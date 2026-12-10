@@ -1,0 +1,7 @@
+{"kit":"cenas","formato":{"largura":1080,"altura":1920},"acento":"#C8E06A","ritmo":{"troca":0.42,"passo":1.1},
+ "cenas":[
+  {"tipo":"painel","titulo":"Leads de hoje","subtitulo":"respondidos pela Luna","espera":"esperando","pronto":"respondido",
+   "itens":[{"nome":"Ana Souza · quer horário"},{"nome":"Bruno Lima · pediu preço"},{"nome":"Fê Nunes · chegou agora"}],
+   "revisao":"Em 3 segundos","revisao_sub":"sem você abrir o celular","checks":["Respondeu","Mandou o preço","Marcou a visita"]},
+  {"tipo":"entrega","texto":"Nenhum lead esperando.","sub":"Luna · agentes de IA"}
+ ]}

@@ -1,0 +1,94 @@
+{
+ "nome": "Modelo Motor Resolutiva Mecânica Luna v1 · R01 Lead respondido na hora · v2 com a base aprovada e mais motores",
+ "fonte_resolutiva": {
+  "arquivo": "/mnt/project-files/motor-resolutiva/resolutivas-luna_lista-viva.json",
+  "id": "R01"
+ },
+ "formato": {
+  "largura": 1080,
+  "altura": 1920
+ },
+ "acento": "#C8E06A",
+ "ritmo_cenas": {
+  "troca": 0.42,
+  "passo": 1.15
+ },
+ "transicao": {
+  "tipo": "fade",
+  "dur": 0.35
+ },
+ "duracao_max": 30,
+ "blocos": [
+  {
+   "fase": "1 gancho, problema e virada (base aprovada: vidro, holofote, trio)",
+   "motor": "retencao",
+   "plano": "luna-criativo-v01_r01-lead-respondido.json",
+   "de": 0,
+   "ate": 5.96
+  },
+  {
+   "fase": "2 o pedido: caixa digitada + 'resposta' saindo do pixel (Motion SaaS)",
+   "motor": "saas",
+   "plano": "luna_intro-pedido-pixel_r01-resposta.json",
+   "previa_tempos": [
+    1.5,
+    2.8,
+    3.6,
+    4.3,
+    5.4
+   ]
+  },
+  {
+   "fase": "2 prova ao vivo",
+   "motor": "montagem",
+   "plano": "luna_automacao_resposta-na-hora_camera-calma.json",
+   "ini": 5.8,
+   "fim": 12.8,
+   "moldura": {
+    "texto": "A Luna monta a resposta. Ao vivo.",
+    "destaque": "resposta",
+    "topo": 180,
+    "tamanho": 66
+   },
+   "ritmo": {}
+  },
+  {
+   "fase": "4 o time passa o lead (Motor de cenas)",
+   "motor": "cenas",
+   "cenas": [
+    {
+     "tipo": "painel",
+     "titulo": "O time passa o lead",
+     "subtitulo": "de mão em mão, sem você",
+     "espera": "esperando",
+     "pronto": "feito",
+     "itens": "{{cadeia}}",
+     "revisao": "Em 3 segundos",
+     "revisao_sub": "às 21h37",
+     "checks": [
+      "Respondeu",
+      "Qualificou",
+      "Marcou horário"
+     ]
+    },
+    {
+     "tipo": "entrega",
+     "texto": "Nenhum lead esperando.",
+     "sub": "Luna · agentes de IA"
+    }
+   ]
+  },
+  {
+   "fase": "5 CTA (base aprovada)",
+   "motor": "retencao",
+   "plano": "luna-criativo-v01_r01-lead-respondido.json",
+   "de": 5.96,
+   "ate": 7.43,
+   "previa_tempos": [
+    0.3,
+    1.2
+   ]
+  }
+ ],
+ "tema": "luna-vidro"
+}

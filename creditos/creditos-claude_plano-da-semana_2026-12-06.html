@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Créditos do Claude · plano da semana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: painel de trabalho, direto, uma ideia por bloco
+   IDEA: medidor de combustível da semana (tanque com marcas por dia)
+   PICTURE: barra grande do tanque com o usado, o ritmo e a reserva
+   COLOUR and TYPE: cobalto + branco; cores fixas do Kim para estado; Space Grotesk + Inter
+   LAYOUT: faixa de título, tanque, cartões em grade, tabelas curtas */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#111,#eef0f8);--mut:light-dark(#555,#a7adc4);--zone:light-dark(#eef2ff,#141a30);--line:light-dark(#d5dbef,#28304d);--co:#1240e0;--g:#14a44d;--y:#e0a400;--r:#e0352b;--b:#2f7de1}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Space Grotesk",sans-serif;line-height:1.1;text-wrap:balance;margin:0 0 12px}
+h1{font-size:clamp(28px,4.4vw,44px)}h2{font-size:22px;margin-top:6px}
+.top{background:var(--co);color:#fff;padding:22px max(5vw,16px)}
+.top p{margin:4px 0 0;opacity:.9}
+.band{padding:clamp(22px,3.5vw,44px) max(5vw,16px);max-width:1240px;margin:0 auto}
+.tank{background:var(--zone);border:1px solid var(--line);border-radius:14px;padding:18px}
+.bar{position:relative;height:46px;border-radius:10px;background:light-dark(#dfe5f7,#1e2642);overflow:hidden;display:flex}
+.bar span{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:14px;white-space:nowrap}
+.ticks{display:grid;grid-template-columns:repeat(7,1fr);font-size:13px;color:var(--mut);margin-top:6px}
+.ticks div{border-left:1px solid var(--line);padding-left:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:var(--bg)}
+.card b.big{font:600 30px/1 "Space Grotesk",sans-serif;display:block;margin:4px 0}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.g{background:var(--g)}.y{background:var(--y)}.r{background:var(--r)}.b{background:var(--b)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:600}
+.k{white-space:nowrap}
+.note{font-size:14px;color:var(--mut)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-weight:600}
+.flow span{background:var(--zone);border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+.ask{border:2px solid var(--r);border-radius:12px;padding:14px 16px}
+ul{margin:6px 0;padding-left:20px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+<div class="top"><h1>Créditos do Claude: metade usada em 5 dias, dá para chegar ao fim da semana</h1><p>Plano de distribuição · Head audiovisual · sábado 06/12/2026, 2h (Brasília)</p></div>
+
+<div class="band">
+<div class="tank">
+<h2>⛽ O tanque da semana</h2>
+<div class="bar"><span style="width:50%;background:var(--y)">~50% usado (seg a sex)</span><span style="width:20%;background:var(--b)">sáb ≤ 20%</span><span style="width:20%;background:var(--b)">dom ≤ 20%</span><span style="width:10%;background:var(--g)">reserva</span></div>
+<div class="ticks"><div>seg</div><div>ter</div><div>qua</div><div>qui</div><div>sex</div><div>sáb</div><div>dom</div></div>
+<p class="note">🔵 Ritmo até agora: ~10% por dia. Se a semana renova na segunda 08/12, sobra folga. O número de 50% veio do Kim: eu não consigo abrir a página de uso do Claude (o navegador do Claude é bloqueado nas configurações).</p>
+</div>
+</div>
+
+<div class="band">
+<h2>📊 Projeção até o reset</h2>
+<div class="grid">
+<div class="card"><span class="dot g"></span>Se renova segunda 08/12<b class="big">🟢 folga</b>50% para ~2 dias. Limite: 20% por dia, 10% de reserva.</div>
+<div class="card"><span class="dot y"></span>Se renova no meio da semana<b class="big">🟡 apertado</b>Sem cortes, o ritmo de hoje (11 equipes) estoura antes. Com o plano, ~8% por dia.</div>
+<div class="card"><span class="dot b"></span>Limite por dia (regra)<b class="big">20%</b>Quando passar de 70% na semana: só a prioridade roda, rotinas param até o reset.</div>
+</div>
+</div>
+
+<div class="band">
+<h2>🔍 Para onde o crédito vai</h2>
+<table class="stack"><thead><tr><th>O que</th><th>Modelo</th><th>Quanto roda</th><th>Peso</th></tr></thead><tbody>
+<tr><td>Agentes da Luna trabalhando juntos (até 11 equipes)</td><td>Opus 5.5 Alto · Motion no Fable 5.2 Alto</td><td>horas seguidas</td><td>🔴 o maior</td></tr>
+<tr><td>Conversas ativas da prioridade (Luna até meia-noite, CIO de motion, coordenador)</td><td>Opus 5.5</td><td>a cada ~25 min</td><td>🔴 alto</td></tr>
+<tr><td>Rotina "Central: levar respostas às conversas"</td><td>padrão do projeto</td><td>24× por dia</td><td>🟡 médio, a maior rotina</td></tr>
+<tr><td>Rotina "Central de aprovação · 3x ao dia" (repete a de cima)</td><td>padrão</td><td>3× por dia</td><td>🟡 médio</td></tr>
+<tr><td>Biblioteca de motion GoX (baixa vídeos)</td><td>padrão</td><td>sáb e dom</td><td>🟡 médio</td></tr>
+<tr><td>Estudo semanal do Editor VMF</td><td>padrão</td><td>dom 16h23</td><td>🟡 médio</td></tr>
+<tr><td>Organização Cerebral</td><td>padrão</td><td>sáb e dom 0h</td><td>🟡 médio</td></tr>
+<tr><td>ADS Radar (só mede)</td><td>padrão</td><td>1× por dia</td><td>🟢 leve</td></tr>
+<tr><td>Resolutivas da Luna</td><td>padrão</td><td>seg 6h48 (depois do reset)</td><td>🟢 fora desta semana</td></tr>
+<tr><td>Já pausadas: Quadro do Escritório, Estudo diário do Editor, Curadoria FutureCut, Estudo do gerente</td><td>—</td><td>0</td><td>🟢 zero</td></tr>
+</tbody></table>
+<p class="note">🔵 "Peso" é estimativa pela frequência e pelo modelo. O Claude não mostra o gasto por conversa ou por rotina, só o total.</p>
+</div>
+
+<div class="band">
+<h2>🐱 Dentro do Luna (últimos 7 dias, print das 02h04)</h2>
+<div class="grid">
+<div class="card"><span class="dot r"></span>Opus 5.5<b class="big">71%</b>638,9M tokens · US$ 605 · 8.353 turnos</div>
+<div class="card"><span class="dot y"></span>CRM (fora da prioridade)<b class="big">289,8M</b>US$ 209 · gasta mais tokens que a Agência Luna</div>
+<div class="card"><span class="dot g"></span>Agência Luna (prioridade)<b class="big">259,2M</b>US$ 278 · Gestora 96,1M · Motion 68,3M</div>
+</div>
+<p class="note">🔵 Total 902,6M tokens, 91% de cache lido, 11.660 turnos. Sonnet 5.5: 152,5M, US$ 86. Valores em US$ são o preço de tabela que o Luna calcula, não cobrança. 🟢 Já no Sonnet 5.5 Médio: Consultor SaaS e os 8 do Dev Secret (DS Chefe saiu do Fable). 🔴 92 agentes fora da prioridade esperam o OK do Kim no cartão da conversa da Luna (CRM primeiro). Antes: 164 agentes · 114 Opus, 40 Sonnet, 10 Fable.</p>
+</div>
+
+<div class="band">
+<h2>🧠 Qual modelo para cada trabalho</h2>
+<div class="flow"><span>Fable 5.2 · só o Motion da prioridade</span>→<span>Opus 5.5 · prioridade (Luna motores)</span>→<span>Sonnet 5.5 · rotinas, revisão, times fora da prioridade</span>→<span>Haiku 5.5 · coletar, agendar, ler</span></div>
+</div>
+
+<div class="band grid">
+<div class="card"><h2>🟡 Em andamento (sem precisar do Kim)</h2><ul>
+<li>Trocar para Sonnet 5.5 Médio os agentes da Luna fora da prioridade (Future Sound, Bumma, Future Club, Refs, FutureCut, CRM, Ribeiro, VMF) e o Consultor SaaS.</li>
+<li>Coletores e agendamento: Haiku 5.5.</li>
+<li>Time do #motion-reels fica igual.</li>
+<li>Máximo de 3 equipes ao mesmo tempo (o Mac travou com 11).</li>
+<li>Modelos antigos anotados para dar para voltar.</li></ul>
+<p class="note">Quem faz: a conversa da Luna, quando a janela do Luna voltar (está em outro Space).</p></div>
+<div class="card"><h2>🟢 Aplicado (Kim aprovou às 02h00)</h2><ul>
+<li>Central de hora em hora → a cada 3 h, das 7h às 23h (de 24 para 6 rodadas).</li>
+<li>Desligar a "Central 3x ao dia", que repete a de hora em hora.</li>
+<li>Pular só neste fim de semana: Biblioteca GoX, Estudo semanal do Editor, Organização Cerebral de domingo. Voltam segunda.</li>
+<li>Rotinas novas em Sonnet 5.5.</li></ul>
+<p class="note">Biblioteca GoX e Estudo do Editor voltam segunda 08/12, 7h10.</p></div>
+</div>
+
+<div class="band">
+<h2>🔵 O que não deu para medir</h2>
+<ul>
+<li>O % exato e o dia do reset: a página de uso do Claude é bloqueada para o Claude.</li>
+<li>Gasto por conversa, por rotina ou por agente: o Claude só mostra o total.</li>
+<li>Qual parte da cota do Claude o Luna usa: o Luna mostra tokens, não o % da cota.</li>
+<li>O modelo padrão do projeto não dá para trocar daqui: só nas configurações do projeto.</li>
+</ul>
+</div>
+</body></html>

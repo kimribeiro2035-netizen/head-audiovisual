@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>motor motion saas</title><link rel="icon" href="data:,">
+<style>
+@font-face { font-family: Inter; src: url(fonts/Inter-Regular.otf); font-weight: 400; }
+@font-face { font-family: Inter; src: url(fonts/Inter-Medium.otf); font-weight: 500; }
+@font-face { font-family: Inter; src: url(fonts/Inter-SemiBold.otf); font-weight: 600; }
+@font-face { font-family: Inter; src: url(fonts/Inter-Bold.otf); font-weight: 700; }
+@font-face { font-family: Inter; src: url(fonts/Inter-Italic.otf); font-weight: 400; font-style: italic; }
+@font-face { font-family: InterDisplay; src: url(fonts/InterDisplay-Bold.otf); font-weight: 700; }
+@font-face { font-family: InterDisplay; src: url(fonts/InterDisplay-Black.otf); font-weight: 900; }
+@font-face { font-family: InterDisplay; src: url(fonts/InterDisplay-SemiBoldItalic.otf); font-weight: 600; font-style: italic; }
+@font-face { font-family: DMSerif; src: url(fonts/DMSerifDisplay-Italic.woff2); font-style: italic; font-weight: 400; }
+@font-face { font-family: GSans; src: url(fonts/google-sans-flex-latin-500-normal.woff2); font-weight: 500; }
+@font-face { font-family: GSans; src: url(fonts/google-sans-flex-latin-600-normal.woff2); font-weight: 600; }
+@font-face { font-family: GSans; src: url(fonts/google-sans-flex-latin-700-normal.woff2); font-weight: 700; }
+@font-face { font-family: Bodoni; src: url(fonts/bodoni-moda-latin-700-italic.woff2); font-weight: 700; font-style: italic; }
+@font-face { font-family: Bodoni; src: url(fonts/bodoni-moda-latin-400-normal.woff2); font-weight: 400; }
+@font-face { font-family: Pixel; src: url(fonts/silkscreen-latin-700-normal.woff2); font-weight: 700; }
+@font-face { font-family: Mono; src: url(fonts/space-mono-latin-700-normal.woff2); font-weight: 700; }
+@font-face { font-family: InstSerif; src: url(fonts/instrument-serif-latin-400-italic.woff2); font-style: italic; }
+@font-face { font-family: DMSerifReta; src: url(fonts/dm-serif-display-latin-400-normal.woff2); }
+@font-face { font-family: Anton; src: url(fonts/Anton-Regular.ttf); }
+@font-face { font-family: Archivo; src: url(fonts/ArchivoBlack-Regular.ttf); }
+html, body { margin: 0; background: #000; overflow: hidden; }
+#palco { position: relative; overflow: hidden; font-family: Inter, sans-serif; -webkit-font-smoothing: antialiased; }
+#fundo, #mundo, #cursor-camada { position: absolute; inset: 0; }
+#mundo { perspective: 1800px; transform-style: preserve-3d; }
+.cena { position: absolute; inset: 0; transform-style: preserve-3d; visibility: hidden; }
+.abs { position: absolute; }
+.centro { position: absolute; left: 0; top: 0; transform-style: preserve-3d; }
+.janela { position: absolute; background: #fff; border-radius: 18px; overflow: hidden; box-shadow: 0 40px 120px rgba(20,20,40,.25), 0 4px 14px rgba(20,20,40,.12); }
+.barra { height: 38px; background: #f3f3f5; display: flex; align-items: center; gap: 8px; padding: 0 16px; border-bottom: 1px solid #e6e6ea; }
+.bola { width: 12px; height: 12px; border-radius: 50%; }
+.linha { height: 10px; border-radius: 6px; background: #e4e4ea; }
+.cartao { position: absolute; border-radius: 16px; overflow: hidden; background: #fff; box-shadow: 0 20px 60px rgba(0,0,0,.25); }
+.chip { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; font-weight: 600; }
+.serifa { font-family: DMSerif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: var(--destaque, inherit); padding-right: .04em; }
+.caret { display: inline-block; width: .07em; height: .95em; vertical-align: -0.12em; margin-left: .04em; }
+</style></head><body>
+<div id="palco"><canvas id="fundo"></canvas><div id="mundo"></div><div id="cursor-camada"></div></div>
+<script type="module">
+// Abra no navegador: ?p=planos/futurecut.json&t=3.2 (um quadro) ou &play=1 (prévia em tempo real)
+await import('./motor.js');
+window.__ready = true;
+const q = new URLSearchParams(location.search);
+if (!q.has('render')) {
+  if (q.has('play')) { const t0 = performance.now(); const loop = () => { window.renderAt(((performance.now() - t0) / 1000) % window.total); requestAnimationFrame(loop); }; loop(); }
+  else window.renderAt(parseFloat(q.get('t') || '1'));
+}
+</script>
+</body></html>

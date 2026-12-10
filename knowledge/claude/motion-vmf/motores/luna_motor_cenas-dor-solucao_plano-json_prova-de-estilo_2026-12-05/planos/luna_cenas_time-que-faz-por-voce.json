@@ -1,0 +1,18 @@
+{
+ "kit": "cenas",
+ "formato": {"largura": 1080, "altura": 1920},
+ "acento": "#C8E06A",
+ "icone": "a/marca/icon.png",
+ "cenas": [
+  {"tipo": "pergunta", "texto": "Ainda fazendo [icone] tudo sozinho?", "destaque": "Ainda"},
+  {"tipo": "busca", "digita": "como ter um time que faz por mim", "resultado": "Luna", "sub": "agentes de IA"},
+  {"tipo": "revelacao", "texto": "Não procure mais."},
+  {"tipo": "vitrine", "titulo": "Site, CRM, anúncio e post.", "sub": "A partir de um pedido.",
+   "cartas": [{"img": "a/cards/crm.jpg", "rotulo": "CRM"}, {"img": "a/cards/site.jpg", "rotulo": "Site"}, {"img": "a/cards/anuncio.jpg", "rotulo": "Anúncio"}, {"img": "a/cards/post.jpg", "rotulo": "Post"}, {"img": "a/cards/automacao.jpg", "rotulo": "Automação"}]},
+  {"tipo": "acao", "texto": "Peça", "botao": "Enviar pedido", "feito": "Pedido feito"},
+  {"tipo": "painel", "titulo": "Seu pedido", "subtitulo": "5 entregas · time de agentes", "espera": "na fila", "pronto": "pronto",
+   "itens": [{"nome": "Site da padaria", "img": "a/cards/site.jpg"}, {"nome": "Funil no CRM", "img": "a/cards/crm.jpg"}, {"nome": "Anúncio A/B", "img": "a/cards/anuncio.jpg"}, {"nome": "Carrossel", "img": "a/cards/post.jpg"}, {"nome": "Resposta na hora", "img": "a/cards/automacao.jpg"}],
+   "revisao": "Revisão", "revisao_sub": "antes de ir ao ar", "checks": ["Marca certa", "Texto revisado", "Pronto para postar"]},
+  {"tipo": "entrega", "texto": "Pronto. Entregue.", "sub": "pelos agentes da Luna"}
+ ]
+}

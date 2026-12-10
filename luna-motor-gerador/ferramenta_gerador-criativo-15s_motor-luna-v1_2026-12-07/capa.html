@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IT;src:url(motor/fonts/InterTight-wght.ttf);font-weight:100 900}
+@font-face{font-family:FR;src:url(motor/fonts/Fraunces-Italic.ttf);font-weight:100 900;font-style:italic}
+*{box-sizing:border-box;margin:0}
+body{width:540px;height:960px;overflow:hidden;font-family:IT,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative}
+body.clara{background:radial-gradient(ellipse 75% 45% at 50% 40%,#F4F8E2,#D9E8A0 55%,#B5CF62 85%,#93B23E);color:#141A0B;--lima:#4F6B10;--card:rgba(255,255,255,.82);--cardTx:#141A0B;--chip:rgba(255,255,255,.7);--chipHi:#C8E06A}
+body.escura{background:radial-gradient(ellipse 75% 45% at 50% 40%,#2A3812,#141C08 55%,#080B05);color:#F4F4F0;--lima:#C8E06A;--card:rgba(255,255,255,.10);--cardTx:#F4F4F0;--chip:rgba(255,255,255,.10);--chipHi:#C8E06A}
+.k{font-size:13px;font-weight:700;letter-spacing:.35em;margin-bottom:18px;opacity:.85}
+h1{font-size:50px;line-height:1;font-weight:800;letter-spacing:-.045em;margin-bottom:46px}
+h1 i{font-family:FR,serif;font-weight:600;color:var(--lima);letter-spacing:-.01em}
+.card{width:420px;background:var(--card);border:1px solid rgba(255,255,255,.55);border-radius:28px;padding:22px 90px 22px 26px;text-align:left;position:relative;box-shadow:0 18px 40px rgba(0,0,0,.14)}
+.card small{font-size:12px;opacity:.55;font-weight:600}.card p{font-size:22px;font-weight:700;line-height:1.18;letter-spacing:-.02em;margin-top:6px;color:var(--cardTx)}
+.card b{position:absolute;right:16px;top:50%;margin-top:-24px;width:48px;height:48px;border-radius:50%;background:#10160A;display:grid;place-items:center}
+.chips{display:flex;gap:10px;margin-top:28px}.chips span{padding:10px 16px;border-radius:99px;background:var(--chip);border:1px solid rgba(255,255,255,.5);font-weight:700;font-size:16px}
+.chips span:last-child{background:var(--chipHi);color:#141A0B}
+img{position:absolute;bottom:56px;width:66px}body.clara img{filter:brightness(0)}
+</style></head><body><div class="k" id="k"></div><h1 id="h"></h1><div class="card"><small>Pedido para a Luna</small><p id="p"></p><b><svg viewBox="0 0 24 24" width="24" height="24"><path d="M12 19V5M5 12l7-7 7 7" stroke="#C8E06A" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></b></div><div class="chips" id="c"></div><img src="motor/img/luna-nome-branco.png">
+<script>const P=JSON.parse(decodeURIComponent(location.hash.slice(1)));document.body.className=P.tema;
+document.getElementById('k').textContent=P.kicker;const f=(a,b)=>`${a} ${b}`;
+document.getElementById('h').innerHTML=`${P.frase1.join(' ')}<br>${P.frase2[0]} <i>${P.frase2[1].replace(/\.$/,'')}</i>${/\.$/.test(P.frase2[1])?'.':''}`;
+document.getElementById('p').textContent=P.pedido;
+document.getElementById('c').innerHTML=P.tarefas.map((t,i)=>`<span>${i+1} · ${t[1].replace(/\.$/,'')}</span>`).join('');</script></body></html>

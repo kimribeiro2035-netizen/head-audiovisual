@@ -1,0 +1,65 @@
+{
+  "atualizado": "2026-12-05",
+  "itens": [
+    {
+      "id": "BUM-P01",
+      "tarefa": "Corrigir os claims dos ADS 03, 09, 10, 18 ('remove as manchas', 'agora não mais') e 02/17 ('poros agirem')",
+      "donos": "Estrategista de Criativos, Copy, Motion, Revisão",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-P02",
+      "tarefa": "Confirmar com o Luiz se a pré-venda acabou e tirar ADS 04 a 08 do plano",
+      "donos": "Gestor de Publicidade",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-P03",
+      "tarefa": "Plano de testes A/B: 01×16, 02×17, 09×19, 10×18, 15×20×21 (o que medir e por quanto tempo)",
+      "donos": "Estrategista de Criativos, Gestor de Publicidade",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-P04",
+      "tarefa": "Cortes de 15 s dos 14 anúncios com mais de 30 s",
+      "donos": "Motion",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-P05",
+      "tarefa": "Aviso de protetor solar nos anúncios do Gel",
+      "donos": "Copy, Motion, Revisão",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-P06",
+      "tarefa": "12, 13 e 14 abrem como série ('primeiro lançamento'): versão de anúncio solto",
+      "donos": "Copy, Motion",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-P07",
+      "tarefa": "3 criativos novos de Natal (UGC com demonstração nos 5 s, um benefício cada)",
+      "donos": "Estrategista de Criativos, Copy, Motion, Videomaker",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-P08",
+      "tarefa": "Estrutura de campanha proposta (fase 1 amplo, fase 2 nichos) e verba sugerida para o G2",
+      "donos": "Gestor de Publicidade",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-P09",
+      "tarefa": "Biblioteca de criativos vencedores: 20 primeiros itens no 4 Bolha/criativos-vencedores.json",
+      "donos": "Consultor da Bolha, Estrategista de Criativos",
+      "status": "pauta"
+    },
+    {
+      "id": "BUM-P10",
+      "tarefa": "Painel de anúncios: o que medir quando o acesso ao Meta Ads chegar",
+      "donos": "Analista, Gestor de Publicidade",
+      "status": "pauta"
+    }
+  ]
+}

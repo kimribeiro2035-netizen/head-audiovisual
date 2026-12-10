@@ -1,0 +1,33 @@
+{
+ "brand": {
+  "name": "Future Club",
+  "colors": {
+   "primary": "#C8E06A",
+   "bg": "#080B05",
+   "text": "#FFFFFF"
+  }
+ },
+ "style": "text-fx",
+ "formats": [
+  "v"
+ ],
+ "fps": 30,
+ "params": {
+  "lines": [
+   "Bem-vindo ao Future Club",
+   "O futuro se aprende fazendo",
+   "Sua próxima aula começa agora"
+  ],
+  "presets": "pixelate",
+  "speed": 1,
+  "hold": 0,
+  "size": 1.25,
+  "weight": 400,
+  "camera": true,
+  "brand_end": true,
+  "brand_preset": "pixelate",
+  "tagline": "Grupo Future",
+  "end_hold": 1.8
+ },
+ "theme": "acid"
+}

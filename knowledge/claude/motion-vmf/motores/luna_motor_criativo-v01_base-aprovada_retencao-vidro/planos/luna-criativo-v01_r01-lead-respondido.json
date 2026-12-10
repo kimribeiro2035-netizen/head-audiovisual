@@ -1,0 +1,837 @@
+{
+ "nome": "Luna · base aprovada v01 com os textos da R01 (lead respondido na hora)",
+ "duracao": 7.43,
+ "fps": 30,
+ "borrao": {
+  "amostras": 5,
+  "obturador": 0.5
+ },
+ "vinheta": 0.55,
+ "camera_centro": 0.42,
+ "topo": {
+  "nome": "luna",
+  "contador": true,
+  "y": 0.096,
+  "tam": 27
+ },
+ "fundo": [
+  {
+   "de": 0,
+   "ate": 4.6,
+   "tipo": "vidro",
+   "base": "#080B05"
+  },
+  {
+   "de": 4.6,
+   "ate": 5.96,
+   "tipo": "grade_pontos",
+   "gx": 0.52,
+   "gy": 0.47,
+   "cor_brilho": "rgba(200,224,106,0.16)",
+   "impacto": false,
+   "brilho_som": true
+  },
+  {
+   "de": 5.96,
+   "ate": 7.5,
+   "tipo": "vidro",
+   "base": "#080B05",
+   "faixas": 10
+  }
+ ],
+ "holofote": [
+  {
+   "de": 0,
+   "ate": 4.6,
+   "chao_y": 0.9,
+   "chaves": [
+    {
+     "t": 0,
+     "k": 0.75
+    },
+    {
+     "t": 0.09,
+     "k": 1,
+     "e": "out"
+    },
+    {
+     "t": 4.42,
+     "k": 1
+    },
+    {
+     "t": 4.58,
+     "k": 0.45
+    }
+   ]
+  },
+  {
+   "de": 5.96,
+   "ate": 7.5,
+   "chao_y": 0.9,
+   "chaves": [
+    {
+     "t": 5.96,
+     "k": 0.6
+    },
+    {
+     "t": 6.2,
+     "k": 1,
+     "e": "out"
+    }
+   ]
+  }
+ ],
+ "foco": [
+  {
+   "t": 0,
+   "blur": 0
+  },
+  {
+   "t": 5.955,
+   "blur": 0
+  },
+  {
+   "t": 5.96,
+   "blur": 22
+  },
+  {
+   "t": 6.12,
+   "blur": 0,
+   "e": "out"
+  }
+ ],
+ "camera": [
+  {
+   "t": 0,
+   "zoom": 1.32,
+   "blur": 16
+  },
+  {
+   "t": 0.19,
+   "zoom": 1.0,
+   "blur": 0,
+   "e": "out"
+  },
+  {
+   "t": 4.44,
+   "zoom": 1.0,
+   "blur": 0
+  },
+  {
+   "t": 4.58,
+   "zoom": 1.05,
+   "blur": 9,
+   "e": "in"
+  },
+  {
+   "t": 4.595,
+   "zoom": 1.62,
+   "blur": 8,
+   "ax": 0.88,
+   "ay": 0.5,
+   "e": "lin"
+  },
+  {
+   "t": 4.78,
+   "zoom": 1.0,
+   "blur": 0,
+   "ax": 0.88,
+   "ay": 0.5,
+   "e": "out"
+  },
+  {
+   "t": 5.78,
+   "zoom": 1.0,
+   "blur": 0,
+   "ax": 0.5,
+   "ay": 0.42
+  },
+  {
+   "t": 5.95,
+   "zoom": 1.04,
+   "blur": 6,
+   "e": "in"
+  },
+  {
+   "t": 5.96,
+   "zoom": 1.6,
+   "blur": 0,
+   "ax": 0.5,
+   "ay": 0.45,
+   "e": "lin"
+  },
+  {
+   "t": 6.6,
+   "zoom": 1.0,
+   "blur": 0,
+   "e": "out"
+  }
+ ],
+ "elementos": [
+  {
+   "tipo": "celular",
+   "de": 0.03,
+   "ate": 4.6,
+   "x": 0.5,
+   "y": 0.36,
+   "w": 0.58,
+   "h": 0.495,
+   "r": 130,
+   "entrada": {
+    "t": 0.03,
+    "dur": 0.22,
+    "s0": 1.3
+   },
+   "morph": {
+    "t": 2.96,
+    "dur": 0.13,
+    "x": 0.5,
+    "y": 0.157,
+    "w": 0.26,
+    "h": 0.146,
+    "r": 72
+   },
+   "selo": {
+    "t": 3.13,
+    "dx": 0.19,
+    "dy": 0.2,
+    "tam": 36,
+    "ponto": 4.48
+   },
+   "corte": true
+  },
+  {
+   "tipo": "cruz",
+   "forma": "+",
+   "x": 0.79,
+   "y": 0.326,
+   "tam": 132,
+   "de": 0.02,
+   "ate": 2.98,
+   "vem_de": [
+    0.32,
+    -0.06
+   ],
+   "periodo": 0.5,
+   "ancora": {
+    "id": "trio0_g",
+    "borda": "dir",
+    "dx": 0.281,
+    "dy": -0.402
+   }
+  },
+  {
+   "tipo": "cruz",
+   "forma": "x",
+   "x": 0.215,
+   "y": 0.222,
+   "tam": 62,
+   "de": 0.04,
+   "ate": 2.98,
+   "vem_de": [
+    -0.3,
+    -0.12
+   ],
+   "periodo": 0.5,
+   "fase": 10,
+   "ancora": {
+    "id": "trio0_l",
+    "borda": "esq",
+    "dx": -2.415,
+    "dy": -0.819
+   }
+  },
+  {
+   "tipo": "cruz",
+   "forma": "x",
+   "x": 0.3,
+   "y": 0.44,
+   "tam": 34,
+   "de": 0.06,
+   "ate": 2.98,
+   "vem_de": [
+    -0.35,
+    0.12
+   ],
+   "periodo": 0.5,
+   "fase": 30,
+   "ancora": {
+    "id": "trio0_g",
+    "borda": "esq",
+    "dx": 0.061,
+    "dy": 0.616
+   }
+  },
+  {
+   "tipo": "carregando",
+   "de": 0.2,
+   "ate": 0.86,
+   "x": 0.5,
+   "y": 0.337,
+   "n": 5,
+   "tam": 70,
+   "gap": 12,
+   "passo": 0.05
+  },
+  {
+   "tipo": "trio",
+   "de": 0.24,
+   "ate": 2.97,
+   "x": 0.49,
+   "y": 0.251,
+   "linha": "{b1_linha}",
+   "script": "{b1_script}",
+   "comp": "{b1_comp}",
+   "grande": "{b1_grande}",
+   "gradiente": "cromo",
+   "tam": {
+    "linha": 68,
+    "script": 92,
+    "grande": 215
+   },
+   "dy": {
+    "script": 0.036,
+    "grande": 0.12
+   },
+   "entradas": {
+    "linha": {
+     "tipo": "cometa",
+     "t": 0.15,
+     "dur": 0.36,
+     "larg": 16,
+     "curva_tempo": "lin",
+     "atraso": 0.1,
+     "caminho_rel": [
+      [
+       2.004,
+       -2.852
+      ],
+      [
+       1.029,
+       -1.299
+      ],
+      [
+       0.134,
+       -0.819
+      ],
+      [
+       -0.517,
+       -1.101
+      ],
+      [
+       -0.883,
+       -1.722
+      ],
+      [
+       -0.862,
+       -2.428
+      ],
+      [
+       -0.659,
+       -2.344
+      ]
+     ]
+    },
+    "script": {
+     "tipo": "escrever",
+     "t": 0.9,
+     "dur": 0.27
+    },
+    "comp": {
+     "tipo": "blur",
+     "t": 1.08,
+     "dur": 0.12,
+     "blur": 10
+    },
+    "grande": {
+     "tipo": "slam",
+     "t": 0.83,
+     "dur": 0.16,
+     "dist": 0.45
+    }
+   },
+   "saidas": {
+    "linha": {
+     "tipo": "glitch",
+     "t": 3.0,
+     "dur": 0.1
+    },
+    "script": {
+     "tipo": "corte",
+     "t": 3.07
+    },
+    "comp": {
+     "tipo": "corte",
+     "t": 3.07
+    },
+    "grande": {
+     "tipo": "encolhe",
+     "t": 3.07,
+     "dur": 0.1
+    }
+   },
+   "props": {
+    "grande": {
+     "largura_max": 0.84
+    },
+    "linha": {
+     "largura_max": 0.62
+    }
+   }
+  },
+  {
+   "tipo": "cometa",
+   "de": 0.64,
+   "dur": 0.2,
+   "larg": 14,
+   "caminho": [
+    [
+     0.34,
+     0.298
+    ],
+    [
+     0.14,
+     0.304
+    ],
+    [
+     -0.14,
+     0.31
+    ]
+   ]
+  },
+  {
+   "tipo": "cursor",
+   "de": 1.45,
+   "ate": 3.55,
+   "tam": 58,
+   "pontos": [
+    {
+     "t": 1.45,
+     "x": 0.88,
+     "y": 0.1
+    },
+    {
+     "t": 1.75,
+     "x": 0.83,
+     "y": 0.116
+    },
+    {
+     "t": 2.15,
+     "x": 0.82,
+     "y": 0.118
+    },
+    {
+     "t": 2.55,
+     "x": 0.64,
+     "y": 0.128
+    },
+    {
+     "t": 2.93,
+     "x": 0.6,
+     "y": 0.132
+    },
+    {
+     "t": 3.12,
+     "x": 0.56,
+     "y": 0.18
+    },
+    {
+     "t": 3.28,
+     "x": 0.47,
+     "y": 0.205
+    },
+    {
+     "t": 3.55,
+     "x": -0.06,
+     "y": 0.34,
+     "e": "in"
+    }
+   ],
+   "cliques": [
+    2.93
+   ]
+  },
+  {
+   "tipo": "trio",
+   "de": 3.0,
+   "ate": 4.1,
+   "x": 0.49,
+   "y": 0.288,
+   "linha": "{b2_linha}",
+   "script": "{b2_script}",
+   "comp": "{b2_comp}",
+   "grande": "{b2_grande}",
+   "gradiente": "cromo",
+   "tam": {
+    "linha": 70,
+    "script": 96,
+    "grande": 245
+   },
+   "dy": {
+    "script": 0.048,
+    "grande": 0.142
+   },
+   "entradas": {
+    "linha": {
+     "tipo": "glitch",
+     "t": 3.0,
+     "dur": 0.15,
+     "dy": -0.037
+    },
+    "script": {
+     "tipo": "move",
+     "t": 3.07,
+     "dur": 0.15,
+     "dy": -0.05,
+     "s0": 0.95
+    },
+    "comp": {
+     "tipo": "move",
+     "t": 3.07,
+     "dur": 0.15,
+     "dy": -0.05,
+     "s0": 0.95
+    },
+    "grande": {
+     "tipo": "pop",
+     "t": 3.19,
+     "dur": 0.16
+    }
+   },
+   "saidas": {
+    "linha": {
+     "tipo": "smear",
+     "t": 4.04,
+     "dur": 0.28,
+     "dy": 0.012,
+     "dist": 0.55
+    },
+    "script": {
+     "tipo": "smear",
+     "t": 4.12,
+     "dur": 0.32,
+     "dist": 0.55
+    },
+    "comp": {
+     "tipo": "smear",
+     "t": 4.12,
+     "dur": 0.32,
+     "dist": 0.55
+    },
+    "grande": {
+     "tipo": "blur",
+     "t": 4.47,
+     "dur": 0.13,
+     "blur": 8,
+     "fade": false
+    }
+   },
+   "props": {
+    "script": {
+     "acende": {
+      "t": 4.04,
+      "dur": 0.06,
+      "raio": 22,
+      "forca": 1.7
+     }
+    },
+    "comp": {
+     "acende": {
+      "t": 4.04,
+      "dur": 0.06,
+      "raio": 22,
+      "forca": 1.7
+     }
+    },
+    "grande": {
+     "largura_max": 0.84
+    },
+    "linha": {
+     "largura_max": 0.62
+    }
+   }
+  },
+  {
+   "tipo": "anel",
+   "de": 3.16,
+   "ate": 3.95,
+   "desenho": 0.05,
+   "x": 0.49,
+   "y": 0.345,
+   "rx": 0.45,
+   "ry": 0.27,
+   "s0": 0.13,
+   "larg": 10,
+   "ang": -120,
+   "giro": 22,
+   "lados": 8,
+   "semente": 11,
+   "ruido": 0.2,
+   "cor": "#C8E06A",
+   "alpha": 0.7,
+   "cresce": 0.7,
+   "ancora": {
+    "id": "trio1_g",
+    "borda": "centro",
+    "dx": -0.105,
+    "dy": -0.666,
+    "escala_largura": 820
+   }
+  },
+  {
+   "tipo": "texto",
+   "texto": "{b3_linha}",
+   "fonte": "linha",
+   "tam": 66,
+   "x": 0.146,
+   "y": 0.392,
+   "alinhar": "esquerda",
+   "de": 4.6,
+   "ate": 5.91,
+   "saida": {
+    "tipo": "blur",
+    "dur": 0.05,
+    "blur": 12,
+    "fade": false
+   },
+   "id": "show_l",
+   "ancora": {
+    "id": "show_g",
+    "borda": "esq",
+    "dx": 0.137,
+    "dy": -0.768
+   }
+  },
+  {
+   "tipo": "texto",
+   "texto": "{b3_grande}",
+   "fonte": "grande",
+   "tam": 300,
+   "x": 0.108,
+   "y": 0.512,
+   "alinhar": "esquerda",
+   "gradiente": "branco_lima",
+   "brilho": 16,
+   "deriva": 0.025,
+   "acende": {
+    "t": 5.68,
+    "dur": 0.2,
+    "raio": 30,
+    "forca": 0.7
+   },
+   "de": 4.6,
+   "ate": 5.91,
+   "saida": {
+    "tipo": "blur",
+    "dur": 0.05,
+    "blur": 14,
+    "fade": false
+   },
+   "id": "show_g",
+   "largura_max": 0.84
+  },
+  {
+   "tipo": "texto",
+   "texto": "{b3_fim}",
+   "fonte": "linha",
+   "tam": 50,
+   "x": 0.66,
+   "y": 0.552,
+   "alinhar": "esquerda",
+   "de": 4.6,
+   "ate": 5.91,
+   "saida": {
+    "tipo": "blur",
+    "dur": 0.05,
+    "blur": 12,
+    "fade": false
+   },
+   "id": "show_q",
+   "ancora": {
+    "id": "show_g",
+    "borda": "dir",
+    "dx": -0.281,
+    "dy": 0.256
+   }
+  },
+  {
+   "tipo": "arcos",
+   "de": 4.6,
+   "ate": 5.91,
+   "x": 0.46,
+   "y": 0.46,
+   "r": 0.39,
+   "larg": 13,
+   "ang": 44,
+   "a0": -38,
+   "vel": 14,
+   "saida_dur": 0.05,
+   "ancora": {
+    "id": "show_g",
+    "borda": "centro",
+    "dx": 0.133,
+    "dy": -0.333,
+    "escala_largura": 680.3731689453125
+   }
+  },
+  {
+   "tipo": "queda",
+   "de": 5.95,
+   "ate": 6.5,
+   "itens": [
+    {
+     "x0": 0.78,
+     "y0": 0.03,
+     "x1": 0.4,
+     "y1": 0.2,
+     "t": 5.95,
+     "dur": 0.44,
+     "tam": 61,
+     "giro": 4,
+     "rot0": 0.4,
+     "blur": 2
+    },
+    {
+     "x0": 0.88,
+     "y0": 0.08,
+     "x1": 0.33,
+     "y1": 0.22,
+     "t": 5.97,
+     "dur": 0.42000000000000004,
+     "tam": 72,
+     "giro": -3,
+     "rot0": 1.1,
+     "blur": 2
+    },
+    {
+     "x0": 0.72,
+     "y0": 0.06,
+     "x1": 0.27,
+     "y1": 0.245,
+     "t": 6.0,
+     "dur": 0.38,
+     "tam": 84,
+     "giro": 3,
+     "rot0": 0.2,
+     "blur": 2
+    },
+    {
+     "x0": 0.92,
+     "y0": 0.18,
+     "x1": 0.8,
+     "y1": 0.45,
+     "t": 5.96,
+     "dur": 0.42000000000000004,
+     "tam": 64,
+     "giro": -4,
+     "rot0": 0.9,
+     "blur": 2
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "texto": "{b4_linha}",
+   "fonte": "linha",
+   "tam": 66,
+   "x": 0.5,
+   "y": 0.287,
+   "de": 5.98,
+   "ate": 99,
+   "entrada": {
+    "tipo": "blur",
+    "t": 5.99,
+    "dur": 0.1,
+    "blur": 16
+   },
+   "id": "pay_l",
+   "largura_max": 0.8
+  },
+  {
+   "tipo": "texto",
+   "texto": "{b4_grande}",
+   "fonte": "grande",
+   "tam": 262,
+   "x": 0.5,
+   "y": 0.372,
+   "ponto": true,
+   "gradiente": "lima_branco",
+   "brilho": 10,
+   "de": 6.05,
+   "ate": 99,
+   "entrada": {
+    "tipo": "zoom",
+    "t": 6.06,
+    "dur": 0.16,
+    "s0": 1.2,
+    "blur": 18
+   },
+   "id": "pay_g",
+   "largura_max": 0.84
+  },
+  {
+   "tipo": "bolhas",
+   "de": 6.22,
+   "ate": 99,
+   "itens": [
+    {
+     "x": 0.256,
+     "y": 0.247,
+     "r": 28,
+     "t": 6.22,
+     "dx": -1.578,
+     "dy": -1.164
+    },
+    {
+     "x": 0.32,
+     "y": 0.218,
+     "r": 20,
+     "t": 6.27,
+     "dx": -0.531,
+     "dy": -2.007
+    },
+    {
+     "x": 0.394,
+     "y": 0.2,
+     "r": 11,
+     "t": 6.32,
+     "dx": 0.68,
+     "dy": -2.531
+    }
+   ],
+   "ancora": {
+    "id": "pay_l",
+    "borda": "esq",
+    "dx": 0,
+    "dy": 0
+   }
+  }
+ ],
+ "som": {
+  "tom": "D",
+  "lufs": -14.5
+ },
+ "textos": {
+  "b1_linha": "21h37, um lead",
+  "b1_script": "perguntou",
+  "b1_comp": "o",
+  "b1_grande": "preço",
+  "b2_linha": "Ninguém",
+  "b2_grande": "sumiu",
+  "b3_linha": "E se você",
+  "b3_grande": "tivesse",
+  "b3_fim": "um time?",
+  "b4_linha": "Monte o seu time com a",
+  "b4_grande": "Luna",
+  "b2_script": "respondeu",
+  "b2_comp": "e ele"
+ },
+ "pessoa_na_frente": false,
+ "marca": {
+  "lima": "#C8E06A",
+  "script": "\"Fraunces\"",
+  "estilo_script": "italic",
+  "peso_script": 600
+ },
+ "desloca_y": 0.1
+}

@@ -1,0 +1,174 @@
+{
+ "formato": "16:9",
+ "bpm": 132,
+ "titulo": "Cortes que viralizam. Sozinhos.",
+ "marca": {
+  "nome": "FutureCut",
+  "cor": "#E9F56A",
+  "cor2": "#0b0b0f",
+  "fundo": "tecido",
+  "fonte": "InterDisplay",
+  "site": "futurecut.app",
+  "tagline": "Cortes que viralizam. Sozinhos.",
+  "marcaSVG": "<svg width='130' height='130' viewBox='0 0 100 100'><rect width='100' height='100' rx='26' fill='#E9F56A'/><path d='M36 26 L74 50 L36 74 Z' fill='#0b0b0f'/><path d='M22 78 L80 20' stroke='#E9F56A' stroke-width='9' stroke-linecap='round'/></svg>",
+  "paleta": [
+   "#E9F56A",
+   "#ff7a45",
+   "#7c5cff",
+   "#ff4d8d",
+   "#2ad6c0",
+   "#1b1b20"
+  ]
+ },
+ "itens": [
+  {
+   "titulo": "O PULO MAIS INSANO",
+   "nota": 96
+  },
+  {
+   "titulo": "ELE NÃO ACREDITOU",
+   "nota": 92
+  },
+  {
+   "titulo": "FUGA DA POLÍCIA",
+   "nota": 89
+  },
+  {
+   "titulo": "A PIOR SORTE",
+   "nota": 87
+  },
+  {
+   "titulo": "CHAT EXPLODIU",
+   "nota": 85
+  },
+  {
+   "titulo": "VIRADA NO FINAL",
+   "nota": 83
+  },
+  {
+   "titulo": "QUE REFLEXO",
+   "nota": 81
+  },
+  {
+   "titulo": "ERROU FEIO",
+   "nota": 79
+  },
+  {
+   "titulo": "CLUTCH 1V4",
+   "nota": 78
+  },
+  {
+   "titulo": "TRETA NO RP",
+   "nota": 76
+  },
+  {
+   "titulo": "RAGE QUIT",
+   "nota": 74
+  },
+  {
+   "titulo": "PLOT TWIST",
+   "nota": 72
+  }
+ ],
+ "cenas": [
+  {
+   "tipo": "cursores",
+   "texto": "toda live tem",
+   "batidas": 6,
+   "tamanho": 76
+  },
+  {
+   "tipo": "texto",
+   "modo": "whip",
+   "texto": "um momento.",
+   "batidas": 4,
+   "silencioAntes": true
+  },
+  {
+   "tipo": "texto",
+   "modo": "subir",
+   "texto": "Achar ele?",
+   "batidas": 3,
+   "tamanho": 130
+  },
+  {
+   "tipo": "texto",
+   "modo": "palavras",
+   "palavras": [
+    "É",
+    "onde",
+    "todo mundo",
+    "desiste."
+   ],
+   "batidas": 4,
+   "tamanho": 140
+  },
+  {
+   "tipo": "logo",
+   "batidas": 4,
+   "fundo": "escuro",
+   "entrada": "zoom",
+   "silencioAntes": true,
+   "tagline": " "
+  },
+  {
+   "tipo": "prompt",
+   "texto": "twitch.tv/alanzoka",
+   "rotulo": "Cola o link.",
+   "batidas": 5,
+   "chips": [
+    "+ Arquivo",
+    "Ao vivo",
+    "GTA RP"
+   ]
+  },
+  {
+   "tipo": "explosao",
+   "n": 18,
+   "batidas": 3,
+   "fundo": "escuro",
+   "entrada": "zoom"
+  },
+  {
+   "tipo": "grade",
+   "rotulo": "12 cortes.",
+   "batidas": 5,
+   "fundo": "escuro"
+  },
+  {
+   "tipo": "numero",
+   "de": 0,
+   "ate": 96,
+   "sufixo": "/100",
+   "batidas": 4,
+   "legenda": "nota do melhor corte"
+  },
+  {
+   "tipo": "editor",
+   "rotulo": "Do seu jeito.",
+   "batidas": 5,
+   "titulo": "Seus cortes. Sua marca."
+  },
+  {
+   "tipo": "telas",
+   "rotulo": "Toda tela.",
+   "batidas": 4,
+   "titulo": "Cortes verticais prontos."
+  },
+  {
+   "tipo": "publicar",
+   "rotulo": "Posta sozinho.",
+   "batidas": 5,
+   "botao": "Postar",
+   "botaoDepois": "Postado",
+   "selo": "No ar",
+   "titulo": "Fila de hoje"
+  },
+  {
+   "tipo": "logo",
+   "batidas": 6,
+   "fundo": "escuro",
+   "tagline": "Cortes que viralizam. Sozinhos."
+  }
+ ]
+}

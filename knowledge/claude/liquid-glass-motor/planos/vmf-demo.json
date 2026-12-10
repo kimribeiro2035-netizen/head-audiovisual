@@ -1,0 +1,240 @@
+{
+  "nome": "vmf-liquid-glass-demo",
+  "duracao": 10,
+  "fps": 30,
+  "formatos": [[1080, 1920]],
+  "marca": "vmf",
+  "laco": true,
+  "fundo": {"tipo": "faixas", "angulo": 32, "quantidade": 10, "tempo": 1},
+  "atras": [
+    {"tipo": "linhas", "passo": 0.05, "angulo": -28, "cor": "rgba(255,255,255,.09)", "velocidade": 0.4},
+    {
+      "tipo": "texto",
+      "texto": "VMF",
+      "x": 0.5,
+      "y": 0.4,
+      "tamanho": 0.33,
+      "cor": "#FFFFFF",
+      "espaco": -0.02,
+      "chaves": {
+        "opacidade": [
+          [0, 0, "suave"],
+          [0.7, 0.94],
+          [3.3, 0.94, "suave"],
+          [3.95, 0.3],
+          [8.35, 0.3, "suave"],
+          [8.9, 0.94],
+          [9.3, 0.94, "suave"],
+          [10, 0]
+        ],
+        "escala": [[0, 1.1, "suave"], [1.5, 1], [9.2, 1, "suave"], [10, 1.1]]
+      }
+    }
+  ],
+  "vidros": [
+    {
+      "id": "lente",
+      "passo": 0,
+      "formas": [{"forma": "cartao", "x": 0.5, "y": 0.4, "l": 0.86, "a": 0.26, "r": 0.13}],
+      "entra": {"em": 0.35, "dur": 0.95, "tipo": "desce", "dist": 0.45},
+      "sai": {"em": 8.35, "dur": 0.5, "tipo": "escala"},
+      "chaves": {
+        "preset": [[0, "Signature"], [1.5, "Signature", "suave"], [2.1, "Prism"], [3.3, "Prism", "suave"], [3.95, "Frost Card"]],
+        "formas.0.x": [
+          [0, 0.5],
+          [1.5, 0.5, "suave"],
+          [2.1, 0.24],
+          [2.25, 0.24, "suave"],
+          [3.15, 0.76],
+          [3.3, 0.76, "suave"],
+          [3.95, 0.5]
+        ],
+        "formas.0.y": [[0, 0.4], [3.3, 0.4, "suave"], [3.95, 0.445]],
+        "formas.0.l": [[0, 0.86], [1.5, 0.86, "suave"], [2.1, 0.34], [3.3, 0.34, "suave"], [3.95, 0.84]],
+        "formas.0.a": [[0, 0.26], [1.5, 0.26, "suave"], [2.1, 0.34], [3.3, 0.34, "suave"], [3.95, 0.58]],
+        "formas.0.r": [[0, 0.13], [1.5, 0.13, "suave"], [2.1, 0.17], [3.3, 0.17, "suave"], [3.95, 0.075]]
+      },
+      "porcima": [
+        {
+          "tipo": "texto",
+          "texto": "Liquid Glass",
+          "alinhar": "esquerda",
+          "dx": -0.34,
+          "dy": -0.19,
+          "tamanho": 0.072,
+          "de": 3.75,
+          "chaves": {"opacidade": [[3.75, 0, "sai"], [4.25, 1], [8.2, 1, "suave"], [8.45, 0]]}
+        },
+        {
+          "tipo": "texto",
+          "texto": "motor VMF · quadro a quadro",
+          "fonte": "texto",
+          "alinhar": "esquerda",
+          "dx": -0.34,
+          "dy": -0.125,
+          "tamanho": 0.031,
+          "cor": "rgba(255,255,255,.8)",
+          "de": 3.85,
+          "chaves": {"opacidade": [[3.85, 0, "sai"], [4.35, 1], [8.2, 1, "suave"], [8.45, 0]]}
+        },
+        {
+          "tipo": "numero",
+          "formato": "porcento",
+          "valor": 0,
+          "alinhar": "esquerda",
+          "dx": -0.34,
+          "dy": 0.035,
+          "tamanho": 0.15,
+          "cor": "marca",
+          "de": 3.95,
+          "chaves": {
+            "opacidade": [[3.95, 0, "sai"], [4.45, 1], [8.2, 1, "suave"], [8.45, 0]],
+            "valor": [[4.0, 0, "suave"], [7.6, 100]]
+          }
+        },
+        {
+          "tipo": "texto",
+          "texto": "1080 × 1920 · 30 fps",
+          "fonte": "texto",
+          "alinhar": "direita",
+          "dx": 0.34,
+          "dy": 0.06,
+          "tamanho": 0.028,
+          "cor": "rgba(255,255,255,.72)",
+          "de": 4.05,
+          "chaves": {"opacidade": [[4.05, 0, "sai"], [4.55, 1], [8.2, 1, "suave"], [8.45, 0]]}
+        },
+        {
+          "tipo": "barra",
+          "dx": 0,
+          "dy": 0.2,
+          "l": 0.68,
+          "a": 0.016,
+          "valor": 0,
+          "de": 3.95,
+          "chaves": {
+            "opacidade": [[3.95, 0, "sai"], [4.45, 1], [8.2, 1, "suave"], [8.45, 0]],
+            "valor": [[4.0, 0, "suave"], [7.6, 1]]
+          }
+        }
+      ]
+    },
+    {
+      "id": "barra",
+      "passo": 0,
+      "preset": "Signature",
+      "formas": [{"forma": "pilula", "x": 0.5, "y": 0.875, "l": 0.8, "a": 0.125}],
+      "entra": {"em": 3.5, "dur": 0.8, "tipo": "sobe", "dist": 0.25},
+      "sai": {"em": 8.45, "dur": 0.5, "tipo": "desce", "dist": 0.25},
+      "porcima": [
+        {"tipo": "icone", "nome": "casa", "dx": -0.27, "tamanho": 0.052},
+        {"tipo": "icone", "nome": "busca", "dx": -0.09, "tamanho": 0.052},
+        {"tipo": "icone", "nome": "coracao", "dx": 0.09, "tamanho": 0.052},
+        {"tipo": "icone", "nome": "usuario", "dx": 0.27, "tamanho": 0.052}
+      ],
+      "params": {"tintOpacity": 7}
+    },
+    {
+      "id": "bolha",
+      "passo": 1,
+      "preset": "Signature",
+      "formas": [{"forma": "pilula", "ancora": "barra", "dx": -0.27, "dy": 0, "l": 0.15, "a": 0.15}],
+      "entra": {"em": 4.25, "dur": 0.5, "tipo": "escala"},
+      "sai": {"em": 8.3, "dur": 0.4, "tipo": "escala"},
+      "chaves": {
+        "formas.0.dx": [
+          [4.75, -0.27, "suave"],
+          [5.2, -0.09],
+          [5.5, -0.09, "suave"],
+          [5.95, 0.09],
+          [6.6, 0.09, "suave"],
+          [7.05, 0.27]
+        ],
+        "formas.0.l": [
+          [4.75, 0.15, "suave"],
+          [4.975, 0.215, "suave"],
+          [5.2, 0.15],
+          [5.5, 0.15, "suave"],
+          [5.725, 0.215, "suave"],
+          [5.95, 0.15],
+          [6.6, 0.15, "suave"],
+          [6.825, 0.215, "suave"],
+          [7.05, 0.15]
+        ]
+      },
+      "params": {"scale": 180, "strength": 110, "aberration": 6, "thickness": 0}
+    }
+  ],
+  "corpo3d": {
+    "forma": "sphere",
+    "raio": 0.15,
+    "x": 0.7,
+    "y": -0.12,
+    "de": 5.3,
+    "ate": 8.4,
+    "chaves": {
+      "x": [[5.3, 0.7], [6.55, 0.7, "suave"], [7.6, 0.3]],
+      "y": [[5.3, -0.12, "peso"], [6.3, 0.5], [7.7, 0.5, "entra"], [8.35, -0.14]],
+      "rot": [[6.55, [18, 0, 8], "suave"], [7.6, [18, -150, 8]]]
+    }
+  },
+  "frente": [
+    {
+      "tipo": "legenda",
+      "texto": "Vidro que refrata",
+      "destaque": ["refrata"],
+      "de": 0.55,
+      "ate": 3.2,
+      "y": 0.125,
+      "tamanho": 0.078
+    },
+    {
+      "tipo": "legenda",
+      "texto": "Interface de vidro",
+      "destaque": ["vidro"],
+      "de": 3.6,
+      "ate": 4.95,
+      "y": 0.125,
+      "tamanho": 0.078
+    },
+    {
+      "tipo": "legenda",
+      "texto": "Vidro 3D de verdade",
+      "destaque": ["3D"],
+      "de": 5.5,
+      "ate": 7.75,
+      "y": 0.125,
+      "tamanho": 0.078
+    },
+    {
+      "tipo": "legenda",
+      "texto": "motor Liquid Glass",
+      "destaque": ["Liquid", "Glass"],
+      "de": 8.75,
+      "ate": 9.45,
+      "y": 0.6,
+      "tamanho": 0.06
+    }
+  ],
+  "camera": {
+    "chaves": {
+      "zoom": [[0, 1.06, "suave"], [1.6, 1], [5.7, 1, "sai"], [6.0, 1.03, "suave"], [7.2, 1], [9.0, 1, "suave"], [10, 1.06]]
+    }
+  },
+  "acabamento": {"vinheta": 0.28, "grao": 0.005, "borrao": 1},
+  "som": {
+    "cama": true,
+    "auto": true,
+    "efeitos": [
+      {"em": 2.25, "tipo": "sopro", "dur": 0.9, "volume": 0.7},
+      {"em": 3.35, "tipo": "pop", "tom": 0.8},
+      {"em": 4.8, "tipo": "tique", "volume": 0.5},
+      {"em": 5.55, "tipo": "tique", "volume": 0.5},
+      {"em": 6.65, "tipo": "tique", "volume": 0.5},
+      {"em": 5.3, "tipo": "sopro", "dur": 0.6, "volume": 0.6},
+      {"em": 5.85, "tipo": "vidro"},
+      {"em": 7.7, "tipo": "sopro", "dur": 0.7, "volume": 0.5},
+      {"em": 8.75, "tipo": "brilho"}
+    ]
+  }
+}

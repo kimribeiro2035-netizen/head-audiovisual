@@ -1,0 +1,179 @@
+{
+ "formato": "9:16",
+ "bpm": 130,
+ "entradaPadrao": "corte",
+ "marca": {
+  "nome": "Luna",
+  "cor": "#C8E06A",
+  "fundo": "papel",
+  "tinta": "#111111",
+  "papel": "#F3F2F4",
+  "fonteLogo": "Archivo",
+  "marcaImg": "assets/luna/luna.png",
+  "corPasta": "#7CC3F2"
+ },
+ "cenas": [
+  {
+   "tipo": "objeto",
+   "pecas": [
+    {
+     "t": "s",
+     "fonte": "italic 700 1em Bodoni"
+    },
+    {
+     "img": "assets/luna/luna.png",
+     "tam": 0.78
+    },
+    {
+     "t": "zinho?",
+     "fonte": "italic 700 1em Bodoni"
+    }
+   ],
+   "tamanho": 200,
+   "batidas": 5
+  },
+  {
+   "tipo": "mesa",
+   "texto": "foco",
+   "fotos": [
+    "assets/luna/pipa.png",
+    "assets/luna/bento.png",
+    "assets/luna/mia.png",
+    "assets/luna/fred.png"
+   ],
+   "n": 13,
+   "tamanho": 150,
+   "batidas": 5
+  },
+  {
+   "tipo": "colagem",
+   "texto": "tudo|ao mesmo|tempo",
+   "tamanho": 200,
+   "batidas": 4
+  },
+  {
+   "tipo": "contas",
+   "texto": "SEU TIME",
+   "diametro": 125,
+   "batidas": 4
+  },
+  {
+   "tipo": "espiral",
+   "texto": "um time inteiro.",
+   "imagem": "assets/luna/luna.png",
+   "batidas": 5
+  },
+  {
+   "tipo": "pixel",
+   "texto": "pesquisa",
+   "tamanho": 200,
+   "selos": [
+    "+",
+    "ON"
+   ],
+   "batidas": 4
+  },
+  {
+   "tipo": "chaves",
+   "antes": "Tudo",
+   "objetos": [
+    "assets/luna/pipa.png",
+    "assets/luna/bento.png",
+    "assets/luna/mia.png",
+    "assets/luna/fred.png"
+   ],
+   "depois": "&nbsp;pronto",
+   "tamanho": 170,
+   "batidas": 5
+  },
+  {
+   "tipo": "flash",
+   "texto": "?",
+   "batidas": 1
+  },
+  {
+   "tipo": "blocos",
+   "textos": [
+    "posts",
+    "roteiro",
+    "anúncio",
+    "relatório",
+    "e-mail",
+    "site",
+    "pesquisa"
+   ],
+   "batidas": 4
+  },
+  {
+   "tipo": "teclas",
+   "texto": "você",
+   "batidas": 4,
+   "tamanho": 230
+  },
+  {
+   "tipo": "etiquetas",
+   "antes": "e",
+   "texto": "o time",
+   "tamanho": 210,
+   "nomes": [
+    {
+     "nome": "Pipa",
+     "img": "assets/luna/pipa.png"
+    },
+    {
+     "nome": "Theo",
+     "img": "assets/luna/theo.png"
+    },
+    {
+     "nome": "Lola",
+     "img": "assets/luna/lola.png"
+    },
+    {
+     "nome": "Bento",
+     "img": "assets/luna/bento.png"
+    },
+    {
+     "nome": "Fred",
+     "img": "assets/luna/fred.png"
+    },
+    {
+     "nome": "Mia",
+     "img": "assets/luna/mia.png"
+    },
+    {
+     "nome": "Tom",
+     "img": "assets/luna/tom.png"
+    },
+    {
+     "nome": "Zeca",
+     "img": "assets/luna/zeca.png"
+    }
+   ],
+   "batidas": 5
+  },
+  {
+   "tipo": "gigante",
+   "texto": "LUNA",
+   "batidas": 4
+  },
+  {
+   "tipo": "colagem",
+   "texto": "luna:",
+   "unificaEm": 1.1,
+   "fonteFinal": "400 1em Archivo",
+   "sub": "O seu negócio, agora, tem um time.",
+   "tamanho": 260,
+   "batidas": 5,
+   "silencioAntes": true
+  },
+  {
+   "tipo": "creditos",
+   "imagem": "assets/luna/luna.png",
+   "linhas": [
+    "Fale com um especialista",
+    "@luna.agentes"
+   ],
+   "batidas": 4
+  }
+ ]
+}

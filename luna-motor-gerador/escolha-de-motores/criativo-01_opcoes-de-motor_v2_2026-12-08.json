@@ -1,0 +1,433 @@
+{
+ "pedido_id": "p-luna-criativo01-motores-v2-0812",
+ "criativo": "Criativo 01 · O dono faz tudo · v2 (7 dias grátis) · 9:16 · ~27 s",
+ "roteiro": "/mnt/project-files/luna-motor-gerador/roteiros/roteiro-narrado_luna-criativo-01_dono-faz-tudo_9x16_27s_v4-frase-de-efeito_2026-12-08.md",
+ "narracao": "Se hoje é você que responde cliente, faz o post e ainda fecha o caixa, você não tem um negócio. Tem um emprego. Na Luna, você escreve o que precisa, do jeito que falaria com alguém da equipe. A Luna divide o pedido em tarefas, e cada agente pega a sua: pesquisa, texto, arte. Todos ao mesmo tempo, na sua frente. E você decide o que sai. Monte o seu time e teste 7 dias de graça. Volte a ser o dono.",
+ "avisos": [
+  "Prévias com nota \"referência Squad\" mostram o vídeo do concorrente: o motor é recriado no estilo Luna.",
+  "Opções marcadas \"ainda não feito\" precisam ser construídas antes do render.",
+  "7 dias grátis só entra se a Luna oferecer de verdade."
+ ],
+ "cenas": [
+  {
+   "n": 0,
+   "tempo": "vídeo todo",
+   "fala": "(fundo e luz que valem para todas as cenas)",
+   "tela": "fundo, luz e acabamento",
+   "opcoes": [
+    {
+     "motor": "BASE",
+     "nome": "Vidro canelado + holofote (base aprovada)",
+     "rec": true,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena00_BASE.mp4"
+    },
+    {
+     "motor": "sqR3",
+     "nome": "Acabamento: glow, grão e vinheta",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena00_sqR3.mp4"
+    },
+    {
+     "motor": "sqR1",
+     "nome": "Cor conta a emoção (vermelho escuro na dor, verde na solução)",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena00_sqR1.mp4"
+    },
+    {
+     "motor": "L10-base",
+     "nome": "Base Luna criativo v01 (cometa, trio, cartão)",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena00_L10-base.mp4"
+    }
+   ]
+  },
+  {
+   "n": 1,
+   "tempo": "0–2,2 s",
+   "fala": "Se hoje é você que responde cliente, faz o post",
+   "tela": "\"cliente\" · \"post\" entrando",
+   "opcoes": [
+    {
+     "motor": "L10",
+     "nome": "Gancho: palavra gigante cromada",
+     "rec": true,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena01_L10.mp4"
+    },
+    {
+     "motor": "T5",
+     "nome": "Montagem palavra por palavra",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena01_T5.mp4"
+    },
+    {
+     "motor": "sqL3",
+     "nome": "Texto que nasce do desfoque",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena01_sqL3.mp4"
+    },
+    {
+     "motor": "sqL1",
+     "nome": "Palavra-herói com brilho neon",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena01_sqL1.mp4"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "tempo": "2,2–4,6 s",
+   "fala": "e ainda fecha o caixa,",
+   "tela": "tarefas se acumulando",
+   "opcoes": [
+    {
+     "motor": "T7",
+     "nome": "Selo de aviso (tarefas pulando como notificação)",
+     "rec": true,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena02_T7.mp4"
+    },
+    {
+     "motor": "T6",
+     "nome": "Marcador de número 1·2·3",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena02_T6.mp4"
+    },
+    {
+     "motor": "sqC8",
+     "nome": "Relógio 3D girando (fim do dia, sem \"24h\")",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena02_sqC8.mp4"
+    },
+    {
+     "motor": "sqC2",
+     "nome": "Cartão de vidro que inclina em 3D",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena02_sqC2.mp4"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "tempo": "4,6–7,4 s",
+   "fala": "você não tem um negócio. Tem um emprego.",
+   "tela": "\"emprego.\" em destaque",
+   "opcoes": [
+    {
+     "motor": "T2",
+     "nome": "Caixa lima centralizada",
+     "rec": true,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena03_T2.mp4"
+    },
+    {
+     "motor": "T4",
+     "nome": "Pequeno sobre grande",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena03_T4.mp4"
+    },
+    {
+     "motor": "T1v2",
+     "nome": "Palavra que cresce (regras novas)",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena03_T1v2.mp4"
+    },
+    {
+     "motor": "sqC6",
+     "nome": "Whip lento com desfoque",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena03_sqC6.mp4"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "tempo": "7,4–9,4 s",
+   "fala": "Na Luna, você escreve o que precisa,",
+   "tela": "pedido digitado no vidro",
+   "opcoes": [
+    {
+     "motor": "A14v2",
+     "nome": "Pedido no Liquid Glass",
+     "rec": true,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena04_A14v2.mp4"
+    },
+    {
+     "motor": "A14-cena",
+     "nome": "Pedido no vidro (cena pronta R02)",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena04_A14-cena.mp4"
+    },
+    {
+     "motor": "sqT3",
+     "nome": "Entrada: mergulho no vidro fosco",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena04_sqT3.mp4"
+    },
+    {
+     "motor": "L3aj",
+     "nome": "Vidro claro desfocado com glow",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena04_L3aj.mp4"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "tempo": "9,4–11,8 s",
+   "fala": "do jeito que falaria com alguém da equipe.",
+   "tela": "clique no enviar",
+   "opcoes": [
+    {
+     "motor": "L6-L17",
+     "nome": "Botão glass com glow e clique",
+     "rec": true,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena05_L6-L17.mp4"
+    },
+    {
+     "motor": "sqL6",
+     "nome": "Pílula que se desenha em volta",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena05_sqL6.mp4"
+    },
+    {
+     "motor": "L7v2",
+     "nome": "Serifa + caixa de seleção",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena05_L7v2.mp4"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "tempo": "11,8–13,7 s",
+   "fala": "A Luna divide o pedido em tarefas,",
+   "tela": "pedido vira tarefas",
+   "opcoes": [
+    {
+     "motor": "sqT2",
+     "nome": "Mosaico de pixels que se resolve",
+     "rec": true,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena06_sqT2.mp4"
+    },
+    {
+     "motor": "sqC5",
+     "nome": "Esfera de partículas (com a gata Luna se posicionando)",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna · a gata ainda não foi feita",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena06_sqC5.mp4"
+    },
+    {
+     "motor": "sqC3",
+     "nome": "Recuo que revela a grade",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena06_sqC3.mp4"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "tempo": "13,7–17,8 s",
+   "fala": "e cada agente pega a sua: pesquisa, texto, arte.",
+   "tela": "3 blocos: Pesquisa · Texto · Arte",
+   "opcoes": [
+    {
+     "motor": "L16-L",
+     "nome": "Blocos com câmera girando (câmera L)",
+     "rec": true,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena07_L16-L.mp4"
+    },
+    {
+     "motor": "L16-c2",
+     "nome": "Blocos · câmera 2 (baixo na mesa)",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena07_L16-c2.mp4"
+    },
+    {
+     "motor": "L16-c4",
+     "nome": "Blocos · câmera 4 (órbita lateral)",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena07_L16-c4.mp4"
+    },
+    {
+     "motor": "sqC1",
+     "nome": "Órbita 3D entre cartas (cada gato na sua)",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna · cartas com gatos ainda não feitas",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena07_sqC1.mp4"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "tempo": "17,8–20,3 s",
+   "fala": "Todos ao mesmo tempo, na sua frente.",
+   "tela": "os 3 trabalhando juntos",
+   "opcoes": [
+    {
+     "motor": "sqL4",
+     "nome": "Lista que cresce e vira checklist",
+     "rec": true,
+     "nota": "referência Squad: o motor é recriado no estilo Luna · ainda não feito",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena08_sqL4.mp4"
+    },
+    {
+     "motor": "sqL8",
+     "nome": "Check que se desenha no círculo",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna · ainda não feito",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena08_sqL8.mp4"
+    },
+    {
+     "motor": "sqC3b",
+     "nome": "Recuo que revela o time",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena08_sqC3b.mp4"
+    },
+    {
+     "motor": "T9v2",
+     "nome": "Cards de vidro com título no centro",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena08_T9v2.mp4"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "tempo": "20,3–22,0 s",
+   "fala": "E você decide o que sai.",
+   "tela": "\"você decide\"",
+   "opcoes": [
+    {
+     "motor": "T2-feed",
+     "nome": "Caixa lima com palavra em serifa",
+     "rec": true,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena09_T2-feed.mp4"
+    },
+    {
+     "motor": "T4b",
+     "nome": "Pequeno sobre grande",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena09_T4b.mp4"
+    },
+    {
+     "motor": "L12v2",
+     "nome": "Palavra em profundidade",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena09_L12v2.mp4"
+    },
+    {
+     "motor": "sqC2b",
+     "nome": "Cartão de vidro que inclina",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena09_sqC2b.mp4"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "tempo": "22,0–25,1 s",
+   "fala": "Monte o seu time e teste 7 dias de graça.",
+   "tela": "selo 7 dias grátis",
+   "opcoes": [
+    {
+     "motor": "L14v2",
+     "nome": "Colagem + título",
+     "rec": true,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena10_L14v2.mp4"
+    },
+    {
+     "motor": "sqL7",
+     "nome": "Contador (0 → 7 dias)",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna · ainda não feito",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena10_sqL7.mp4"
+    },
+    {
+     "motor": "T7b",
+     "nome": "Selo \"7 dias grátis\"",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena10_T7b.mp4"
+    },
+    {
+     "motor": "sqL9",
+     "nome": "Ícone gigante com texto por cima",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena10_sqL9.mp4"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "tempo": "25,1–26,6 s",
+   "fala": "Volte a ser o dono.",
+   "tela": "\"Volte a ser o dono.\" (dono em serifa lima)",
+   "opcoes": [
+    {
+     "motor": "T8v2",
+     "nome": "Gata sobe na logo",
+     "rec": true,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena11_T8v2.mp4"
+    },
+    {
+     "motor": "L14-cta",
+     "nome": "Palavra a palavra + palavra final em serifa com brilho",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena11_L14-cta.mp4"
+    },
+    {
+     "motor": "L17",
+     "nome": "Botão glass + gata se apoia",
+     "rec": false,
+     "nota": "",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena11_L17.mp4"
+    },
+    {
+     "motor": "sqC4",
+     "nome": "Recuo com bokeh",
+     "rec": false,
+     "nota": "referência Squad: o motor é recriado no estilo Luna",
+     "previa": "/mnt/project-files/luna-motor-gerador/escolha-de-motores/previas/cena11_sqC4.mp4"
+    }
+   ]
+  }
+ ],
+ "narracao_audio": "https://d2ol7oe51mr4n9.cloudfront.net/user_3HY9z60DjE6BNjrcJzgmu9w4MWF/0524c5b5-0555-462d-a99b-55e252f63905.mp3",
+ "narracao_duracao_s": 26.6
+}

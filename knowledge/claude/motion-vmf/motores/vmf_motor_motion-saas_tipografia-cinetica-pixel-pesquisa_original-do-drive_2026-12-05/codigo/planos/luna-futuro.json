@@ -1,0 +1,38 @@
+{
+  "formato": "16:9",
+  "bpm": 78,
+  "estilo": "futuro",
+  "marca": {
+    "nome": "Luna", "cor": "#C8E06A", "neon": "#C8E06A", "cor2": "#0E0E10", "fundo": "futuro", "fonte": "InterDisplay",
+    "fonteLogo": "Archivo", "pesoLogo": 400, "marcaImg": "assets/luna/luna.png",
+    "tinta": "#EDEFF0", "tintaClara": "#EDEFF0", "destaqueClaro": "#C8E06A", "destaqueEscuro": "#C8E06A", "botaoCor": "#C8E06A", "botaoTexto": "#0E0E10"
+  },
+  "cenas": [
+    {"tipo": "decode", "palavras": ["Pesquisa", "Cria", "Escreve", "Entrega"], "batidas": 5, "tamanho": 110, "entrada": "corte"},
+    {"tipo": "pulso", "batidas": 3, "altura": 220},
+    {"tipo": "medidor", "batidas": 4, "valor": 92, "legenda": "Time pronto para o dia", "sub": "9 agentes online · 14 tarefas na fila", "cabecalho": "Hoje", "data": "27 nov", "tituloGrafico": "Entregas da semana", "media": "18 por dia", "valores": [12, 16, 14, 19, 24], "entrada": "zoom"},
+    {"tipo": "decode", "palavras": ["Um time inteiro"], "batidas": 2, "tamanho": 80},
+    {"tipo": "brilho", "texto": "toda manhã", "batidas": 3, "tamanho": 150},
+    {"tipo": "grafico", "valores": [12, 18, 15, 24, 31], "rotulos": ["Seg", "Ter", "Qua", "Qui", "Hoje"], "batidas": 3},
+    {"tipo": "decode", "modo": "espalhar", "palavras": ["Dividido."], "batidas": 3, "tamanho": 120},
+    {"tipo": "ramos", "batidas": 5, "linhas": [
+      {"imagem": "assets/luna/pipa.png", "cor": "#E07020", "titulo": "Pesquisa", "status": "● tendências", "statusCor": "#E07020", "sub": "Pipa · 12 fontes lidas", "valor": "+12"},
+      {"imagem": "assets/luna/bento.png", "cor": "#7A4DE8", "titulo": "Roteiros", "status": "● escrevendo", "statusCor": "#9b7bff", "sub": "Bento · 3 prontos", "valor": "3/5"},
+      {"imagem": "assets/luna/mia.png", "cor": "#EC5FA2", "titulo": "Design", "status": "● criando", "statusCor": "#EC5FA2", "sub": "Mia · 8 posts", "valor": "8"}]},
+    {"tipo": "decode", "palavras": ["O seu time inteiro"], "batidas": 2, "tamanho": 80},
+    {"tipo": "brilho", "texto": "numa tela.", "anel": true, "batidas": 3, "tamanho": 150},
+    {"tipo": "lista", "batidas": 4, "linhas": [
+      {"imagem": "assets/luna/luna.png", "titulo": "Luna", "sub": "Líder", "status": "Coordenando", "statusCor": "#C8E06A", "valor": 9},
+      {"imagem": "assets/luna/pipa.png", "titulo": "Pipa", "sub": "Pesquisa", "status": "Pronta", "statusCor": "#E07020", "valor": 12},
+      {"imagem": "assets/luna/theo.png", "titulo": "Theo", "sub": "Dados", "status": "Analisando", "statusCor": "#5b8cff", "valor": 4},
+      {"imagem": "assets/luna/lola.png", "titulo": "Lola", "sub": "Atendimento", "status": "Online", "statusCor": "#1FA56B", "valor": 31},
+      {"imagem": "assets/luna/bento.png", "titulo": "Bento", "sub": "Roteiros", "status": "Escrevendo", "statusCor": "#9b7bff", "valor": 3},
+      {"imagem": "assets/luna/fred.png", "titulo": "Fred", "sub": "Anúncios", "status": "Otimizando", "statusCor": "#ff5a62", "valor": 6},
+      {"imagem": "assets/luna/mia.png", "titulo": "Mia", "sub": "Design", "status": "Criando", "statusCor": "#EC5FA2", "valor": 8},
+      {"imagem": "assets/luna/tom.png", "titulo": "Tom", "sub": "Agenda", "status": "Organizado", "statusCor": "#22b8c6", "valor": 5},
+      {"imagem": "assets/luna/zeca.png", "titulo": "Zeca", "sub": "Relatórios", "status": "Enviado", "statusCor": "#E5B021", "valor": 1}]},
+    {"tipo": "decode", "palavras": ["Você só aprova."], "batidas": 3, "tamanho": 100},
+    {"tipo": "particulas", "batidas": 5, "texto": "trabalhe *melhor*", "textoEm": 1.7, "tamanhoTexto": 120, "silencioAntes": true},
+    {"tipo": "fim", "texto": "luna", "batidas": 5, "tagline": "O seu negócio, agora, tem um *time*.", "silencioAntes": true}
+  ]
+}

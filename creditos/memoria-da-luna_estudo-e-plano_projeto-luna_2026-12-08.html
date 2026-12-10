@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memória da Luna · estudo e plano · projeto Luna · 08/12</title>
+<style>
+:root{--bg:#1e1e24;--card:#26262e;--line:#3a3a46;--tx:#e6e6ea;--mut:#9a9aa8;--g:#3fb950;--y:#d29922;--r:#f85149;--b:#58a6ff;--p:#a371f7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 -apple-system,Inter,system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:28px 18px 60px}h1{font-size:26px;margin:0 0 6px}
+h2{font-size:19px;margin:34px 0 10px;padding-bottom:6px;border-bottom:1px solid var(--line)}.sub{color:var(--mut);margin:0 0 18px}
+.call{border-left:4px solid var(--b);background:var(--card);border-radius:8px;padding:12px 14px;margin:10px 0}.call.g{border-color:var(--g)}.call.y{border-color:var(--y)}.call.r{border-color:var(--r)}.call.p{border-color:var(--p)}
+.call b.t{display:block;margin-bottom:4px}.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.k{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}.k .n{font-size:26px;font-weight:700}.k .l{color:var(--mut);font-size:13px}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:15px}td,th{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mut);font-weight:600}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0}.node{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:14px}
+.node.r{border-color:var(--r)}.node.g{border-color:var(--g)}.node.y{border-color:var(--y)}.node.b{border-color:var(--b)}.node.p{border-color:var(--p)}.arr{color:var(--mut)}.mut{color:var(--mut);font-size:14px}
+</style></head><body><main>
+<h1>🧠 Memória da Luna · estudo e plano para a Luna andar sozinha</h1>
+<p class="sub">Projeto Luna · Agência Luna · lido por arquivo (cópia dos bancos, só leitura) · 08/12/2026 · relatório completo no Mac: Ferramentas/estudos/luna-memoria_mapa_2026-12-08.md</p>
+
+<div class="call g"><b class="t">🟢 Resultado em 1 linha</b>
+A memória da Luna é barata e bem feita. O que gasta é a Luna Gestora: duas rotinas de hora em hora, em Opus Alto, numa conversa única de 3.145 mensagens. E falta na memória quase tudo o que construímos aqui no Claude.</div>
+
+<h2>1 · 🔵 Como o cérebro da Luna funciona hoje</h2>
+<div class="flow">
+<span class="node b">💬 Agente recebe um turno</span><span class="arr">→</span>
+<span class="node g">🔎 busca na memória (workspace + global)</span><span class="arr">→</span>
+<span class="node g">📌 entram só títulos + trechos de ~200 letras</span><span class="arr">→</span>
+<span class="node y">📖 se precisar, lê a página inteira</span>
+</div>
+<div class="grid">
+<div class="k"><div class="n">77</div><div class="l">páginas de memória em todos os projetos</div></div>
+<div class="k"><div class="n">21</div><div class="l">páginas na Agência Luna</div></div>
+<div class="k"><div class="n">2</div><div class="l">níveis só: global e por workspace (sem canal, sem agente)</div></div>
+<div class="k"><div class="n" style="color:var(--g)">barata</div><div class="l">busca local, sem página fixa em todo turno</div></div>
+</div>
+<table>
+<tr><th>Gaveta</th><th>O que tem hoje</th></tr>
+<tr><td>🌐 Global (4)</td><td>rotina falha se agente ocupado mais de 10 min · timeout do canvas · fuso UTC-5 · ver todos os quadros de vídeo de referência</td></tr>
+<tr><td>🐱 Agência Luna (21)</td><td>CTA "link da bio" · 6 combinações M1 a M6 · sala de aprovação · Central 4747 e fila · Liquid Glass · motion: armadilhas de build, som, 3D em CSS · "o Luiz só aprova com o material à vista" · artes de lote</td></tr>
+<tr><td>📇 CRM (13)</td><td>quase tudo técnico do app (Next, banco, QA, feriados do Acre)</td></tr>
+<tr><td>🧪 Dev Secret (3) · Future Club (2)</td><td>arquitetura da Central v1 · vidro · pastas</td></tr>
+</table>
+
+<h2>2 · 🔴 Onde a Luna gasta crédito</h2>
+<table>
+<tr><th>#</th><th>Achado</th><th>Peso</th></tr>
+<tr><td>1</td><td><b>"Conferir aprovações da sala"</b> · a cada 60 min · Luna Gestora · Opus Alto</td><td>🔴 alto</td></tr>
+<tr><td>2</td><td><b>"Central → fila (08 a 11/12)"</b> · a cada 60 min · Opus Alto · só roda um script Python</td><td>🔴 alto: pagar Opus para rodar 1 comando</td></tr>
+<tr><td>3</td><td>As duas rodam na <b>mesma conversa da Gestora</b>: 38 MB, 3.145 mensagens, 30 compactações. Cada turno relê resumo + histórico</td><td>🔴 é a releitura que pesa</td></tr>
+<tr><td>4</td><td>Canal #motion-reels com 500 mensagens guardadas</td><td>🟡 médio</td></tr>
+<tr><td>5</td><td>Agentes em Opus: Gestora, Dev, Estrategista (Alto), Copy e Arte (Médio). Motion ainda em Fable 5.2</td><td>🟡 médio (mapa de modelos já proposto)</td></tr>
+<tr><td>6</td><td>Na conversa da Gestora: 650 comandos e 304 navegações, contra 13 memórias salvas e 2 lidas</td><td>🟡 a memória quase não é usada</td></tr>
+</table>
+<p class="mut">🔵 Sem gasto, só bagunça: 2 cópias vazias do time Dev Secret (22 agentes, 18 canais) dentro da Agência Luna; 195 rotinas pausadas, 166 eram de uma vez só.</p>
+
+<h2>3 · 🔴 O que está no Claude e na Central e falta na Luna</h2>
+<table>
+<tr><th>Conhecimento</th><th>Onde está hoje</th><th>Na Luna?</th></tr>
+<tr><td>28 regras do Kim (Decisões do Kim)</td><td>Central 4747 (arquivo), Claude</td><td>🔴 não</td></tr>
+<tr><td>Bolha de motores da Luna (aprovados e em teste) e catálogo de motores</td><td>Claude (CIO Motion, decupagem Squad: 23 aprovados)</td><td>🔴 não (só as combinações M1 a M6)</td></tr>
+<tr><td>Motor Luna v1 (fases L1 a L5, combinação de motores)</td><td>Claude</td><td>🔴 não</td></tr>
+<tr><td>Motor Resolutiva e lista viva de resolutivas (D1 a D28)</td><td>Claude</td><td>🔴 não</td></tr>
+<tr><td>Padrão de QA de motion (LUFS, área segura, quadros)</td><td>Claude (CIO Motion)</td><td>🟡 em parte (armadilhas)</td></tr>
+<tr><td>Bolha de mercado (Squad, Inner AI, RD Station)</td><td>Claude (aprendizados da bolha)</td><td>🔴 não</td></tr>
+<tr><td>Como pedir ao Kim (formato do pedido na Central)</td><td>Mac (COMO-REGISTRAR-PEDIDO.md)</td><td>🟡 só como a Fila conta</td></tr>
+<tr><td>Regras de nome de versão, cores 🟢🟡🔴🔵, explicação visual</td><td>instruções do projeto no Claude</td><td>🔴 não</td></tr>
+<tr><td>Estado do projeto: o que está pronto, o que espera o Kim, próxima fase</td><td>espalhado em conversas</td><td>🔴 não</td></tr>
+</table>
+<div class="call r"><b class="t">🔴 Por isso pedir pela Luna ainda gasta e erra</b>
+Sem essas páginas, a Gestora precisa perguntar, abrir arquivos ou depender do Claude. Usar os dois para a mesma coisa praticamente dobra o custo, como você disse.</div>
+
+<h2>4 · 🟢 O plano: a Luna independente</h2>
+<div class="flow">
+<span class="node p">🛠️ Claude = oficina (constrói)</span><span class="arr">→ entrega em páginas →</span>
+<span class="node g">🧠 Memória da Luna = cérebro</span><span class="arr">→</span>
+<span class="node b">👤 Kim pede pela Luna</span><span class="arr">→</span>
+<span class="node g">🖥️ Central 4747 (0 crédito)</span>
+</div>
+<table>
+<tr><th>Passo</th><th>O que muda</th><th>Volta?</th></tr>
+<tr><td>A · Rotinas da Gestora</td><td>"Central → fila" vira tarefa do Mac que roda o script sozinha (0 crédito). "Conferir aprovações" passa para Sonnet Baixo, numa conversa nova a cada vez, e só de 3 em 3 horas. Os posts continuam no horário.</td><td>🟢 sim, religo as rotinas como estavam</td></tr>
+<tr><td>B · Cérebro na Luna</td><td>Criar na memória da Agência Luna cerca de 10 páginas: estado do projeto, regras do Kim, bolha de motores (aprovados e em teste), catálogo de motores, Motor Luna v1, resolutivas, QA de motion, bolha de mercado, como pedir ao Kim, nomes e cores</td><td>🟢 sim, páginas se apagam</td></tr>
+<tr><td>C · Regra de entrega</td><td>Toda conversa do Claude que termina algo do projeto Luna grava 1 página na memória da Luna. O Claude para de guardar sozinho.</td><td>🟢 sim</td></tr>
+<tr><td>D · Conversas curtas na Luna</td><td>Rotinas e demandas grandes abrem conversa nova, lendo a memória. #motion-reels arquivado em resumo.</td><td>🟡 muda o jeito da sala</td></tr>
+<tr><td>E · Obsidian</td><td>A memória da Luna já é uma pasta de .md (memory/wiki). O Obsidian pode abrir essa pasta só para você ver o cérebro.</td><td>🟡 não testado</td></tr>
+</table>
+
+<h2>5 · 🔵 Quanto deve economizar (estimativa)</h2>
+<table>
+<tr><th>Corte</th><th>Estimativa</th></tr>
+<tr><td>2 rotinas de hora em hora em Opus → script + Sonnet a cada 3 h</td><td>de 48 turnos Opus por dia para cerca de 6 turnos Sonnet curtos</td></tr>
+<tr><td>Pedir só pela Luna, sem repetir no Claude</td><td>até metade do custo das demandas do projeto Luna (fim da dobra)</td></tr>
+</table>
+<p class="mut">🟡 Estimativas, não medidas. Meço de novo 2 dias depois na tela "Uso de tokens" da Luna.</p>
+
+<h2>6 · 🔴 Riscos e limites</h2>
+<div class="call r"><b class="t">🔴 Riscos</b>
+• A rotina "Central → fila" alimenta os posts de 08 a 11/12. Se o script do Mac falhar, um post pode atrasar. Proteção: ele grava log e eu confiro no primeiro dia.<br>
+• Conferir aprovações de 3 em 3 horas deixa a resposta mais lenta (até 3 h).<br>
+• Páginas novas na memória podem repetir as antigas. Eu leio as 21 antes e só completo.</div>
+<div class="call y"><b class="t">🟡 Não testado</b>
+• Gravar memória na Luna a partir daqui: preciso de acesso ao Mac (pasta Ferramentas) ou fazer pela conversa que já tem acesso.<br>
+• Se o Obsidian abrir a pasta da memória sem atrapalhar o servidor da Luna.</div>
+<div class="call"><b class="t">🔵 Fora deste estudo</b> Os outros projetos (CRM, Future Club, Dev Secret) ficam para depois, como você pediu.</div>
+</main></body></html>

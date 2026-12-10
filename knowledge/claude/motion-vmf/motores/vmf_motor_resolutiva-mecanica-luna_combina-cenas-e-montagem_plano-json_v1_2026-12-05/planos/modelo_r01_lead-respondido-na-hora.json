@@ -1,0 +1,78 @@
+{
+ "nome": "Modelo Motor Resolutiva Mecânica Luna v1 · R01 Lead respondido na hora",
+ "fonte_resolutiva": {
+  "arquivo": "/mnt/project-files/motor-resolutiva/resolutivas-luna_lista-viva.json",
+  "id": "R01"
+ },
+ "formato": {
+  "largura": 1080,
+  "altura": 1920
+ },
+ "acento": "#C8E06A",
+ "ritmo_cenas": {
+  "troca": 0.42,
+  "passo": 1.1
+ },
+ "transicao": {
+  "tipo": "smoothup",
+  "dur": 0.4
+ },
+ "duracao_max": 17,
+ "blocos": [
+  {
+   "fase": "1 gancho e virada",
+   "motor": "cenas",
+   "cenas": [
+    {
+     "tipo": "pergunta",
+     "texto": "21h37. Lead [icone] sem resposta?",
+     "destaque": "21h37"
+    },
+    {
+     "tipo": "busca",
+     "digita": "responder lead na hora",
+     "resultado": "Luna",
+     "sub": "agentes de IA"
+    }
+   ]
+  },
+  {
+   "fase": "2 prova ao vivo",
+   "motor": "montagem",
+   "plano": "luna_automacao_resposta-na-hora_camera-calma.json",
+   "ini": 5.8,
+   "fim": 12.8,
+   "moldura": {
+    "texto": "A Luna monta a resposta. Ao vivo.",
+    "destaque": "resposta"
+   },
+   "ritmo": {}
+  },
+  {
+   "fase": "3 resultado e entrega",
+   "motor": "cenas",
+   "cenas": [
+    {
+     "tipo": "painel",
+     "titulo": "O time passa o lead",
+     "subtitulo": "de mão em mão, sem você",
+     "espera": "esperando",
+     "pronto": "feito",
+     "itens": "{{cadeia}}",
+     "revisao": "Em 3 segundos",
+     "revisao_sub": "às 21h37",
+     "checks": [
+      "Respondeu",
+      "Qualificou",
+      "Marcou horário"
+     ]
+    },
+    {
+     "tipo": "entrega",
+     "texto": "Nenhum lead esperando.",
+     "sub": "Luna · agentes de IA"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "formato": "9:16",
+ "bpm": 118,
+ "marca": {
+  "nome": "Luna",
+  "cor": "#C8E06A",
+  "corDegrade": "#F1FAC8",
+  "cor2": "#0E0E10",
+  "fundo": "cromo",
+  "fonte": "InterDisplay",
+  "fonteFrase": "GSans",
+  "fonteLogo": "Archivo",
+  "pesoLogo": 400,
+  "marcaImg": "assets/luna/luna.png",
+  "tinta": "#F2F3F0",
+  "tintaClara": "#F2F3F0",
+  "destaqueClaro": "#C8E06A",
+  "destaqueEscuro": "#C8E06A",
+  "botaoCor": "#C8E06A",
+  "botaoTexto": "#0E0E10",
+  "papel": "#0E0E10"
+ },
+ "itens": [],
+ "cenas": [
+  {
+   "tipo": "pedido",
+   "texto": "Monte o site da minha padaria.",
+   "chips": [
+    "Site",
+    "Cardápio"
+   ],
+   "batidas": 6
+  },
+  {
+   "tipo": "pixel",
+   "texto": "pesquisa",
+   "tamanho": 190,
+   "selos": [
+    "+",
+    "ON"
+   ],
+   "batidas": 5
+  }
+ ]
+}

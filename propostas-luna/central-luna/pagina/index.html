@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central da Luna · proposta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: proposta técnica para a empresa da Luna, lida pelo Kim e por quem vai construir
+   IDEA a própria Central, como um manual de produto: cada tela aberta com legenda numerada
+   PICTURE as 11 telas geradas no Magnific, grandes, e diagramas de fluxo em HTML
+   COLOUR grafite quase preto, vidro branco translúcido, cor só no status (verde, amarelo, vermelho, azul)
+   TYPE Inter Tight em 4 tamanhos
+   LAYOUT computador: tela grande à esquerda, legenda à direita; celular: tudo em uma coluna */
+:root{color-scheme:dark;--bg:#0a0a0d;--bg2:#111116;--vidro:rgba(255,255,255,.055);--vidro2:rgba(255,255,255,.09);--borda:rgba(255,255,255,.13);--ink:#f3f3f5;--sub:#a3a3ae;--fraco:#6d6d78;--v:#3ddc84;--a:#f2c14e;--r:#ff6b6b;--b:#6ea8ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Inter Tight",Inter,system-ui,sans-serif;overflow-x:clip}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:var(--ink)}
+img{max-width:100%;display:block}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(36px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 14px;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,38px);line-height:1.08;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+h3{font-size:20px;line-height:1.2;margin:0 0 6px}
+p{margin:0 0 10px;max-width:68ch}
+.sub{color:var(--sub)}
+.peq{font-size:14px;color:var(--sub)}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px;vertical-align:1px;flex:none}
+.dv{background:var(--v)}.da{background:var(--a)}.dr{background:var(--r)}.db{background:var(--b)}.dc{background:var(--fraco)}
+nav.top{position:sticky;top:0;z-index:20;background:rgba(10,10,13,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--borda)}
+nav.top .scroll{display:flex;gap:4px;overflow-x:auto;padding:10px max(5vw,16px);scrollbar-width:none}
+nav.top a{flex:none;text-decoration:none;color:var(--sub);font-size:14px;padding:6px 12px;border-radius:999px;border:1px solid transparent}
+nav.top a:hover,nav.top a:focus-visible{color:var(--ink);border-color:var(--borda);outline:none}
+.vidro{background:var(--vidro);border:1px solid var(--borda);border-radius:20px;backdrop-filter:blur(16px)}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{padding:18px}
+.chip{display:inline-flex;align-items:center;border:1px solid var(--borda);background:var(--vidro);border-radius:999px;padding:4px 12px;font-size:14px;white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:center}
+.hero .fig{border-radius:18px;overflow:hidden;border:1px solid var(--borda);box-shadow:0 30px 80px -30px rgba(0,0,0,.9)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px;margin:18px 0}
+.kpi{padding:12px 14px}.kpi b{display:block;font-size:30px;line-height:1.1}
+.pedido{border-left:3px solid var(--r);padding:14px 16px;margin-top:14px}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:0;margin-top:10px}
+.flow .st{flex:1 1 150px;padding:14px;position:relative}
+.flow .st b{display:block;font-size:15px;margin-bottom:4px}
+.flow .st span{font-size:14px;color:var(--sub)}
+.flow .seta{flex:none;align-self:center;padding:0 6px;color:var(--fraco);font-size:22px}
+.tela{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:22px;align-items:start;padding-top:34px;border-top:1px solid var(--borda);margin-top:34px}
+.tela .img{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--borda);cursor:zoom-in;background:#000}
+.tela .img.cel{max-width:380px}
+.tela ol{margin:12px 0 0;padding:0;list-style:none;counter-reset:n}
+.tela li{counter-increment:n;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.tela li::before{content:counter(n);width:24px;height:24px;border-radius:50%;background:#fff;color:#000;font-size:13px;font-weight:700;display:grid;place-items:center}
+.tela li b{font-weight:600}
+.dado{font-size:13px;color:var(--b);display:block;margin-top:2px;overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--borda);border-radius:999px;padding:1px 9px;margin:0 4px 4px 0;color:var(--sub)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid rgba(255,255,255,.08);vertical-align:top}
+th{color:var(--sub);font-weight:500;font-size:14px}
+td code,p code,li code{font-size:13px;background:rgba(255,255,255,.07);padding:1px 6px;border-radius:6px;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}
+.sm{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.est{padding:10px 14px;border-radius:14px;border:1px solid var(--borda);background:var(--vidro)}
+.ok{color:var(--v)}.falha{color:var(--r)}.amar{color:var(--a)}
+pre{background:#060608;border:1px solid var(--borda);border-radius:14px;padding:14px;font-size:13px;line-height:1.5;overflow-x:auto;margin:10px 0}
+.copiar{float:right;font:inherit;font-size:13px;min-height:32px;padding:0 12px;border-radius:10px;border:1px solid var(--borda);background:var(--vidro);color:var(--ink);cursor:pointer}
+.fase{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--borda)}
+.fase .n{font-size:28px;font-weight:700;line-height:1}
+.quem{display:inline-block;font-size:13px;padding:2px 10px;border-radius:999px;margin:0 6px 6px 0}
+.qk{background:#fff;color:#000}.ql{border:1px solid var(--borda);color:var(--ink)}
+.luna{display:grid;grid-template-columns:70px minmax(0,1fr);border:1px solid var(--borda);border-radius:18px;overflow:hidden;min-height:260px}
+.luna .col{background:#07070a;border-right:1px solid var(--borda);padding:12px 0;display:flex;flex-direction:column;align-items:center;gap:10px}
+.luna .col i{width:34px;height:34px;border-radius:50%;background:var(--vidro2);border:1px solid var(--borda)}
+.modos{display:flex;flex-wrap:wrap;gap:8px;padding:14px;border-bottom:1px solid var(--borda)}
+.modo{padding:8px 14px;border-radius:12px;border:1px solid var(--borda);font-size:14px;color:var(--sub)}
+.modo.novo{background:#fff;color:#000;font-weight:600}
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgba(0,0,0,.88)}
+dialog img{max-height:90vh;border-radius:12px}
+dialog button{position:fixed;top:14px;right:14px;min-height:44px;min-width:44px;border-radius:50%;border:1px solid var(--borda);background:#111;color:#fff;font-size:20px;cursor:pointer}
+footer{border-top:1px solid var(--borda)}
+@media(max-width:900px){.hero,.tela{grid-template-columns:1fr}.hero .fig{order:-1}.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:1fr}}
+@media(max-width:600px){.g2,.g4{grid-template-columns:1fr}.fase{grid-template-columns:1fr;gap:6px}.flow .seta{transform:rotate(90deg);width:100%;text-align:center;padding:2px 0}.flow .st{flex-basis:100%}
+table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--borda)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);color:var(--sub);flex:none;max-width:45%}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<nav class="top" aria-label="Seções"><div class="scroll">
+<a href="#inicio">Início</a><a href="#problema">Problema</a><a href="#caos">Caos → prioridade</a><a href="#solucao">Solução</a><a href="#onde">Onde mora</a><a href="#telas">Telas</a><a href="#ferramentas">Ferramentas</a><a href="#mapa">Mapa neural</a><a href="#tags">Tags e estados</a><a href="#fluxos">Fluxos</a><a href="#jogo">Gamificação</a><a href="#front-back">Front e back</a><a href="#dados">Dados</a><a href="#api">API</a><a href="#testes">Testes</a><a href="#riscos">Riscos e plano B</a><a href="#fases">Fases</a><a href="#abertas">Em aberto</a><a href="#refs">Referências</a>
+</div></nav>
+
+<header class="band" id="inicio"><div class="in hero">
+  <div>
+    <p class="peq">Proposta do Kim (Videomaker do Futuro) para a equipe da Luna · v2 · 06/12/2026</p>
+    <h1>Central da Luna: aprovar e acompanhar 10 projetos sem se perder</h1>
+    <p class="sub">Muitos projetos rodando é um caos. O dono não precisa ver o caos: precisa da Central atualizada, de uma prioridade por vez e de aprovar em slides, com o material à vista.</p>
+    <div class="kpis">
+      <div class="kpi vidro"><b>19</b><span class="peq">telas desenhadas</span></div>
+      <div class="kpi vidro"><b class="ok">42/42</b><span class="peq">testes passando</span></div>
+      <div class="kpi vidro"><b>4</b><span class="peq">fases de entrega</span></div>
+    </div>
+    <div class="vidro pedido"><b>O pedido à Luna</b><p class="sub" style="margin:4px 0 0">O Kim entrega o front (telas, protótipo e especificação). A Luna constrói o back-end e liga no app. Este documento é o manual completo para construir do zero.</p></div>
+  </div>
+  <div class="fig" data-zoom="mockups/tela-01-v1.jpg"><img src="mockups/tela-01-v1.jpg" alt="Tela Sua vez da Central da Luna, com cartão urgente e vídeo dentro" width="1024" height="572"></div>
+</div></header>
+
+<section class="band" id="problema" style="background:var(--bg2)"><div class="in">
+  <h2>Com 1 projeto a Luna é perfeita. Com 10, é impossível acompanhar</h2>
+  <p class="sub">Na Luna tudo acontece ao mesmo tempo. Hoje o dono só vê o que pediu quando abre cada workspace, cada canal, cada agente.</p>
+  <div class="grid g4" style="margin-top:18px">
+    <div class="card vidro"><span class="dot dr"></span><h3>Informação demais</h3><p class="peq">Dezenas de agentes falando em canais diferentes. O pedido importante some no meio.</p></div>
+    <div class="card vidro"><span class="dot dr"></span><h3>Aprovar no escuro</h3><p class="peq">O pedido chega sem o vídeo ou a imagem. Não dá para saber de qual projeto e em qual circunstância.</p></div>
+    <div class="card vidro"><span class="dot dr"></span><h3>Processo parado</h3><p class="peq">Um agente espera uma resposta que ninguém viu. Os que dependem dele param junto.</p></div>
+    <div class="card vidro"><span class="dot dr"></span><h3>Mudar de ideia custa caro</h3><p class="peq">Não existe um jeito de dizer "mudou o rumo" e pausar tudo que depende disso.</p></div>
+  </div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card vidro"><h3>Prova real</h3><p class="peq">Neste projeto o Kim roda 10 frentes (Luna, VMF, FutureCut, Future Sound, Future Club, CRM, Bumma e outras). Para não se perder, construímos uma Central de aprovação à parte. Ela já aprova em slides, guarda as Decisões do Kim como regras e segue "um projeto prioritário por vez". Funciona, mas vive fora da Luna e precisa de manutenção à mão.</p></div>
+    <div class="card vidro"><h3>Por que isso vende a Luna</h3><p class="peq">Quem aprova rápido e com contexto ensina os agentes mais rápido. Cada decisão vira regra, e os agentes melhoram a cada semana. A Central é o que faz a Luna escalar de 1 para 10 projetos.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="caos"><div class="in">
+  <h2>Do caos à prioridade: um projeto em foco, fase por fase</h2>
+  <p class="sub">Quando tudo roda ao mesmo tempo, nada é prioridade e o consumo de crédito explode. A Central organiza a fila de projetos e só deixa o projeto em foco interromper o dono.</p>
+  <div class="grid g2" style="margin-top:14px;align-items:center">
+    <div class="tela" style="border:0;margin:0;padding:0;display:block"><div class="img" data-zoom="mockups/tela-14-v1.jpg"><img loading="lazy" src="mockups/tela-14-v1.jpg" alt="Tela Prioridades com fila de projetos e consumo"></div></div>
+    <div>
+      <div class="flow" style="flex-direction:column">
+        <div class="st vidro"><b>1 · Fila de projetos</b><span>o dono arrasta para ordenar; o primeiro fica EM FOCO</span></div>
+        <div class="st vidro"><b>2 · Agentes livres ajudam o foco</b><span>os outros projetos esperam ou andam devagar</span></div>
+        <div class="st vidro"><b>3 · Fase concluída</b><span>o foco segue no mesmo projeto até ele acabar, ou passa ao próximo (rodízio por fase: o dono escolhe)</span></div>
+        <div class="st vidro"><b>4 · Foco rápido</b><span>"resolver só um problema agora": outro projeto ganha o foco por 30 min</span></div>
+        <div class="st vidro"><b>5 · Consumo à vista</b><span>quanto cada projeto gastou na semana e quando o crédito acaba no ritmo atual</span></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="solucao" style="background:var(--bg2)"><div class="in">
+  <h2>A solução: um ciclo fechado entre agente e dono</h2>
+  <p class="sub">Todo pedido segue o mesmo caminho. Nada se perde porque cada passo deixa rastro.</p>
+  <div class="flow">
+    <div class="st vidro"><b>1 · Agente pede</b><span>com o material dentro: vídeo, imagem, texto exato</span></div><div class="seta">→</div>
+    <div class="st vidro"><b>2 · Central ordena</b><span>urgente no topo, por projeto e setor</span></div><div class="seta">→</div>
+    <div class="st vidro"><b>3 · Dono toca</b><span>Aprovar, Ajuste, Recusar ou Mudar rumo</span></div><div class="seta">→</div>
+    <div class="st vidro"><b>4 · Resposta volta</b><span>na hora, para o agente que pediu</span></div><div class="seta">→</div>
+    <div class="st vidro"><b>5 · Vira regra</b><span>a nota do dono vira aprendizado do time</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="onde"><div class="in grid g2" style="align-items:center">
+  <div>
+    <h2>Onde mora: só no celular</h2>
+    <p class="sub"><span class="dot dv"></span><b>Decisão do Kim (06/12):</b> a Central é um app de celular (PWA instalada na tela de início), com notificação. O computador fica para os agentes trabalharem; o dono decide pelo celular.</p>
+    <p class="sub">Ela lê todos os workspaces da Luna e aproveita o que já existe: o painel Hoje da agente Luna (Precisa de você, Fiz, De olho), os Cargos e a Memória.</p>
+    <p class="peq"><span class="dot db"></span>O app do computador ganha só um atalho "Abrir Central", sem modo novo. Isso tira o maior risco técnico (tela web dentro do app GPUI).</p>
+  </div>
+  <div class="luna">
+    <div class="col"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div><div class="modos"><span class="modo">Canvas</span><span class="modo">Chat</span><span class="modo">Escritório</span><span class="modo novo">📱 Central no celular</span></div>
+    <div style="padding:14px" class="peq">Coluna à esquerda: workspaces (um por projeto). A Central (no celular) lê todos ao mesmo tempo e mostra só o que precisa do dono, o que está rodando e o que travou.</div></div>
+  </div>
+</div></section>
+
+<section class="band" id="telas"><div class="in">
+  <h2>As telas, uma por uma</h2>
+  <p class="sub">19 imagens geradas no Magnific. <b>As 5 primeiras são o app no celular</b>, onde a Central mora (decisão do Kim). As seguintes mostram cada parte em tela larga, para quem constrói ver todos os itens de uma vez: no celular cada uma vira uma coluna, igual às 5 primeiras. Toque numa imagem para ver em tela cheia. Os números nas telas são exemplo; o texto ao lado é o que manda.</p>
+  <div id="lista-telas"></div>
+</div></section>
+
+<section class="band" id="ferramentas" style="background:var(--bg2)"><div class="in">
+  <h2>A Central resolve, não só mostra: 10 ferramentas dentro dela</h2>
+  <div class="grid g4" style="margin-top:14px">
+    <div class="card vidro"><h3>Aprovar em slides</h3><p class="peq">Um pedido por tela, sem rolagem, com teclado A J R M.</p></div>
+    <div class="card vidro"><h3>Fila de prioridades</h3><p class="peq">Um projeto em foco por vez, fase por fase.</p></div>
+    <div class="card vidro"><h3>Foco rápido</h3><p class="peq">Resolver só um projeto agora, por 30 min.</p></div>
+    <div class="card vidro"><h3>Pausar projeto</h3><p class="peq">Tira da fila sem perder nada. Volta quando o dono quiser.</p></div>
+    <div class="card vidro"><h3>Mudar rumo</h3><p class="peq">Pausa a demanda e chama o líder com a nova direção.</p></div>
+    <div class="card vidro"><h3>Resolver trava</h3><p class="peq">Destrava e solta tudo que estava preso, de uma vez.</p></div>
+    <div class="card vidro"><h3>Notificação dinâmica</h3><p class="peq">Interrompe, Resumo ou Só na Central, por regra.</p></div>
+    <div class="card vidro"><h3>Consumo</h3><p class="peq">Crédito por projeto e aviso aos 70%.</p></div>
+    <div class="card vidro"><h3>Mapa neural</h3><p class="peq">Projetos, bolhas, conselhos e decisões ligados.</p></div>
+    <div class="card vidro"><h3>Regras aprendidas</h3><p class="peq">Cada decisão vira regra; o time decide sozinho o que já foi decidido.</p></div>
+  </div>
+  <h3 style="margin-top:26px">Notificação dinâmica: 3 níveis</h3>
+  <div class="grid g3" style="margin-top:10px">
+    <div class="card vidro"><h3><span class="dot dr"></span>Interrompe agora</h3><p class="peq">Pedido do projeto em foco (ou do foco rápido) · urgente de qualquer projeto · trava que prende 3 ou mais tarefas.</p></div>
+    <div class="card vidro"><h3><span class="dot da"></span>Resumo</h3><p class="peq">Pedidos dos outros projetos · fase concluída · consumo passou de 70%. Agrupado por projeto, às 9h e 18h ou a cada 3 h.</p></div>
+    <div class="card vidro"><h3><span class="dot db"></span>Só na Central</h3><p class="peq">Agente começou tarefa · status e progresso · pedido visto por outro aprovador.</p></div>
+  </div>
+  <p class="peq" style="margin-top:10px">Não perturbe (ex.: até 8h): só urgente interrompe. Testado em P04 a P07.</p>
+</div></section>
+
+<section class="band" id="mapa"><div class="in grid g2" style="align-items:center">
+  <div>
+    <h2>Mapa neural: cada projeto é uma memória</h2>
+    <p class="sub">Como um Obsidian da operação. Cada bolha tem um principal, cercado pelo time, pelo conselho, pelas decisões e pelas regras. As linhas mostram quem usa o motor de quem e quem depende de quem.</p>
+    <ol class="peq" style="padding-left:18px">
+      <li><b>Bolha</b>: um projeto ou empresa. Sempre um principal (nó grande). Testado em P12.</li>
+      <li><b>Nós menores</b>: setores, agentes, conselho, decisões, regras.</li>
+      <li><b>Linhas entre bolhas</b>: "usa motor", "depende de".</li>
+      <li><b>Bolinha de cor</b>: estado ao vivo (pronto, rodando, precisa de você).</li>
+      <li><b>Painel</b>: a memória do projeto: principal, fase, decisões, regras, conselho.</li>
+    </ol>
+    <p class="peq"><span class="dado">GET /v1/mapa · POST /v1/ligacoes</span></p>
+  </div>
+  <div class="tela" style="border:0;margin:0;padding:0;display:block"><div class="img" data-zoom="mockups/tela-13-v1.jpg"><img loading="lazy" src="mockups/tela-13-v1.jpg" alt="Mapa neural dos projetos"></div></div>
+</div></section>
+
+<section class="band" id="tags" style="background:var(--bg2)"><div class="in">
+  <h2>Tags, cores e estados: o vocabulário da Central</h2>
+  <div class="grid g4" style="margin-top:14px">
+    <div class="card vidro"><h3>Cores fixas</h3><p><span class="dot dv"></span>Pronto</p><p><span class="dot da"></span>Em andamento</p><p><span class="dot dr"></span>Precisa do dono</p><p><span class="dot db"></span>Informação</p><p class="peq">O resto é preto, cinza e branco. Cor só significa status.</p></div>
+    <div class="card vidro"><h3>Tipo do pedido</h3><p><span class="tag">Aprovar peça</span> exige vídeo ou imagem</p><p><span class="tag">Decisão</span> 2 a 4 opções, uma recomendada</p><p><span class="tag">Trava</span> algo parado e o que destrava</p><p><span class="tag">Perguntas</span> várias perguntas com botões</p></div>
+    <div class="card vidro"><h3>Prioridade</h3><p><span class="tag" style="color:var(--r);border-color:var(--r)">Urgente</span> sempre no topo</p><p><span class="tag">Alta</span></p><p><span class="tag">Normal</span> padrão</p><p><span class="tag">Baixa</span></p><p class="peq">Empate: menor prazo, depois mais antigo.</p></div>
+    <div class="card vidro"><h3>Estado do agente</h3><p><span class="dot da"></span>Trabalhando</p><p><span class="dot dv"></span>Pronto</p><p><span class="dot dr"></span>Parado (precisa de algo)</p><p><span class="dot dc"></span>Dormindo</p><p class="peq">Sem sinal por 10 min: vira Parado.</p></div>
+  </div>
+  <h3 style="margin-top:28px">Vida de um pedido</h3>
+  <div class="sm" style="margin-top:10px">
+    <span class="est"><span class="dot dr"></span>aberto</span><span class="sub">→ dono vê →</span><span class="est">visto</span><span class="sub">→ dono toca →</span><span class="est"><span class="dot dv"></span>respondido</span>
+  </div>
+  <div class="sm" style="margin-top:10px">
+    <span class="est"><span class="dot dc"></span>preso</span><span class="sub">← trava aberta · trava resolvida →</span><span class="est"><span class="dot dr"></span>aberto</span>
+    <span class="est"><span class="dot da"></span>pausado</span><span class="sub">← outro pedido da mesma demanda recebeu Mudar rumo</span>
+  </div>
+  <h3 style="margin-top:28px">Os 4 botões e o que cada um faz</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>Botão</th><th>Nota</th><th>O que acontece</th><th>Quem recebe</th></tr></thead><tbody>
+    <tr><td><b>Aprovar</b></td><td>opcional</td><td>Pedido fecha. Agente segue para o próximo passo.</td><td>Agente que pediu</td></tr>
+    <tr><td><b>Pedir ajuste</b></td><td>obrigatória</td><td>Agente refaz com a nota e manda nova versão (v+1) como pedido novo.</td><td>Agente que pediu</td></tr>
+    <tr><td><b>Recusar</b></td><td>obrigatória (motivo)</td><td>Pedido fecha. Agente para essa linha de trabalho.</td><td>Agente que pediu</td></tr>
+    <tr><td><b>Mudar rumo</b></td><td>obrigatória</td><td>Pausa os outros pedidos da mesma demanda. O líder do projeto recebe a nova direção e manda um novo plano para aprovar.</td><td>Agente e líder do projeto</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section class="band" id="fluxos"><div class="in">
+  <h2>Os 5 caminhos, passo a passo</h2>
+  <div id="lista-fluxos"></div>
+</div></section>
+
+<section class="band" id="jogo" style="background:var(--bg2)"><div class="in">
+  <h2>Gamificação calma: o jogo é zerar a fila e ver o time aprender</h2>
+  <p class="sub">Nível médio, para adulto ocupado: dá vontade de resolver, sem pressão. Tudo é calculado de decisões reais.</p>
+  <div class="scroll" style="margin-top:14px"><table class="stack"><thead><tr><th>Peça</th><th>Como calcula</th><th>Onde aparece</th></tr></thead><tbody>
+    <tr><td><b>Fila zerada</b></td><td>Anel fecha quando não há pedido aberto.</td><td>Sua vez, celular</td></tr>
+    <tr><td><b>Sequência</b></td><td>Dias seguidos em que a fila zerou pelo menos uma vez (fecha 23h59 no fuso do dono).</td><td>Conquistas</td></tr>
+    <tr><td><b>Aprovado de primeira</b></td><td>Aprovados sem Ajuste antes, na mesma demanda ÷ total decidido.</td><td>Conquistas, Agentes ao vivo</td></tr>
+    <tr><td><b>Tempo de resposta</b></td><td>Média entre o pedido chegar e o dono tocar.</td><td>Conquistas</td></tr>
+    <tr><td><b>Nível do time</b></td><td>Pontos do time, nunca da pessoa: +10 aprovado de primeira, +5 aprovado após ajuste, +15 trava resolvida, +20 fase concluída. Um nível a cada 1.000 (calibrar com uso).</td><td>Conquistas</td></tr>
+    <tr><td><b>Conquistas</b></td><td>Primeira fila zerada, 10 peças aprovadas, Semana sem trava, Motor aprovado, 5 projetos no ar, 20 regras aprendidas.</td><td>Conquistas</td></tr>
+    <tr><td><b>Regras aprendidas</b></td><td>Cada Ajuste ou Recusar com nota: o agente propõe uma regra; o dono aprova num toque; a regra entra no Cargo do agente.</td><td>Já aprovado, Conquistas</td></tr>
+  </tbody></table></div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card vidro"><h3><span class="dot dv"></span>Sempre</h3><p class="peq">Um assunto por cartão · cor fixa por status · modo foco (um cartão por vez) · respeita "reduzir movimento" do sistema.</p></div>
+    <div class="card vidro"><h3><span class="dot dr"></span>Nunca</h3><p class="peq">Ranking de pessoas · punição ou pontos perdidos · contagem regressiva piscando · som alto · confete que cobre a tela.</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="front-back"><div class="in">
+  <h2>Quem faz o quê: Kim entrega o front, a Luna faz o back</h2>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card vidro"><span class="quem qk">Kim entrega</span><ul class="peq" style="padding-left:18px;margin:8px 0 0">
+      <li>11 telas de referência (este documento)</li><li>Protótipo de front que já conversa com a API (Sua vez, testado no navegador)</li><li>Especificação: tags, estados, botões, fluxos, gamificação</li><li>Contrato de dados, API e eventos</li><li>26 testes automáticos que o back precisa passar</li></ul></div>
+    <div class="card vidro"><span class="quem ql">Luna constrói</span><ul class="peq" style="padding-left:18px;margin:8px 0 0">
+      <li>API e banco em produção (contas, permissões)</li><li>Ponte com os agentes: ferramenta "pedir ao dono" e "mandar status"</li><li>Tempo real (SSE) e notificações no celular</li><li>Central como PWA no celular + atalho no app do computador</li><li>Leitura dos workspaces, cargos e memória existentes</li></ul></div>
+  </div>
+  <h3 style="margin-top:28px">Arquitetura, ligada ponta a ponta</h3>
+  <div class="flow">
+    <div class="st vidro"><b>Agentes na Luna</b><span>ferramenta <code>pedir_ao_dono</code> e <code>mandar_status</code></span></div><div class="seta">→</div>
+    <div class="st vidro"><b>API da Central</b><span><code>POST /v1/pedidos</code> valida e grava</span></div><div class="seta">→</div>
+    <div class="st vidro"><b>Banco + eventos</b><span>cada mudança vira um evento numerado</span></div><div class="seta">→</div>
+    <div class="st vidro"><b>Tempo real</b><span>SSE para o app e o celular; push quando fechado</span></div><div class="seta">→</div>
+    <div class="st vidro"><b>Dono toca</b><span><code>POST /resposta</code></span></div><div class="seta">→</div>
+    <div class="st vidro"><b>Volta ao agente</b><span>webhook assinado; se falhar, o agente puxa</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="dados" style="background:var(--bg2)"><div class="in">
+  <h2>Modelo de dados: 13 tabelas</h2>
+  <p class="sub">Igual à prova de conceito testada. Em produção, troque SQLite por Postgres sem mudar os campos.</p>
+  <div class="grid g3" id="lista-dados" style="margin-top:14px"></div>
+</div></section>
+
+<section class="band" id="api"><div class="in">
+  <h2>API e eventos</h2>
+  <p class="sub">Toda chamada leva <code>Authorization: Bearer &lt;token&gt;</code>. Papéis: dono, aprovador (por projeto), agente.</p>
+  <div class="scroll"><table class="stack"><thead><tr><th>Rota</th><th>Quem</th><th>Para quê</th><th>Erros que importam</th></tr></thead><tbody id="lista-api"></tbody></table></div>
+  <h3 style="margin-top:26px">Exemplo: o agente pede</h3>
+  <button class="copiar" data-c="ex1">Copiar</button>
+<pre id="ex1">POST /v1/pedidos
+Idempotency-Key: motion-c16-v3
+{
+  "projeto": "luna", "setor": "Publicidade", "agente": "ag-motion",
+  "tipo": "aprovar_peca", "prioridade": "urgente", "prazo": "2026-12-07T18:00:00-03:00",
+  "titulo": "Criativo 16 · A IA que manda mensagem primeiro · 4:5 · v3",
+  "contexto": "Abre a campanha de segunda. Se aprovar, vai para Agendamento às 18h.",
+  "materiais": [{ "t": "Prévia 4:5 · 360 px", "video": "https://…/c16-v3.mp4" }],
+  "demanda": "campanha-segunda"
+}</pre>
+  <h3>Eventos (tempo real)</h3>
+  <p class="peq"><code>pedido.criado</code> · <code>pedido.visto</code> · <code>resposta.criada</code> · <code>rumo.mudado</code> · <code>trava.criada</code> · <code>trava.resolvida</code> · <code>agente.status</code> · <code>prioridade.mudou</code> · <code>fase.concluida</code> · <code>foco.rapido</code> · <code>consumo.alerta</code> · <code>projeto.estado</code> · <code>ola</code>. Todo evento leva <code>notificar</code>: interrompe, resumo ou central (marca o ponto de partida da conexão)</p>
+</div></section>
+
+<section class="band" id="testes" style="background:var(--bg2)"><div class="in">
+  <h2>Testado de verdade: 42 de 42 passando</h2>
+  <p class="sub">Back-end de prova rodado em Node 22, sem dependências. Front testado no Chromium real, no computador e no tamanho de iPhone. Os testes acharam duas falhas, as duas corrigidas.</p>
+  <div class="vidro card" style="margin:14px 0;border-color:rgba(242,193,78,.5)"><h3><span class="dot da"></span>O que o teste pegou</h3><p class="peq">E04 falhou na primeira rodada: se a conexão caía e voltava, a tela perdia o pedido que chegou no meio. Correção: o servidor manda um marco <code>ola</code> com o último número de evento, e a tela relê a fila ao reconectar. Depois disso, passou.</p><p class="peq" style="margin-top:8px"><b>Segunda falha (v2):</b> ao reordenar a fila, um projeto já concluído ou pausado voltava a ficar em foco. Corrigido: só o dono muda pausado ou concluído. O teste P13 trava isso.</p></div>
+  <div class="scroll"><table class="stack"><thead><tr><th>#</th><th>O que prova</th><th>Resultado</th></tr></thead><tbody id="lista-testes"></tbody></table></div>
+  <div class="grid g3" style="margin-top:16px">
+    <figure class="vidro" style="margin:0;padding:10px" data-zoom="evidencias/e01-computador-pedido.png"><img src="evidencias/e01-computador-pedido.png" alt="Pedido apareceu na tela com vídeo tocando" style="border-radius:10px"><figcaption class="peq" style="margin-top:6px">E01 · pedido chegou ao vivo, vídeo mudo em loop</figcaption></figure>
+    <figure class="vidro" style="margin:0;padding:10px" data-zoom="evidencias/e01-computador-fila-zerada.png"><img src="evidencias/e01-computador-fila-zerada.png" alt="Fila zerada depois de aprovar" style="border-radius:10px"><figcaption class="peq" style="margin-top:6px">E01 · depois de Aprovar: fila zerada</figcaption></figure>
+    <figure class="vidro" style="margin:0;padding:10px" data-zoom="evidencias/e05-slides-computador.png"><img src="evidencias/e05-slides-computador.png" alt="Modo slides no computador" style="border-radius:10px"><figcaption class="peq" style="margin-top:6px">E05 · aprovar em slides, protótipo real</figcaption></figure>
+    <figure class="vidro" style="margin:0;padding:10px" data-zoom="evidencias/e06-slides-celular.png"><img src="evidencias/e06-slides-celular.png" alt="Modo slides no celular" style="border-radius:10px;max-height:340px;object-fit:contain;margin:0 auto"><figcaption class="peq" style="margin-top:6px">E06 · slides no celular, deslizar</figcaption></figure>
+    <figure class="vidro" style="margin:0;padding:10px" data-zoom="evidencias/e03-celular.png"><img src="evidencias/e03-celular.png" alt="Cartão no tamanho de iPhone" style="border-radius:10px;max-height:340px;object-fit:contain;margin:0 auto"><figcaption class="peq" style="margin-top:6px">E03 · tamanho iPhone 13, toque</figcaption></figure>
+  </div>
+  <h3 style="margin-top:22px">Como rodar em outro computador</h3>
+  <button class="copiar" data-c="ex2">Copiar</button>
+<pre id="ex2">cd poc
+node --test test/api.test.mjs test/prioridade.test.mjs  # 36 testes do contrato
+NODE_PATH=$(npm root -g) node --test test/e2e.test.mjs  # 6 testes no navegador (precisa do playwright)
+node server.mjs                                       # sobe em http://localhost:8787</pre>
+</div></section>
+
+<section class="band" id="riscos"><div class="in">
+  <h2>Riscos, o que foi testado e o plano B de cada um</h2>
+  <div class="scroll"><table class="stack"><thead><tr><th>Risco</th><th>Plano A</th><th>Testado?</th><th>Plano B</th></tr></thead><tbody id="lista-riscos"></tbody></table></div>
+</div></section>
+
+<section class="band" id="fases" style="background:var(--bg2)"><div class="in">
+  <h2>Fases: cada uma entrega algo que já resolve</h2>
+  <div id="lista-fases" style="margin-top:8px"></div>
+</div></section>
+
+<section class="band" id="abertas"><div class="in grid g2">
+  <div class="card vidro"><h3><span class="dot dr"></span>Perguntas que só a Luna responde</h3><ol class="peq" style="padding-left:18px;margin:8px 0 0">
+    <li>A Luna consegue mandar push para o celular (PWA no iPhone) ou prefere avisar pelo WhatsApp da agente Luna?</li>
+    <li>Os agentes conseguem chamar uma ferramenta HTTP própria da Luna (sem MCP externo)?</li>
+    <li>Existe um id estável por workspace e por agente para ligar a Central a eles?</li>
+    <li>Onde a Luna guarda os arquivos que os agentes geram, e dá para servir uma prévia de vídeo leve (360 px)?</li>
+    <li>O painel Hoje da agente Luna pode virar a fonte do "Precisa de você"?</li>
+    <li>O "Uso dos Agentes" consegue separar o consumo por agente e por workspace?</li>
+    <li>A Luna consegue limitar quantos agentes rodam ao mesmo tempo por projeto (para o modo um por vez)?</li>
+  </ol></div>
+  <div class="card vidro"><h3><span class="dot dv"></span>Decisões do Kim (briefing respondido)</h3><ol class="peq" style="padding-left:18px;margin:8px 0 0">
+    <li>🟢 Onde mora: <b>só no celular</b> (mudou a recomendação; página atualizada)</li>
+    <li>🟢 Quanto de jogo: médio</li>
+    <li>🟢 Quem aprova: dono + aprovadores por projeto</li>
+    <li>🟢 Mudar rumo: pausa e chama o líder</li>
+    <li>🟢 Front entregue: protótipo clicável + imagens + spec</li>
+    <li>🟢 Formato: esta página-tutorial + pacote técnico</li>
+    <li>🟢 Ao concluir uma fase: o foco fica no mesmo projeto até ele acabar (padrão; rodízio por fase fica desligado)</li>
+  </ol><p class="peq">Respondido pelo Kim na Central em 06/12. Todas aplicadas nesta página.</p></div>
+</div></section>
+
+<section class="band" id="refs" style="background:var(--bg2)"><div class="in">
+  <h2>Referências de mercado: 40, em 8 grupos</h2>
+  <p class="sub"><span class="dot dv"></span>Curadoria feita pelo Kim com o ChatGPT (PDF "Central da Luna · curadoria de referências", 06/12). A nota de 1 a 5 diz o quanto serve à Central, não a qualidade do app.</p>
+  <div class="kpis"><div class="kpi vidro"><b class="ok">37</b><span class="peq">links abrem e batem com o nome</span></div><div class="kpi vidro"><b class="amar">3</b><span class="peq">para trocar (Filestage, Mobbin, 1 repetido)</span></div><div class="kpi vidro"><b>8</b><span class="peq">grupos, 1 por parte da Central</span></div></div>
+  <div class="card vidro"><h3>A ideia que guia tudo</h3><p class="sub" style="margin:4px 0 0">A Central é um <b>controle remoto do time de IA</b>, não um painel de gestão: o dono entra, entende, decide e sai.</p></div>
+  <div class="grid g2" style="margin-top:12px">
+   <div class="card vidro"><h3>🏆 Top 10</h3><ol class="peq" style="padding-left:18px;margin:8px 0 0"><li>Frame.io · vídeo protagonista</li><li>Linear Mobile · prioridades</li><li>Manus AI · execução em etapas</li><li>Instagram Stories · progresso em segmentos</li><li>Obsidian · memórias conectadas</li><li>Live Activities · status fora do app</li><li>DataMan · previsão de quando acaba</li><li>Things 3 · agora e depois</li><li>Stoic · minimalismo</li><li>Liquid Glass · vidro nos controles</li></ol></div>
+   <div class="card vidro"><h3><span class="dot dv"></span>Padrões que se repetem (a proposta já segue)</h3><ul class="peq" style="padding-left:18px;margin:8px 0 0"><li>Um assunto por tela, material grande, contexto fixo no topo</li><li>Um cartão dominante, o resto recolhido</li><li>Progresso em etapas finitas ("2 de 5")</li><li>Cor só para estado, nunca para enfeite</li><li>Vidro só na camada de controles</li><li>Medidores de leitura instantânea (anel e número)</li><li>Ao vivo compacto: só o estado de agora</li><li>Conclusão satisfatória, vibração opcional</li></ul></div>
+  </div>
+  <div class="grid g2" style="margin-top:12px">
+   <div class="card vidro"><h3><span class="dot dr"></span>Evitar</h3><ul class="peq" style="padding-left:18px;margin:8px 0 0"><li>Dez projetos competindo na mesma tela</li><li>Chat infinito</li><li>Grafo emaranhado (abrir uma bolha por vez)</li><li>Vidro e animação demais</li><li>Gamificação compulsiva: nunca premiar quantidade de prompts nem tempo no app</li></ul></div>
+   <div class="card vidro"><h3>🎨 Design system inicial</h3><div style="display:flex;flex-wrap:wrap;gap:6px;margin:8px 0"><span class="peq" style="display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:10px;border:1px solid #3f3f46"><i style="width:14px;height:14px;border-radius:4px;background:#09090B;display:inline-block;border:1px solid #52525b"></i>Base #09090B</span><span class="peq" style="display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:10px;border:1px solid #3f3f46"><i style="width:14px;height:14px;border-radius:4px;background:#18181B;display:inline-block;border:1px solid #52525b"></i>Superfície #18181B</span><span class="peq" style="display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:10px;border:1px solid #3f3f46"><i style="width:14px;height:14px;border-radius:4px;background:#27272A;display:inline-block;border:1px solid #52525b"></i>Cartão #27272A</span><span class="peq" style="display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:10px;border:1px solid #3f3f46"><i style="width:14px;height:14px;border-radius:4px;background:#F4F4F5;display:inline-block;border:1px solid #52525b"></i>Texto #F4F4F5</span><span class="peq" style="display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:10px;border:1px solid #3f3f46"><i style="width:14px;height:14px;border-radius:4px;background:#22C55E;display:inline-block;border:1px solid #52525b"></i>Pronto #22C55E</span><span class="peq" style="display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:10px;border:1px solid #3f3f46"><i style="width:14px;height:14px;border-radius:4px;background:#EAB308;display:inline-block;border:1px solid #52525b"></i>Em andamento #EAB308</span><span class="peq" style="display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:10px;border:1px solid #3f3f46"><i style="width:14px;height:14px;border-radius:4px;background:#EF4444;display:inline-block;border:1px solid #52525b"></i>Precisa do dono #EF4444</span><span class="peq" style="display:inline-flex;align-items:center;gap:6px;padding:4px 8px;border-radius:10px;border:1px solid #3f3f46"><i style="width:14px;height:14px;border-radius:4px;background:#3B82F6;display:inline-block;border:1px solid #52525b"></i>Informação #3B82F6</span></div><p class="peq">SF Pro ou Inter · ícones Lucide ou SF Symbols · cartões com raio de 20 a 28 px · transições de 180 a 250 ms · respeita "reduzir movimento".</p></div>
+  </div>
+  <div class="card vidro" style="margin-top:12px"><h3>O que as referências mudaram na proposta</h3><ul class="peq" style="padding-left:18px;margin:8px 0 0"><li>🟢 <b>Recusar agora pede o motivo</b>, como Ajuste e Mudar rumo. Toda decisão que não é Aprovar ensina o agente. Testado: T23 e E05.</li><li>🟢 <b>Deslizar só navega</b>, nunca decide (como nos Stories). Já era assim; agora está escrito.</li><li>🟡 <b>Status fora do app</b> (Live Activity) precisa de app nativo de iOS. Entrou nos riscos, com plano.</li><li>🟢 Previsão de consumo: gasto até hoje ÷ dias passados × 7 (ex.: 620 ÷ 5 × 7 = 868 créditos).</li></ul></div>
+  <div class="card vidro" style="margin-top:12px"><h3>A · Aprovar em slides</h3><p class="sub" style="margin:4px 0">Player do Frame.io + Stories + Tinder. Deslizar navega, não aprova.</p><p class="peq"><span class="dot db"></span>Serve à tela: Aprovar em slides (celular)</p><div class="scroll"><table class="stack"><thead><tr><th>Referência</th><th>O que copiar</th><th>Nota</th><th>Link</th></tr></thead><tbody><tr><td><a href="https://apps.apple.com/br/app/frame-io/id1056295002" target="_blank" rel="noopener">Frame.io</a></td><td>Vídeo como protagonista, revisão precisa</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://www.youtube.com/watch?v=US9Vd9Qpo6Q" target="_blank" rel="noopener">Filestage</a></td><td>Aprovação e ajustes</td><td>★★★★☆</td><td><span class="amar">🟡 vídeo do YouTube, não abriu na checagem; trocar pelo site da Filestage</span></td></tr><tr><td><a href="https://apps.apple.com/us/app/tinder-dating-app-date-chat/id547702041" target="_blank" rel="noopener">Tinder</a></td><td>Um cartão por vez</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://apps.apple.com/us/app/instagram/id389801252" target="_blank" rel="noopener">Instagram Stories</a></td><td>Barra de progresso em segmentos</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://apps.apple.com/us/app/tiktok/id835599320" target="_blank" rel="noopener">TikTok</a></td><td>Conteúdo imersivo, tela cheia</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr></tbody></table></div></div><div class="card vidro" style="margin-top:12px"><h3>B · Agentes de IA ao vivo</h3><p class="sub" style="margin:4px 0">O trabalho atual de cada agente, sem histórico infinito.</p><p class="peq"><span class="dot db"></span>Serve à tela: Agentes ao vivo e consumo (celular)</p><div class="scroll"><table class="stack"><thead><tr><th>Referência</th><th>O que copiar</th><th>Nota</th><th>Link</th></tr></thead><tbody><tr><td><a href="https://apps.apple.com/br/app/manus-ai/id6740909540" target="_blank" rel="noopener">Manus AI</a></td><td>Execução em etapas</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://developer.apple.com/design/human-interface-guidelines/live-activities?changes=_8" target="_blank" rel="noopener">Live Activities (guia Apple)</a></td><td>Status fora do app</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://developer.apple.com/documentation/ActivityKit/displaying-live-data-with-live-activities?language=_5%2C_5" target="_blank" rel="noopener">ActivityKit</a></td><td>Progresso que muda sozinho</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://developer.apple.com/videos/play/wwdc2026/223/" target="_blank" rel="noopener">Live Activities Essentials (WWDC)</a></td><td>Estados compactos</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://play.google.com/store/apps/details?gl=br&amp;id=tech.butterfly.app" target="_blank" rel="noopener">Manus Android</a></td><td>Acompanhar a execução</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr></tbody></table></div></div><div class="card vidro" style="margin-top:12px"><h3>C · Projeto em foco</h3><p class="sub" style="margin:4px 0">Um projeto dominante, fase ativa e fila recolhida. Foco rápido com retorno.</p><p class="peq"><span class="dot db"></span>Serve à tela: Radar (celular), Prioridades e consumo</p><div class="scroll"><table class="stack"><thead><tr><th>Referência</th><th>O que copiar</th><th>Nota</th><th>Link</th></tr></thead><tbody><tr><td><a href="https://linear.app/mobile" target="_blank" rel="noopener">Linear Mobile</a></td><td>Hierarquia de prioridades</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://apps.apple.com/us/app/things-3/id904237743" target="_blank" rel="noopener">Things 3</a></td><td>Agora e depois</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://structured.app/" target="_blank" rel="noopener">Structured</a></td><td>Etapas claras</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://www.sunsama.com/" target="_blank" rel="noopener">Sunsama</a></td><td>Carga de trabalho (só a mecânica)</td><td>★★★☆☆</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://support.apple.com/en-lamr/guide/iphone/iphd6288a67f/ios" target="_blank" rel="noopener">Foco do iPhone</a></td><td>Isolar distrações</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr></tbody></table></div></div><div class="card vidro" style="margin-top:12px"><h3>D · Mapa neural</h3><p class="sub" style="margin:4px 0">Cada conselho tem um principal; abrir só as ligações que importam.</p><p class="peq"><span class="dot db"></span>Serve à tela: Mapa neural (celular)</p><div class="scroll"><table class="stack"><thead><tr><th>Referência</th><th>O que copiar</th><th>Nota</th><th>Link</th></tr></thead><tbody><tr><td><a href="https://obsidian.md/mobile" target="_blank" rel="noopener">Obsidian</a></td><td>Memórias conectadas</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://heptabase.com/" target="_blank" rel="noopener">Heptabase</a></td><td>Cartões de conhecimento (só a mecânica)</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://www.thebrain.com/" target="_blank" rel="noopener">TheBrain</a></td><td>Nó central com contexto (só a mecânica)</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://www.mindnode.com/" target="_blank" rel="noopener">MindNode</a></td><td>Hierarquia de núcleos</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://apps.apple.com/us/app/simplemind-mind-mapping/id305727658" target="_blank" rel="noopener">SimpleMind</a></td><td>Ramificações</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr></tbody></table></div></div><div class="card vidro" style="margin-top:12px"><h3>E · Notificações</h3><p class="sub" style="margin:4px 0">Três níveis: interrompe agora, resumo e só na Central.</p><p class="peq"><span class="dot db"></span>Serve à tela: Notificações</p><div class="scroll"><table class="stack"><thead><tr><th>Referência</th><th>O que copiar</th><th>Nota</th><th>Link</th></tr></thead><tbody><tr><td><a href="https://support.apple.com/guide/iphone/view-and-respond-to-notifications-iph6534c01bc/26/ios/26" target="_blank" rel="noopener">Central de notificações</a></td><td>Agrupar por contexto</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://support.apple.com/en-us/108781" target="_blank" rel="noopener">Pilha de notificações</a></td><td>Pilhas que recolhem</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://support.apple.com/en-ie/guide/iphone/iph1fbe7d2b9/ios" target="_blank" rel="noopener">Apple Intelligence: resumos</a></td><td>Priorizar o urgente</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://support.apple.com/en-asia/guide/iphone/iph1fbe7d2b9/ios" target="_blank" rel="noopener">Reduzir interrupções</a></td><td>Silenciar o secundário</td><td>★★★★☆</td><td><span class="amar">🟡 mesma página do item acima</span></td></tr><tr><td><a href="https://mobbin.com/changelog" target="_blank" rel="noopener">Mobbin</a></td><td>Estados de aviso</td><td>★★★★☆</td><td><span class="amar">🟡 abre, mas é a página de novidades; buscar a tela certa no Mobbin</span></td></tr></tbody></table></div></div><div class="card vidro" style="margin-top:12px"><h3>F · Consumo e limites</h3><p class="sub" style="margin:4px 0">Medidor semanal, saldo, previsão e alerta de limite.</p><p class="peq"><span class="dot db"></span>Serve à tela: Agentes ao vivo e consumo (celular)</p><div class="scroll"><table class="stack"><thead><tr><th>Referência</th><th>O que copiar</th><th>Nota</th><th>Link</th></tr></thead><tbody><tr><td><a href="https://apps.apple.com/us/app/dataman-data-usage-widget/id592962356" target="_blank" rel="noopener">DataMan</a></td><td>Previsão de quando acaba</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://apps.apple.com/us/app/copilot-track-budget-money/id1447330651" target="_blank" rel="noopener">Copilot Money</a></td><td>Gasto contra orçamento</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://www.apple.com/watch/close-your-rings/" target="_blank" rel="noopener">Anéis do Apple Watch</a></td><td>Medidor circular</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://support.apple.com/guide/iphone/set-schedules-with-screen-time-iphb0c7313c9/ios" target="_blank" rel="noopener">Tempo de Uso</a></td><td>Limites configuráveis</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://www.ynab.com/" target="_blank" rel="noopener">YNAB</a></td><td>Orçamento por categoria</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr></tbody></table></div></div><div class="card vidro" style="margin-top:12px"><h3>G · Gamificação calma</h3><p class="sub" style="margin:4px 0">Premiar qualidade, eficiência e economia de crédito.</p><p class="peq"><span class="dot db"></span>Serve à tela: Conquistas do time</p><div class="scroll"><table class="stack"><thead><tr><th>Referência</th><th>O que copiar</th><th>Nota</th><th>Link</th></tr></thead><tbody><tr><td><a href="https://www.duolingo.com/help/what-is-a-streak" target="_blank" rel="noopener">Duolingo · sequência</a></td><td>Continuidade</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://apps.apple.com/us/app/strava-run-bike-walk/id426826309" target="_blank" rel="noopener">Strava</a></td><td>Conquistas</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://streaks.app/" target="_blank" rel="noopener">Streaks</a></td><td>Ícones de conclusão</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://gentlerstories.com/gentlerstreak" target="_blank" rel="noopener">Gentler Streak</a></td><td>Progresso sem pressão</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://apps.apple.com/us/iphone/story/id1713628724" target="_blank" rel="noopener">Start a New Streak (App Store)</a></td><td>Metas pequenas</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr></tbody></table></div></div><div class="card vidro" style="margin-top:12px"><h3>H · Monocromático + vidro</h3><p class="sub" style="margin:4px 0">Vidro nos controles, conteúdo com contraste, cor só no status.</p><p class="peq"><span class="dot db"></span>Serve à tela: Todas as telas</p><div class="scroll"><table class="stack"><thead><tr><th>Referência</th><th>O que copiar</th><th>Nota</th><th>Link</th></tr></thead><tbody><tr><td><a href="https://developer.apple.com/documentation/technologyoverviews/liquid-glass" target="_blank" rel="noopener">Liquid Glass (Apple)</a></td><td>Vidro nos controles</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://developer.apple.com/design/human-interface-guidelines/materials?changes=l_8_1" target="_blank" rel="noopener">Materiais (guia Apple)</a></td><td>Separar conteúdo e navegação</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://apps.apple.com/us/app/stoic-journal-mental-health/id1312926037" target="_blank" rel="noopener">Stoic</a></td><td>Minimalismo</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://www.are.na/" target="_blank" rel="noopener">Are.na</a></td><td>Neutralidade visual</td><td>★★★★☆</td><td><span class="ok">🟢 abre</span></td></tr><tr><td><a href="https://www.apple.com/br/newsroom/2025/06/apple-introduces-a-delightful-and-elegant-new-software-design/" target="_blank" rel="noopener">Apple · novo design</a></td><td>Profundidade e fluidez</td><td>★★★★★</td><td><span class="ok">🟢 abre</span></td></tr></tbody></table></div></div>
+</div></section>
+
+<footer class="band"><div class="in peq">Central da Luna · proposta v2 · 06/12/2026 · Imagens geradas no Magnific (números de exemplo). Prova de conceito, testes e imagens em alta: pasta do projeto <code>propostas-luna/central-luna/</code>.</div></footer>
+
+<dialog id="zoom"><button type="button" aria-label="Fechar">×</button><img alt=""></dialog>
+
+<script>
+{
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const TELAS = [
+ { id:'celular', n:10, img:'tela-05-v1', cel:true, t:'Sua vez (celular · tela principal)', d:'A tela inicial da Central. Aprovar no caminho, com o polegar.', itens:[
+  ['Contador', '"3 com você" e pontos de 1 de 3.'],
+  ['Cartão inteiro', 'Material ocupa quase a tela. Vídeo mudo em loop.'],
+  ['Dois botões grandes', 'Aprovar e Ajuste, ao alcance do polegar.'],
+  ['Mais opções', 'Recusar · Mudar rumo · Depois, em texto.'],
+  ['Deslizar', 'Para o lado passa ao próximo pedido.']]},
+ { id:'slides-celular', n:0, img:'tela-17-v1', cel:true, t:'Aprovar em slides (celular)', d:'Um pedido por tela, sem rolagem. Vídeo ou arte grande, 4 botões embaixo, deslizar passa ao próximo.', itens:[
+  ['Barra de progresso', '"2 de 5": quantos faltam para zerar a fila.'],
+  ['Etiqueta do projeto', 'Projeto e fase, ex.: "Filme Luna · Fase 2".', 'campo projeto, fase'],
+  ['Material', 'Vídeo mudo em loop ou arte, ocupando o centro.', 'campo material'],
+  ['Título completo', 'O que é, para que serve e de qual projeto. Nunca só "v2".', 'API recusa título vago (T03)'],
+  ['4 botões', 'Aprovar · Ajuste · Recusar · Mudar rumo.', 'POST /v1/pedidos/:id/resposta'],
+  ['Deslizar', 'Só navega, nunca decide (como nos Stories). No fim, "Fila zerada".', 'testado em E06']]},
+ { id:'radar-celular', n:0, img:'tela-16-v1', cel:true, t:'Radar (celular)', d:'Qual projeto está em foco, em que fase, e quem espera na fila.', itens:[
+  ['Projeto em foco', 'Nome, fase, barra de progresso e líder do projeto.', 'GET /v1/prioridades'],
+  ['Na fila', 'Os próximos projetos, com número da prioridade e bolinha de estado.'],
+  ['Foco rápido', 'Resolver só um problema de outro projeto por 30 min.', 'POST /v1/foco-rapido'],
+  ['Barra de baixo', 'Sua vez · Radar · Mapa · Agentes · Mais.']]},
+ { id:'mapa-celular', n:0, img:'tela-18-v1', cel:true, t:'Mapa neural (celular)', d:'Cada projeto é uma bolha de memórias. Cada bolha tem um principal.', itens:[
+  ['Bolhas', 'Um projeto ou conselho por bolha.', 'GET /v1/mapa'],
+  ['Principal', 'O nó maior, com coroa: o líder da bolha.'],
+  ['Pinçar', 'Aproxima. Toque abre uma bolha por vez.'],
+  ['Cartão de memória', 'Toque num nó: o que foi decidido e quando, com Abrir.']]},
+ { id:'agentes-celular', n:0, img:'tela-19-v1', cel:true, t:'Agentes ao vivo e consumo (celular)', d:'Quem está trabalhando agora e quanto da semana já foi gasto.', itens:[
+  ['Consumo da semana', 'Anel com %, e o projeto que mais gasta.', 'GET /v1/consumo'],
+  ['Agentes', 'Nome, o que faz agora, barra de progresso.', 'GET /v1/agentes'],
+  ['Esperando você', 'Bolinha vermelha e botão Destravar.', 'POST /v1/travas/:id/resolver'],
+  ['Pausado', 'Agente parado porque o projeto não está em foco.']]},
+ { id:'sua-vez', n:1, img:'tela-01-v1', t:'Sua vez', d:'A tela inicial. Só o que precisa do dono, em ordem de urgência, com o material tocando.', itens:[
+  ['Menu', 'Sua vez (com contador), Radar, Agentes ao vivo, Travas, Já aprovado, Conquistas.'],
+  ['Projetos', 'Um por workspace da Luna. Bolinha da cor do pior estado e contador de pedidos.', 'GET /v1/radar'],
+  ['Contadores do topo', 'Com você · rodando · travas · sequência de fila zerada. Tocar filtra a tela.', 'GET /v1/gamificacao'],
+  ['Cartão principal', 'O pedido mais urgente, grande. Tags: prioridade, projeto, setor, tipo.', 'GET /v1/pedidos'],
+  ['Material', 'Vídeo começa sozinho, mudo e em loop. Imagem ocupa a largura e abre em tela cheia.'],
+  ['Contexto', 'Por que importa e quem pede. Sempre o texto exato, nunca um resumo vago.'],
+  ['4 botões', 'Aprovar, Pedir ajuste, Recusar, Mudar rumo.', 'POST /v1/pedidos/:id/resposta'],
+  ['Na fila', 'Os próximos, com miniatura e barra "1 de 3 decididos". Tocar troca o cartão principal.'],
+  ['Faixa de projetos', 'Fase e progresso de cada projeto, sempre à vista.']]},
+ { id:'slides', n:2, img:'tela-12-v1', t:'Aprovar em slides', d:'O jeito principal de aprovar: um pedido por tela cheia, sem rolagem, animado como uma apresentação.', itens:[
+  ['Barra de progresso', 'Segmentos "3 de 7". Mostra quanto falta.'],
+  ['Projeto em foco', 'Lembra qual é a prioridade agora.', 'GET /v1/pedidos (urgente, foco, prioridade)'],
+  ['Material gigante', 'Vídeo mudo em loop ou arte ocupando metade da tela.'],
+  ['Por que / Se aprovar / Se não', 'Em letra grande, para decidir em segundos.'],
+  ['Versões', 'v1, v2, v3 em miniatura para comparar.'],
+  ['4 botões com tecla', 'Aprovar (A), Ajuste (J), Recusar (R), Mudar rumo (M). Decidiu, o slide anda sozinho.', 'testado em E05'],
+  ['Setas e deslizar', '‹ › no computador, deslizar no celular. Esc sai.', 'testado em E06'],
+  ['Fim', 'Último slide: Fila zerada.']]},
+ { id:'cartao', n:2, img:'tela-07-v1', t:'Anatomia do cartão de pedido', d:'O componente mais importante. Tudo o que o dono precisa para decidir sem abrir outro lugar.', itens:[
+  ['Tags', 'Urgente (vermelho) · projeto · setor · tipo. Prazo com relógio à direita.'],
+  ['Título completo', 'Projeto · o que é · formato · versão. Título vago como "v2" é recusado pela API.', 'erro 422 titulo_vago'],
+  ['Quem pede e quando', 'Avatar e nome do agente, há quanto tempo.'],
+  ['Materiais', 'Vídeo, imagem, página ou texto. "1 de 3 materiais" com pontos para passar. Aprovar peça sem vídeo ou imagem é recusado.', 'erro 422 sem_material'],
+  ['Por que / Se aprovar / Se não', 'Três linhas que mostram a consequência de cada caminho.'],
+  ['Versões anteriores', 'Abre v1 e v2 lado a lado com a atual.'],
+  ['Botões', 'Aprovar em branco (o principal), os outros em vidro. 44 px de altura no mínimo.'],
+  ['Nota', 'Texto ou voz. Obrigatória em Ajuste e Mudar rumo.', 'erro 422 nota_obrigatoria'],
+  ['Marcar como visto', 'Tira o brilho de novo sem decidir. Fica registrado.', 'POST /v1/pedidos/:id/visto']]},
+ { id:'radar', n:3, img:'tela-02-v2', t:'Radar · todos os projetos', d:'A visão de cima. Em 3 segundos o dono sabe qual projeto precisa dele.', itens:[
+  ['Filtros', 'Todos · Precisa de você · Travados · Rodando. Ordem: urgência, nome ou atividade.'],
+  ['Cartão de projeto', 'Nome, fase atual, anel de progresso da fase.', 'GET /v1/radar'],
+  ['Contagem por cor', 'Prontos (verde), rodando (amarelo), precisa de você e travas (vermelho).'],
+  ['Borda vermelha', 'Projeto com pedido aberto ou trava. Esses vêm primeiro.'],
+  ['Time', 'Avatares dos agentes do projeto. Tocar abre Agentes ao vivo filtrado.'],
+  ['Parado', 'Projeto sem atividade há mais de 2 dias aparece em cinza com o aviso.'],
+  ['Agora', 'Feed ao vivo de eventos, um por linha.', 'SSE /v1/eventos']]},
+ { id:'projeto', n:4, img:'tela-03-v1', t:'Página do projeto', d:'Tudo de um projeto: fases, quem está rodando, o que espera o dono e o que travou.', itens:[
+  ['Fases', 'Linha do tempo: feita (verde), atual (amarelo, com brilho), futuras (cinza). Uma fase aprovada libera a seguinte.'],
+  ['Progresso', 'Barra geral do projeto.'],
+  ['Rodando', 'Cada agente com "volta com": o que ele vai entregar.', 'GET /v1/agentes'],
+  ['Precisa de você', 'Os pedidos do projeto com miniatura e Aprovar direto.'],
+  ['Pronto', 'O que já foi entregue nesta fase.'],
+  ['Travas', 'O que está parado e o motivo.'],
+  ['Decisões', 'As decisões do dono, com data. Fonte única para os agentes consultarem.']]},
+ { id:'agentes', n:5, img:'tela-04-v1', t:'Agentes ao vivo', d:'O que cada agente está fazendo agora, em todos os projetos.', itens:[
+  ['Contadores', 'Total de agentes, trabalhando, parados. Lista ou Escritório (a visão que a Luna já tem).'],
+  ['Linha do agente', 'Avatar, nome, projeto, estado.', 'POST /v1/agentes/:id/status'],
+  ['Fazendo agora', 'Uma frase, escrita pelo próprio agente.'],
+  ['Progresso', 'Barra com %. O agente manda a cada etapa.'],
+  ['Volta com', 'O que vai chegar para o dono e quando (~ 20 min).'],
+  ['Parado', 'Linha vermelha com o motivo e o botão Resolver, que abre a trava.'],
+  ['Aprendizado do time', 'Aprovado de primeira subindo com o tempo.']]},
+ { id:'travas', n:6, img:'tela-08-v1', t:'Travas', d:'Cada bloqueio com o que ele prende e o que o destrava. Destravou, tudo que estava preso volta sozinho.', itens:[
+  ['Contadores', 'Abertas e resolvidas no mês.'],
+  ['Cartão de trava', 'Nome, projeto, motivo.', 'POST /v1/travas'],
+  ['Presas por esta trava', 'Os pedidos e demandas parados por ela, com miniatura.'],
+  ['O que destrava', 'A ação exata. Botão que resolve ali mesmo.', 'POST /v1/travas/:id/resolver'],
+  ['Mandar outro caminho', 'Quando o dono não pode destravar: o agente recebe a nota e procura outra forma.'],
+  ['Fluxo de dependência', 'O caminho até "No ar", com o ponto travado em vermelho.']]},
+ { id:'mudar-rumo', n:7, img:'tela-09-v1', t:'Mudar rumo', d:'O dono mudou de ideia no meio do caminho. Um toque pausa o que depende e avisa o líder.', itens:[
+  ['Nova direção', 'Texto ou voz (botão Falar).'],
+  ['O que vai pausar', 'Lista dos pedidos da mesma demanda que serão pausados.', 'campo demanda'],
+  ['Quem recebe', 'O líder do projeto. Opção de avisar o time todo.'],
+  ['Depois', 'O líder manda um novo plano para aprovar (recomendado) ou segue direto.'],
+  ['Confirmar', 'Mudar rumo em branco. Cancelar não muda nada.', 'evento rumo.mudado']]},
+ { id:'ja-aprovado', n:8, img:'tela-11-v1', t:'Já aprovado', d:'O histórico de tudo que o dono decidiu, com busca. É a memória do projeto.', itens:[
+  ['Busca e filtros', 'Por projeto, peça ou agente. Por resultado: Aprovado, Ajuste, Recusado, Mudou rumo.'],
+  ['Linha do tempo', 'Agrupada por dia, com miniatura, horário e a nota do dono.'],
+  ['O que o agente fez depois', 'Liga a decisão ao resultado.'],
+  ['Regras criadas', 'Regras que nasceram das notas do dono. Ver todas leva aos Cargos.']]},
+ { id:'conquistas', n:9, img:'tela-06-v1', t:'Conquistas do time', d:'A gamificação num lugar só. Calma, sem ranking de pessoas.', itens:[
+  ['Fila zerada', 'Anel e sequência de dias. Grade estilo calendário.', 'GET /v1/gamificacao'],
+  ['Nível do time', 'Pontos do time, aprovado de primeira, tempo médio, travas resolvidas.'],
+  ['Medalhas', 'Ganhas em branco, a ganhar apagadas.'],
+  ['Regras desta semana', 'O que o time aprendeu com as notas do dono.']]},
+ { id:'notificacao', n:11, img:'tela-10-v1', t:'Notificação e fila zerada', d:'O celular chama só quando precisa. Quando não há nada, a tela diz isso com clareza.', itens:[
+  ['Notificação', '"Precisa de você · projeto" com Aprovar e Abrir direto da tela bloqueada.'],
+  ['Trava resolvida', 'Aviso de que um agente voltou a trabalhar.'],
+  ['Fila zerada', 'Anel fechado, "Nada espera você agora".'],
+  ['Próximo pedido previsto', 'Estimativa a partir do "volta com" dos agentes.'],
+  ['Rodando agora', 'O que está em andamento, para o dono ficar tranquilo.']]},
+  { id:'prioridades', n:0, img:'tela-14-v1', t:'Prioridades e consumo', d:'A fila de projetos: um em foco por vez, fase por fase, e quanto crédito cada um está gastando.', itens:[
+  ['Um projeto por vez', 'Liga e desliga o modo foco.', 'POST /v1/prioridades'],
+  ['Fila arrastável', 'O primeiro fica EM FOCO; os outros esperam. Pausado sai da fila sem perder nada.', 'POST /v1/projetos/:id/estado'],
+  ['Barra da fase', 'Progresso da fase atual do projeto em foco.'],
+  ['Consumo da semana', 'Percentual usado, quando renova, gasto por projeto.', 'GET /v1/consumo'],
+  ['Ritmo', '"Ritmo atual acaba quinta": previsão a partir do gasto até agora.'],
+  ['Foco rápido', 'Resolver só um problema de outro projeto, por 30 min.', 'POST /v1/foco-rapido']]},
+ { id:'notificacoes', n:0, img:'tela-15-v1', t:'Notificações', d:'O dono escolhe o que interrompe, o que vira resumo e o que fica só na Central.', itens:[
+  ['Interrompe agora', 'Projeto em foco, urgente, trava grande.'],
+  ['Resumo', 'Agrupado por projeto, nos horários escolhidos.', 'GET /v1/resumo'],
+  ['Só na Central', 'O que é só acompanhamento.'],
+  ['Prévia do resumo', 'Com o botão Abrir em slides.'],
+  ['Não perturbe', 'Até a hora escolhida, só urgente interrompe.', 'POST /v1/config']]},
+];
+TELAS.forEach((t, i) => (t.n = i + 1));
+document.getElementById('lista-telas').innerHTML = TELAS.map((t) => `
+ <article class="tela" id="tela-${t.id}">
+  <div class="img ${t.cel ? 'cel' : ''}" data-zoom="mockups/${t.img}.jpg"><img loading="lazy" src="mockups/${t.img}.jpg" alt="Tela ${t.n}: ${esc(t.t)}"></div>
+  <div><span class="chip">Tela ${t.n} de ${TELAS.length}</span><h3 style="font-size:26px;margin-top:10px">${esc(t.t)}</h3><p class="sub">${esc(t.d)}</p>
+  <ol>${t.itens.map(([a, b, c]) => `<li><div><b>${esc(a)}</b><br><span class="sub">${esc(b)}</span>${c ? `<span class="dado">${esc(c)}</span>` : ''}</div></li>`).join('')}</ol></div>
+ </article>`).join('');
+
+const FLUXOS = [
+ ['Aprovar uma peça', [['Agente', 'termina a peça e gera prévia leve (360 px)'], ['Pedido', 'POST com vídeo dentro'], ['Central', 'cartão aparece ao vivo, celular notifica'], ['Kim', 'vê o vídeo e toca Aprovar'], ['Agente', 'recebe na hora e segue (ex.: Agendamento)']]],
+ ['Pedir ajuste', [['Kim', 'toca Pedir ajuste e escreve ou fala a nota'], ['Agente', 'recebe a nota'], ['Agente', 'refaz e manda v+1 como pedido novo'], ['Central', 'mostra v+1 com a anterior ao lado'], ['Time', 'a nota vira proposta de regra']]],
+ ['Mudar rumo', [['Kim', 'toca Mudar rumo e diz a nova direção'], ['Central', 'pausa os pedidos da mesma demanda'], ['Líder', 'recebe a direção e os pausados'], ['Líder', 'manda novo plano como Decisão'], ['Kim', 'aprova o plano e o time retoma']]],
+ ['Trava', [['Agente', 'não consegue seguir (falta acesso, falta material)'], ['Trava', 'criada com motivo e o que destrava'], ['Pedidos', 'ligados a ela ficam presos'], ['Kim', 'resolve ou manda outro caminho'], ['Central', 'solta os presos e avisa cada agente']]],
+ ['Agente sem webhook (plano B)', [['Agente', 'não tem endereço para receber'], ['Agente', 'pergunta a cada 1 a 5 min: GET /respostas?desde=N'], ['Central', 'devolve só o que é novo'], ['Agente', 'guarda o último N e segue'], ['Resultado', 'mesmo efeito, só mais lento']]],
+];
+document.getElementById('lista-fluxos').innerHTML = FLUXOS.map(([t, ps], i) => `<h3 style="margin-top:${i ? 26 : 14}px">${i + 1}. ${esc(t)}</h3><div class="flow">${ps.map(([a, b], j) => `${j ? '<div class="seta">→</div>' : ''}<div class="st vidro"><b>${esc(a)}</b><span>${esc(b)}</span></div>`).join('')}</div>`).join('');
+
+const DADOS = [
+ ['projetos', 'id, nome, fase, progresso, lider_agente, prioridade, estado (foco, espera, pausado, concluido), bolha, conselho, workspace_luna*'], ['pessoas', 'id, nome, papel (dono, aprovador, agente), token'], ['aprovadores', 'projeto, pessoa'],
+ ['agentes', 'id, nome, projeto, webhook, estado, fazendo_agora, progresso, volta_com, eta_min, visto_em'],
+ ['pedidos', 'id, projeto, setor, agente, tipo, titulo, contexto, prioridade, prazo, opcoes[], rec, materiais[], perguntas[], demanda, trava, estado, visto_em, criado, idem'],
+ ['respostas', 'pedido (único), pessoa, escolha, nota, criado'], ['travas', 'id, projeto, titulo, motivo, destrava, estado, criado, resolvido'],
+ ['eventos', 'seq (crescente), tipo, projeto, alvo, dados, criado'], ['entregas', 'id, agente, evento, tentativas, estado, ultimo_erro'], ['config', 'um_por_vez, rodizio_por_fase, foco_rapido, nao_perturbe, limite_semana_tokens'], ['consumo', 'agente, projeto, tokens, criado'], ['ligacoes', 'de, para, tipo (usa motor, depende de)'], ['regras*', 'id, agente, texto, pedido_origem, estado (proposta, aprovada)'],
+];
+document.getElementById('lista-dados').innerHTML = DADOS.map(([n, c]) => `<div class="card vidro"><h3>${esc(n)}</h3><p class="peq" style="overflow-wrap:anywhere">${esc(c)}</p></div>`).join('') + '<div class="card vidro"><p class="peq">* ainda não está na prova de conceito: entra na fase 4 (regras) e na ligação com a Luna (workspace_luna).</p></div>';
+
+const API = [
+ ['POST /v1/pedidos', 'agente', 'Cria pedido. Idempotency-Key evita duplicar.', '422 sem_material, titulo_vago, url_insegura'],
+ ['GET /v1/pedidos', 'dono, aprovador', 'Fila em ordem: prioridade, prazo, chegada. Filtros estado e projeto.', '401'],
+ ['POST /v1/pedidos/:id/visto', 'dono, aprovador', 'Marca como visto.', '404'],
+ ['POST /v1/pedidos/:id/resposta', 'dono, aprovador do projeto', 'aprovar, ajuste, recusar, mudar_rumo + nota.', '403, 409 ja_respondido, 422 nota_obrigatoria'],
+ ['GET /v1/agentes/:id/respostas?desde=N', 'agente', 'Plano B por polling.', ''],
+ ['POST /v1/agentes/:id/status', 'agente', 'Fazendo agora, progresso, volta com, eta.', '403'],
+ ['GET /v1/agentes', 'dono', 'Agentes ao vivo.', ''],
+ ['POST /v1/travas · /:id/resolver', 'agente cria · dono resolve', 'Prende e solta pedidos.', '403'],
+ ['GET /v1/radar', 'dono', 'Projetos com contagens, quem precisa primeiro.', ''],
+ ['GET /v1/gamificacao', 'dono', 'Fila zerada, decididos, aprovado %, tempo médio.', ''],
+ ['POST /v1/prioridades', 'dono', 'Ordem dos projetos, um por vez, rodízio por fase.', '403 so_dono'],
+ ['POST /v1/projetos/:id/concluir-fase', 'dono, aprovador', 'Fecha a fase; o foco segue ou passa ao próximo.', '403'],
+ ['POST /v1/projetos/:id/estado', 'dono', 'Pausar ou voltar para a fila.', '422'],
+ ['POST /v1/foco-rapido', 'dono', 'Foco temporário num projeto.', ''],
+ ['POST /v1/agentes/:id/consumo · GET /v1/consumo', 'agente · dono', 'Tokens por projeto, alerta aos 70%, previsão.', ''],
+ ['GET /v1/resumo', 'dono', 'Resumo agrupado do que não interrompeu.', ''],
+ ['GET /v1/mapa · POST /v1/ligacoes', 'dono', 'Bolhas, principal, time, conselho, ligações.', ''],
+ ['POST /v1/config', 'dono', 'Não perturbe, limite semanal, rodízio.', ''],
+ ['GET /v1/eventos', 'telas', 'SSE com Last-Event-ID. Sem SSE: JSON por polling.', ''],
+];
+document.getElementById('lista-api').innerHTML = API.map((r) => `<tr>${r.map((c, i) => `<td>${i === 0 ? `<code>${esc(c)}</code>` : esc(c)}</td>`).join('')}</tr>`).join('');
+
+const TESTES = ['T01 Agente cria pedido com material', 'T02 Aprovar peça sem vídeo ou imagem é recusado', 'T03 Título vago ("v2") é recusado', 'T04 URL insegura é recusada', 'T05 Mesmo pedido 2x não duplica', 'T06 Urgente no topo', 'T07 Agente não aprova o próprio pedido', 'T08 Aprovador de outro projeto não aprova', 'T09 Ajuste sem nota é recusado', 'T10 Resposta volta por webhook assinado', 'T11 Dois tocam juntos: só um vale', 'T12 Webhook fora do ar: tenta de novo e entrega', 'T13 Agente sem webhook puxa por polling', 'T14 Mudar rumo pausa a demanda e avisa o líder', 'T15 Trava prende e, resolvida, solta', 'T16 Pedido novo chega por SSE sem recarregar', 'T17 Reconexão recebe só o que perdeu', 'T18 Radar põe quem precisa primeiro', 'T19 Status do agente aparece ao vivo', 'T20 Gamificação calcula de decisões reais', 'T21 Carga: 500 pedidos, fila em 11 ms', 'T22 Sem token não entra', 'T23 Recusar sem motivo é recusado', 'E01 Navegador: chega ao vivo em 47 ms, vídeo mudo em loop, aprovar zera a fila', 'E02 Navegador: Ajuste sem nota avisa no cartão', 'E03 Navegador tamanho iPhone: uma coluna, botões de 44 px', 'E04 Navegador: conexão cai e volta sem perder pedido (corrigido)', 'P01 Um projeto por vez: só o primeiro fica em foco', 'P02 Agente não muda prioridade', 'P03 Fila: urgente, depois foco, depois prioridade', 'P04 Foco e urgente interrompem; o resto vai ao resumo', 'P05 Resumo agrupa e não repete', 'P06 Foco rápido interrompe e sobe na fila', 'P07 Não perturbe: só urgente interrompe', 'P08 Sem rodízio: o foco fica até o projeto acabar', 'P09 Com rodízio: foco passa ao próximo, o atual vai ao fim', 'P10 Projeto concluído sai da fila', 'P11 Consumo por projeto, alerta único aos 70%', 'P12 Mapa: cada bolha tem um principal', 'P13 Concluído ou pausado não volta ao foco (corrigido)', 'E05 Navegador: slides sem rolagem, animados, teclado A J R M, Recusar pede motivo', 'E06 Navegador celular: deslizar passa o slide'];
+document.getElementById('lista-testes').innerHTML = TESTES.map((t) => `<tr><td>${esc(t.slice(0, 3))}</td><td>${esc(t.slice(4))}</td><td class="ok">passou</td></tr>`).join('');
+
+const RISCOS = [
+ ['App da Luna é nativo (GPUI) e pode não mostrar tela web', 'Resolvido pela decisão do Kim: a Central mora só no celular (PWA)', '<span class="ok">não se aplica mais</span>', 'O app do computador só abre o link da Central'],
+ ['Agente não consegue chamar a API', 'Ferramenta nativa da Luna pedir_ao_dono', '<span class="amar">não: depende da Luna</span>', 'Skill com chamada HTTP; já funciona hoje na Central atual deste projeto'],
+ ['Resposta não chega ao agente', 'Webhook assinado com 5 tentativas', '<span class="ok">sim · T10, T12</span>', 'Agente puxa por polling · <span class="ok">sim · T13</span>'],
+ ['Tempo real bloqueado por rede ou proxy', 'SSE com reconexão', '<span class="ok">sim · T16, E04</span>', 'Polling a cada 10 s no mesmo endereço · <span class="ok">sim · T17</span>'],
+ ['Dois aprovadores decidem o mesmo pedido', 'Gravação condicional: só o primeiro vale', '<span class="ok">sim · T11</span>', 'O segundo recebe 409 e a tela tira o cartão'],
+ ['Vídeo não toca sozinho no iPhone (Safari)', 'muted + loop + playsinline + autoplay', '<span class="amar">só no Chromium · E03</span>', 'Mostrar a capa com botão de tocar; testar no iPhone do Kim antes da fase 1'],
+ ['Vídeo pesado trava o celular', 'Prévia de 360 px gerada pelo agente', '<span class="amar">regra, não testado em escala</span>', 'Servidor gera a prévia (ffmpeg) quando o agente não gerar'],
+ ['Notificação no iPhone (agora é o risco principal)', 'Push da PWA instalada na tela de início (iOS 16.4 ou mais novo)', '<span class="falha">não testado</span>', 'Aviso no WhatsApp, que a agente Luna já envia; testar no iPhone do Kim na fase 1'],
+ ['Status ao vivo fora do app (Live Activities, Dynamic Island), visto nas referências', 'PWA mostra status só com o app aberto e por notificação', '<span class="amar">limite conhecido: Live Activity exige app nativo de iOS</span>', 'Fase 1 a 3 como PWA; se a Luna quiser a Live Activity, faz um app iOS pequeno só para isso na fase 4'],
+ ['Volume: 10 projetos ao mesmo tempo', 'Índices por estado e projeto', '<span class="ok">sim · T21, 500 pedidos em 11 ms</span>', 'Paginar a fila em blocos de 50'],
+ ['Banco em produção diferente do testado', 'Postgres com os mesmos campos e a mesma gravação condicional', '<span class="amar">testado em SQLite</span>', 'Rodar os 23 testes da API contra o back novo antes de ligar'],
+ ['Consumo de crédito por projeto', 'A Luna já mede o uso por conta (Uso dos Agentes); o agente manda os tokens por tarefa', '<span class="ok">sim · P11 (cálculo)</span>', 'Se a Luna não separar por agente: ratear o uso da conta pelo tempo de cada agente'],
+ ['Um projeto por vez deixa agentes parados', 'Agentes livres ajudam o projeto em foco', '<span class="amar">regra do back, depende da Luna</span>', 'Projetos em espera andam só com tarefas que não pedem nada ao dono'],
+ ['Mapa com muitos nós fica ilegível', 'Agrupar por bolha e abrir uma bolha por vez', '<span class="amar">desenho, não testado com 500 nós</span>', 'Mostrar só a bolha em foco e as ligações dela'],
+ ['Pedido sem material ou com título vago', 'API recusa (422) e diz o que falta', '<span class="ok">sim · T02, T03</span>', 'Agente recebe o erro e corrige sozinho'],
+];
+document.getElementById('lista-riscos').innerHTML = RISCOS.map(([a, b, c, d]) => `<tr><td><b>${esc(a)}</b></td><td>${esc(b)}</td><td>${c}</td><td>${d}</td></tr>`).join('');
+
+const FASES = [
+ ['Fase 0', 'Agora', 'Proposta e prova', 'Esta página, 19 telas (5 no celular), protótipo, 42 testes, 40 referências, briefing do Kim respondido.', 'Kim aprova e envia à Luna.', ['Kim']],
+ ['Fase 1', 'Primeiro', 'Aprovar em slides + prioridade', 'App no celular (PWA): fila com material, slides com deslizar, 4 botões, volta ao agente, um projeto em foco, notificação em 3 níveis.', 'Os 36 testes do contrato passam no back da Luna; vídeo toca e notificação chega no iPhone do Kim; com 10 projetos rodando, só o foco interrompe.', ['Kim: front', 'Luna: back']],
+ ['Fase 2', 'Depois', 'Radar, Projeto e Travas', 'Visão de todos os projetos, fases, travas que prendem e soltam.', 'Kim encontra em 3 segundos qual projeto precisa dele, com 10 projetos rodando.', ['Kim: front', 'Luna: back']],
+ ['Fase 3', 'Depois', 'Agentes ao vivo, consumo e mapa', 'Status dos agentes, Já aprovado, consumo por projeto, mapa neural, tudo no celular.', 'Kim vê quem trabalha e quanto gastou sem abrir o computador.', ['Kim: front', 'Luna: back']],
+ ['Fase 4', 'Por último', 'Gamificação e aprendizado', 'Fila zerada, nível do time, conquistas, regras que viram Cargo.', 'Aprovado de primeira sobe mês a mês, medido de verdade.', ['Kim: front', 'Luna: back']],
+];
+document.getElementById('lista-fases').innerHTML = FASES.map(([n, q, t, o, p, w]) => `<div class="fase"><div><div class="n">${esc(n)}</div><span class="peq">${esc(q)}</span></div><div><h3>${esc(t)}</h3><p class="sub">${esc(o)}</p><p class="peq"><span class="dot dv"></span>Pronto quando: ${esc(p)}</p>${w.map((x) => `<span class="quem ${x.startsWith('Kim') ? 'qk' : 'ql'}">${esc(x)}</span>`).join('')}</div></div>`).join('');
+
+const dlg = document.getElementById('zoom');
+document.addEventListener('click', (e) => {
+  const z = e.target.closest('[data-zoom]');
+  if (z) { dlg.querySelector('img').src = z.dataset.zoom; try { dlg.showModal(); } catch { dlg.setAttribute('open', ''); } return; }
+  if (e.target === dlg || e.target.closest('dialog button')) dlg.close();
+  const c = e.target.closest('.copiar');
+  if (c) { const t = document.getElementById(c.dataset.c).textContent; navigator.clipboard?.writeText(t).then(() => (c.textContent = 'Copiado'), () => (c.textContent = 'Selecione e copie')); }
+});
+}
+</script>
+</body>
+</html>

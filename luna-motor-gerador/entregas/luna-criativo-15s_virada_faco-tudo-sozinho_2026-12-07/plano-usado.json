@@ -1,0 +1,50 @@
+{
+  "modelo": "virada",
+  "dor": "Hoje sou eu que faço tudo.",
+  "slug": "faco-tudo-sozinho",
+  "versao": "v1",
+  "camera": 1,
+  "_resolvido": {
+    "nome": "Virada",
+    "pedido": "Hoje sou eu que faço tudo.",
+    "frase1": [
+      "Antes,",
+      "sozinho."
+    ],
+    "frase2": [
+      "Agora,",
+      "um time."
+    ],
+    "tarefas": [
+      [
+        "Tarefa 1",
+        "Pesquisa."
+      ],
+      [
+        "Tarefa 2",
+        "Texto."
+      ],
+      [
+        "Tarefa 3",
+        "Arte."
+      ]
+    ],
+    "frase3": [
+      "O time faz",
+      "junto."
+    ],
+    "frase4": [
+      "Você",
+      "aprova."
+    ],
+    "modelo": "virada",
+    "dor": "Hoje sou eu que faço tudo.",
+    "slug": "faco-tudo-sozinho",
+    "versao": "v1",
+    "camera": 1,
+    "cta": [
+      "Veja mais no",
+      "link da bio"
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+ "nome": "Bolha de Motion · catálogo único (VMF)",
+ "atualizado": "2026-12-06T00:57-03:00",
+ "regra": "Tudo que é motion entra aqui: motor, componente, agente, skill, biblioteca. Qualquer chat ou demanda consulta este arquivo antes de criar motor novo.",
+ "itens": [
+  {
+   "nome": "Motor Resolutiva Mecânica Luna v1",
+   "tipo": "motor-combinador",
+   "faz": "Junta os motores abaixo num plano só; textos da lista viva de resolutivas; prévia antes do vídeo; QA",
+   "mecanica": "todas (orquestra)",
+   "onde": "projeto: claude/motion-vmf/motores/vmf_motor_resolutiva-mecanica-luna_* · Mac: Ferramentas/motores-de-motion/vmf_motor_resolutiva-mecanica-luna_v1",
+   "licenca": "nosso",
+   "status": "em uso"
+  },
+  {
+   "nome": "Base luna-criativo-v01 (Motor Luna v1)",
+   "tipo": "motor",
+   "faz": "Vidro canelado, holofote, trio tipográfico, palavra cromada, cartão que vira botão",
+   "mecanica": "gancho, problema, virada, CTA, respiro",
+   "onde": "projeto: claude/motion-vmf/motores/luna_motor_criativo-v01_base-aprovada_retencao-vidro · luna-motor/",
+   "licenca": "nosso",
+   "status": "aprovado pelo Kim"
+  },
+  {
+   "nome": "Motor de cenas: dor e solução",
+   "tipo": "motor",
+   "faz": "Pergunta, busca, revelação, vitrine, ação, painel, entrega, título e a nova intro pixelada do pedido; tema luna-vidro",
+   "mecanica": "pedido (pixel), prova, resultado",
+   "onde": "projeto: claude/motion-vmf/motores/luna_motor_cenas-dor-solucao_*",
+   "licenca": "nosso",
+   "status": "em uso"
+  },
+  {
+   "nome": "Montagem ao Vivo (gatinhos montando)",
+   "tipo": "motor",
+   "faz": "5 kits (site, CRM, automação, anúncio A/B, post); câmera calma; texturas; plano JSON",
+   "mecanica": "tela do app / mecânica",
+   "onde": "projeto: claude/motion-vmf/motores/vmf_motor_montagem-ao-vivo_* · Mac: Ferramentas/motores-de-motion",
+   "licenca": "nosso",
+   "status": "em uso"
+  },
+  {
+   "nome": "Agentes ao Vivo",
+   "tipo": "motor",
+   "faz": "Cursores com nome montam um site real",
+   "mecanica": "tela do app, prova",
+   "onde": "Mac: Ferramentas/motores-de-motion/vmf_motor_agentes-ao-vivo · skill motor-agentes-ao-vivo",
+   "licenca": "nosso",
+   "status": "pronto, sem som"
+  },
+  {
+   "nome": "Córtex",
+   "tipo": "motor",
+   "faz": "Baralho 3D, raios, leque de cards, som -14 LUFS",
+   "mecanica": "virada, resultado",
+   "onde": "Mac: Ferramentas/motores-de-motion/vmf_motor_cortex · skill motor-cortex",
+   "licenca": "nosso",
+   "status": "pronto"
+  },
+  {
+   "nome": "Perspectiva 3D",
+   "tipo": "motor",
+   "faz": "Palavras em perspectiva presas ao vídeo, pessoa na frente",
+   "mecanica": "gancho com pessoa",
+   "onde": "Mac: Ferramentas/motores-de-motion/vmf_motor_perspectiva-3d · skill motor-perspectiva-3d",
+   "licenca": "nosso",
+   "status": "pronto"
+  },
+  {
+   "nome": "Retenção (vidro + trio)",
+   "tipo": "motor",
+   "faz": "Trio tipográfico, cometa, anel, cruzes, cartão de vidro",
+   "mecanica": "gancho, respiro",
+   "onde": "Mac: Ferramentas/motores-de-motion/vmf_motor_retencao · skill motor-retencao",
+   "licenca": "nosso",
+   "status": "aprovado pelo Kim"
+  },
+  {
+   "nome": "Motion SaaS (com pacote Tipografia Cinética)",
+   "tipo": "motor",
+   "faz": "Frases, app 3D com cursores, prompt, resultado em pixels; blocos pixel, colagem, espiral, teclas, etiquetas",
+   "mecanica": "pedido (pixel original), virada, resultado",
+   "onde": "Google Drive: motor-saas-vmf.zip (id 1jdnERxO8gY8HjcFUgb_Z_sDLIBnCAs-n) · doc claude/motor-motion-saas.md",
+   "licenca": "nosso",
+   "status": "FALTA trazer para Ferramentas"
+  },
+  {
+   "nome": "Editorial Future Motion",
+   "tipo": "motor",
+   "faz": "Editorial 16:9 e 9:16",
+   "mecanica": "institucional",
+   "onde": "doc claude/motor-editorial-future-motion.md · biblioteca: luna-editorial",
+   "licenca": "nosso",
+   "status": "pronto"
+  },
+  {
+   "nome": "Palavra-objeto",
+   "tipo": "motor",
+   "faz": "Tela com palavra virando objeto",
+   "mecanica": "gancho",
+   "onde": "doc claude/motor-tela-palavra-objeto.md",
+   "licenca": "nosso",
+   "status": "falta voz real"
+  },
+  {
+   "nome": "Viral filme no notebook",
+   "tipo": "motor",
+   "faz": "Filme rodando num notebook 3D",
+   "mecanica": "prova, produto",
+   "onde": "doc claude/motor-viral-filme-no-notebook.md · skill motor-viral-notebook",
+   "licenca": "nosso",
+   "status": "pronto"
+  },
+  {
+   "nome": "Presenter reel",
+   "tipo": "motor",
+   "faz": "Palavras atrás da cabeça, ícones de vidro, contador",
+   "mecanica": "pessoa falando",
+   "onde": "Mac: Ferramentas/motores-de-motion/vmf_motor_presenter-reel · skill presenter-reel",
+   "licenca": "nosso",
+   "status": "falta clipe real"
+  },
+  {
+   "nome": "Edição automática",
+   "tipo": "kit",
+   "faz": "Moldes da edição automática de reel",
+   "mecanica": "corte de reel",
+   "onde": "Mac: Ferramentas/motores-de-motion/vmf_kit_edicao-automatica",
+   "licenca": "nosso",
+   "status": "pronto"
+  },
+  {
+   "nome": "Mecânica (antiga)",
+   "tipo": "motor",
+   "faz": "Tela do app",
+   "mecanica": "tela do app",
+   "onde": "Mac: Ferramentas/motores-de-motion/vmf_motor_mecanica",
+   "licenca": "nosso",
+   "status": "achado amador: trocado pela Montagem"
+  },
+  {
+   "nome": "Liquid Glass / Future Glass",
+   "tipo": "motor",
+   "faz": "Vidro líquido Apple: botões, cartões, lentes, ícones, nav",
+   "mecanica": "cartão do pedido, botão, CTA",
+   "onde": "GitHub privado kimribeiro2035-netizen/motor-liquid-glass-apple · projeto claude/liquid-glass-motor/ · Mac: Future Club Projetos/Future Glass",
+   "licenca": "plugin com licença própria (lib/ fora do GitHub)",
+   "status": "pronto"
+  },
+  {
+   "nome": "Agentic Motion Designer",
+   "tipo": "plugin",
+   "faz": "Aurora, depth, glow, kinetic type, text-fx, title-intros, transitions, UI in space",
+   "mecanica": "intro, transição",
+   "onde": "Mac: Ferramentas/motores-de-motion/licenciado_agentic-motion-designer_so-uso-interno",
+   "licenca": "LICENCIADO: só uso interno",
+   "status": "pronto"
+  },
+  {
+   "nome": "Studio Motion Luna (kit)",
+   "tipo": "kit",
+   "faz": "Kit de operação do estúdio de motion da Luna",
+   "mecanica": "operação",
+   "onde": "projeto: claude/studio-motion-luna-kit · skill studio-motion-luna-braco-direito",
+   "licenca": "nosso",
+   "status": "a conferir"
+  },
+  {
+   "nome": "Som Córtex (sfx claude-motion)",
+   "tipo": "componente",
+   "faz": "Whoosh, pop, click, chime, riser, impact, pad, master -14 LUFS",
+   "mecanica": "som de todos",
+   "onde": "dentro de cada motor: pasta sfx/",
+   "licenca": "MIT",
+   "status": "em uso"
+  },
+  {
+   "nome": "Biblioteca de Motions",
+   "tipo": "biblioteca",
+   "faz": "131 peças com pôster, marca, motor e status",
+   "mecanica": "referência interna",
+   "onde": "Mac: Downloads/Biblioteca de Motions (index.html) · skill biblioteca-motion",
+   "licenca": "nosso",
+   "status": "em uso"
+  },
+  {
+   "nome": "Referências de motion (coleta 15/10)",
+   "tipo": "referências",
+   "faz": "MP4 de tipografia, logo, transição, UI, títulos, reels",
+   "mecanica": "estudo",
+   "onde": "Mac: Downloads/motion-referencias (aprovar.html)",
+   "licenca": "de terceiros: só estudo",
+   "status": "em uso"
+  },
+  {
+   "nome": "Skills de motion",
+   "tipo": "skills",
+   "faz": "3d-animator, threejs, motion-design-lottiefiles, bang-motion, motionmaxxing, motion-gox, vfx-vmf, filme-produto-saas, remotion",
+   "mecanica": "apoio",
+   "onde": "conta do Claude (skills)",
+   "licenca": "várias",
+   "status": "em uso"
+  },
+  {
+   "nome": "Motor Motion SaaS original (Tipografia Cinética + Design Agente + Future Tech)",
+   "tipo": "motor",
+   "faz": "Promo de produto sem narração: pedido digitado, 'pesquisa' saindo do pixel, palavras cinéticas, telas, publicar, logo",
+   "mecanica": "plano JSON por cenas e batidas (BPM); render.mjs (puppeteer, --no-sandbox e swiftshader já ajustados) + som.py -14 LUFS; bloco 'saas' no Motor Resolutiva",
+   "onde": "projeto: motion-vmf/motores/vmf_motor_motion-saas_tipografia-cinetica-pixel-pesquisa_original-do-drive_2026-12-05 · Mac: Ferramentas/motores-de-motion/referencias/motor-saas-vmf",
+   "licenca": "interno VMF",
+   "status": "ligado ao Motor Resolutiva em 05/12"
+  },
+  {
+   "nome": "Motores da referência Squad (câmera, transições, letreiro, cor)",
+   "tipo": "pacote de motores",
+   "faz": "23 aprovados: órbita 3D, cartão de vidro que inclina, recuo que revela a grade, bokeh, whip, câmera que nunca para, mostrador 3D, travelling no gráfico, pixel, mergulho desfocado, cartão que vira, corte claro/escuro, palavra-herói neon, pequeno sobre grande, texto do desfoque, lista vira checklist, pílula que se desenha, contador, check no círculo, ícone gigante, CTA parado, cor por emoção, ritmo 1,7 s, glow+grão. Ajustar: C1 (cards Glass com gatos), C5 (gata Luna na bola), L5 (trocar motor de legenda). Fora: flash magenta.",
+   "mecanica": "câmera, transição, letreiro, ritmo",
+   "onde": "projeto: luna-motores/referencia-concorrente-squad_2026-12-06/squad-ref_motores-aprovados-pelo-kim_v1.json",
+   "licenca": "referência de terceiro: só o princípio, recriado por nós",
+   "status": "aprovado pelo Kim 06/12 03h58 UTC"
+  }
+ ]
+}
