@@ -1,0 +1,364 @@
+{
+ "nome": "Teste com vídeo de banco (Mixkit 34487)",
+ "duracao": 9.6,
+ "fps": 30,
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 4.8,
+   "arquivo": "../teste/bruto_banco_34487.mp4",
+   "inicio": 0,
+   "grade": {
+    "sat": 0.82,
+    "contraste": 1.06,
+    "brilho": 0.98,
+    "tom": [
+     0.96,
+     1.0,
+     0.98
+    ]
+   }
+  },
+  {
+   "de": 4.8,
+   "ate": 9.6,
+   "arquivo": "../teste/bruto_banco_34487.mp4",
+   "inicio": 4.8,
+   "grade": {
+    "sat": 0.82,
+    "contraste": 1.06,
+    "brilho": 0.98,
+    "tom": [
+     0.96,
+     1.0,
+     0.98
+    ]
+   }
+  }
+ ],
+ "elementos": [
+  {
+   "tipo": "notificacao",
+   "de": 0.15,
+   "ate": 1.95,
+   "x": 0.32,
+   "y": 0.07,
+   "z": -150,
+   "rotY": 18,
+   "rotX": -6,
+   "w": 0.62,
+   "nome": "julia.mont",
+   "texto": "Vai ter promoção de Natal?",
+   "hora": "2 h",
+   "entrada": {
+    "dur": 0.4,
+    "de": [
+     0.1,
+     -0.3
+    ]
+   },
+   "saida": {
+    "dur": 0.25
+   },
+   "paralaxe": 0.7
+  },
+  {
+   "tipo": "notificacao",
+   "de": 0.35,
+   "ate": 2.05,
+   "x": 0.7,
+   "y": 0.135,
+   "z": -60,
+   "rotY": -16,
+   "rotX": -6,
+   "w": 0.6,
+   "nome": "thiago.fid",
+   "texto": "Respondeu seu story: quando?",
+   "hora": "52 min",
+   "entrada": {
+    "dur": 0.4,
+    "de": [
+     0.2,
+     -0.35
+    ]
+   },
+   "saida": {
+    "dur": 0.25
+   },
+   "paralaxe": 0.7
+  },
+  {
+   "tipo": "notificacao",
+   "de": 0.55,
+   "ate": 2.15,
+   "x": 0.36,
+   "y": 0.2,
+   "z": 40,
+   "rotY": 14,
+   "rotX": -6,
+   "w": 0.64,
+   "nome": "everton.vm",
+   "texto": "Vcs vão fazer Black?",
+   "hora": "3 h",
+   "entrada": {
+    "dur": 0.4,
+    "de": [
+     -0.1,
+     -0.35
+    ]
+   },
+   "saida": {
+    "dur": 0.25
+   },
+   "paralaxe": 0.7
+  },
+  {
+   "tipo": "empilhado",
+   "de": 1.6,
+   "ate": 4.75,
+   "x": 0.025,
+   "y": 0.3,
+   "z": 60,
+   "rotY": 32,
+   "rotX": 4,
+   "alinhar": "esquerda",
+   "atras": false,
+   "linhas": [
+    {
+     "texto": "Antes",
+     "cor": "#D60705",
+     "tam": 130
+    },
+    {
+     "texto": "de",
+     "cor": "#FFFFFF",
+     "tam": 116,
+     "dx": 0.3
+    },
+    {
+     "texto": "te",
+     "cor": "#D60705",
+     "tam": 130
+    }
+   ],
+   "entrada": {
+    "tipo": "pop",
+    "passo": 0.1,
+    "dur": 0.26
+   },
+   "paralaxe": 0.8
+  },
+  {
+   "tipo": "arco",
+   "de": 2.7,
+   "ate": 4.75,
+   "x": 0.5,
+   "y": 0.12,
+   "z": 900,
+   "raio": 620,
+   "tam": 150,
+   "giro": -38,
+   "rotX": 10,
+   "rotZ": -14,
+   "atras": true,
+   "texto": "responder",
+   "cor": "#FFFFFF",
+   "entrada": {
+    "dur": 0.5
+   },
+   "giroEntrada": -30,
+   "gira": -4
+  },
+  {
+   "tipo": "cartao",
+   "de": 5.0,
+   "ate": 9.6,
+   "x": 0.15,
+   "y": 0.37,
+   "z": -80,
+   "w": 0.3,
+   "h": 0.22,
+   "rotY": 38,
+   "rotZ": -4,
+   "imagem": "img/tela1.jpg",
+   "entrada": {
+    "tipo": "voa",
+    "dur": 0.5,
+    "de": [
+     -0.6,
+     -0.2
+    ],
+    "rotY": 50
+   },
+   "paralaxe": 0.6
+  },
+  {
+   "tipo": "cartao",
+   "de": 5.35,
+   "ate": 9.6,
+   "x": 0.8,
+   "y": 0.15,
+   "z": 20,
+   "w": 0.3,
+   "h": 0.2,
+   "rotY": -36,
+   "rotZ": 3,
+   "imagem": "img/tela2.jpg",
+   "fase": 1.4,
+   "entrada": {
+    "tipo": "voa",
+    "dur": 0.5,
+    "de": [
+     0.6,
+     0.1
+    ],
+    "rotY": -50
+   },
+   "paralaxe": 0.35
+  },
+  {
+   "tipo": "plano",
+   "de": 6.0,
+   "ate": 9.6,
+   "x": 0.05,
+   "y": 0.6,
+   "z": 120,
+   "rotY": -16,
+   "rotX": -12,
+   "tam": 66,
+   "texto": "gravando e editando\ntudo pelo celular",
+   "entrada": {
+    "tipo": "digitar",
+    "dur": 1.3
+   },
+   "paralaxe": 0.3
+  },
+  {
+   "tipo": "plano",
+   "de": 7.6,
+   "ate": 9.6,
+   "x": 0.5,
+   "y": 0.9,
+   "z": 0,
+   "rotX": 0,
+   "alinhar": "centro",
+   "fonte": "Inter Tight",
+   "peso": 500,
+   "tam": 76,
+   "espaco": -0.04,
+   "texto": "Câmera profissional",
+   "entrada": {
+    "tipo": "digitar",
+    "dur": 0.8
+   },
+   "paralaxe": 0.3
+  }
+ ],
+ "legenda": {
+  "cor": "#ECA211",
+  "fonte": "Figtree",
+  "peso": 800,
+  "tam": 60,
+  "y": 0.735,
+  "palavras": [
+   {
+    "p": "Olha só",
+    "de": 0.2,
+    "ate": 0.7
+   },
+   {
+    "p": "quanta",
+    "de": 0.7,
+    "ate": 1.05
+   },
+   {
+    "p": "gente",
+    "de": 1.05,
+    "ate": 1.45
+   },
+   {
+    "p": "me chamou",
+    "de": 1.45,
+    "ate": 2.0
+   },
+   {
+    "p": "pedindo",
+    "de": 2.0,
+    "ate": 2.45
+   },
+   {
+    "p": "uma",
+    "de": 2.45,
+    "ate": 2.75
+   },
+   {
+    "p": "resposta.",
+    "de": 2.75,
+    "ate": 3.4
+   },
+   {
+    "p": "Impossível",
+    "de": 3.4,
+    "ate": 4.0
+   },
+   {
+    "p": "ignorar.",
+    "de": 4.0,
+    "ate": 4.75
+   },
+   {
+    "p": "Hoje",
+    "de": 4.9,
+    "ate": 5.3
+   },
+   {
+    "p": "dá pra",
+    "de": 5.3,
+    "ate": 5.7
+   },
+   {
+    "p": "fazer",
+    "de": 5.7,
+    "ate": 6.1
+   },
+   {
+    "p": "esse",
+    "de": 6.1,
+    "ate": 6.4
+   },
+   {
+    "p": "efeito",
+    "de": 6.4,
+    "ate": 6.9
+   },
+   {
+    "p": "gravando",
+    "de": 6.9,
+    "ate": 7.4
+   },
+   {
+    "p": "e editando",
+    "de": 7.4,
+    "ate": 7.9
+   },
+   {
+    "p": "sem",
+    "de": 7.9,
+    "ate": 8.2
+   },
+   {
+    "p": "câmera",
+    "de": 8.2,
+    "ate": 8.7
+   },
+   {
+    "p": "profissional.",
+    "de": 8.7,
+    "ate": 9.5
+   }
+  ]
+ },
+ "som": {
+  "voz": null
+ }
+}

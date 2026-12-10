@@ -1,0 +1,629 @@
+{
+ "nome": "Teste Córtex em marca VMF (estrutura da referência)",
+ "formato": "16:9",
+ "duracao": 28.0,
+ "fps": 30,
+ "borrao": {
+  "amostras": 4,
+  "obturador": 0.5
+ },
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 5.4,
+   "fundo": {
+    "tipo": "branco"
+   },
+   "camera": [
+    {
+     "t": 0,
+     "zoom": 0.96
+    },
+    {
+     "t": 5.4,
+     "zoom": 1.06,
+     "e": "lin"
+    }
+   ]
+  },
+  {
+   "de": 5.4,
+   "ate": 8.8,
+   "fundo": {
+    "tipo": "branco"
+   },
+   "camera": [
+    {
+     "t": 5.4,
+     "zoom": 1.12
+    },
+    {
+     "t": 6.2,
+     "zoom": 1.0,
+     "e": "out"
+    },
+    {
+     "t": 8.8,
+     "zoom": 1.04,
+     "e": "lin"
+    }
+   ]
+  },
+  {
+   "de": 8.8,
+   "ate": 11.4,
+   "fundo": {
+    "tipo": "degrade",
+    "cores": [
+     "#7C8CFF",
+     "#B79CFF",
+     "#9FE3E8",
+     "#C7B8FF"
+    ],
+    "base": "#C9C6FF",
+    "claro": 0.12
+   }
+  },
+  {
+   "de": 11.4,
+   "ate": 14.0,
+   "fundo": {
+    "tipo": "branco"
+   }
+  },
+  {
+   "de": 14.0,
+   "ate": 16.4,
+   "fundo": {
+    "tipo": "branco"
+   },
+   "camera": [
+    {
+     "t": 14.0,
+     "zoom": 1.0
+    },
+    {
+     "t": 16.4,
+     "zoom": 1.08,
+     "e": "lin"
+    }
+   ]
+  },
+  {
+   "de": 16.4,
+   "ate": 23.0,
+   "fundo": {
+    "tipo": "degrade",
+    "cores": [
+     "#FF9A3C",
+     "#FF5FA2",
+     "#7C8CFF",
+     "#FFC86B",
+     "#FF7A8A"
+    ],
+    "base": "#F7B7C8"
+   }
+  },
+  {
+   "de": 23.0,
+   "ate": 26.0,
+   "fundo": {
+    "tipo": "branco"
+   }
+  },
+  {
+   "de": 26.0,
+   "ate": 28.0,
+   "fundo": {
+    "tipo": "azul"
+   }
+  }
+ ],
+ "elementos": [
+  {
+   "tipo": "baralho",
+   "de": 0.1,
+   "ate": 5.4,
+   "x": 0.52,
+   "y": 0.42,
+   "z": 0,
+   "rotX": -30,
+   "rotY": -16,
+   "rotZ": 11,
+   "passo": 0.7,
+   "sobe": 110,
+   "explode": 4.95,
+   "entrada": {
+    "tipo": "corte"
+   },
+   "itens": [
+    {
+     "titulo": "Motion do zero",
+     "cor": [
+      "#4a4a52",
+      "#1f1f25"
+     ],
+     "icones": [
+      "clapper_board",
+      "film_frames",
+      "artist_palette"
+     ],
+     "objeto": "locked"
+    },
+    {
+     "titulo": "Apps separados",
+     "cor": [
+      "#c27c50",
+      "#7a4326"
+     ],
+     "icones": [
+      "mobile_phone",
+      "laptop",
+      "stopwatch"
+     ],
+     "objeto": "pig_face"
+    },
+    {
+     "titulo": "Fluxo travado",
+     "cor": [
+      "#5568c2",
+      "#2a3477"
+     ],
+     "icones": [
+      "gear",
+      "light_bulb",
+      "check_mark_button"
+     ],
+     "objeto": "gear"
+    },
+    {
+     "titulo": "Cor sem vida",
+     "cor": [
+      "#d6508a",
+      "#8e2251"
+     ],
+     "icones": [
+      "artist_palette",
+      "sparkles",
+      "film_frames"
+     ],
+     "objeto": "artist_palette"
+    },
+    {
+     "titulo": "Som no fim",
+     "cor": [
+      "#e05468",
+      "#8a1f2f"
+     ],
+     "icones": [
+      "musical_note",
+      "headphone",
+      "stopwatch"
+     ],
+     "objeto": "headphone"
+    }
+   ]
+  },
+  {
+   "tipo": "raios",
+   "de": 5.45,
+   "ate": 8.8,
+   "x": 0.5,
+   "y": 0.5,
+   "z": -400,
+   "entrada": {
+    "tipo": "corte"
+   },
+   "dur": 0.7
+  },
+  {
+   "tipo": "peca",
+   "de": 5.6,
+   "ate": 8.8,
+   "x": 0.43,
+   "y": 0.5,
+   "z": 200,
+   "tam": 330,
+   "texto": "VMF",
+   "cores": [
+    "#6FD3FF",
+    "#2F6BFF"
+   ],
+   "adesivo": "star",
+   "rotY": 8,
+   "entrada": {
+    "tipo": "pop",
+    "dur": 0.5,
+    "giro": -30
+   },
+   "flutua": 0.6
+  },
+  {
+   "tipo": "peca",
+   "de": 6.3,
+   "ate": 8.8,
+   "x": 0.6,
+   "y": 0.52,
+   "z": 180,
+   "tam": 310,
+   "texto": "Pack",
+   "cores": [
+    "#FFB35C",
+    "#FF5A1F"
+   ],
+   "adesivo": "hibiscus",
+   "rotY": -8,
+   "entrada": {
+    "tipo": "voa",
+    "dur": 0.55,
+    "de": [
+     0.5,
+     0.2
+    ],
+    "rotZ": 60
+   },
+   "flutua": 0.6,
+   "fase": 1.3
+  },
+  {
+   "tipo": "cursor",
+   "de": 6.5,
+   "ate": 8.8,
+   "pontos": [
+    {
+     "t": 6.6,
+     "x": 0.8,
+     "y": 0.95
+    },
+    {
+     "t": 7.25,
+     "x": 0.62,
+     "y": 0.6
+    }
+   ],
+   "cliques": [
+    7.35
+   ],
+   "tam": 70
+  },
+  {
+   "tipo": "texto",
+   "de": 8.9,
+   "ate": 9.9,
+   "x": 0.5,
+   "y": 0.5,
+   "texto": "Black Friday",
+   "tam": 120,
+   "peso": 500,
+   "gradiente": [
+    "#ffffff",
+    "#FFE3F1"
+   ],
+   "entrada": {
+    "tipo": "letras",
+    "passo": 0.045,
+    "dur": 0.35
+   },
+   "saida": {
+    "tipo": "blur",
+    "dur": 0.3
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": 10.0,
+   "ate": 11.4,
+   "x": 0.5,
+   "y": 0.5,
+   "texto": "VMF",
+   "tam": 170,
+   "peso": 500,
+   "cor": "#ffffff",
+   "entrada": {
+    "tipo": "blur",
+    "dur": 0.4
+   },
+   "caixa": {
+    "t": 10.35,
+    "cima": "do",
+    "baixo": "começa",
+    "cor": "#3D5BFF",
+    "corRotulo": "#ffffff"
+   }
+  },
+  {
+   "tipo": "objeto",
+   "de": 10.5,
+   "ate": 11.4,
+   "x": 0.64,
+   "y": 0.36,
+   "z": 100,
+   "emoji": "sparkles",
+   "tam": 130,
+   "sombra": false,
+   "entrada": {
+    "tipo": "pop"
+   },
+   "flutua": 1
+  },
+  {
+   "tipo": "texto",
+   "de": 11.5,
+   "ate": 14.0,
+   "x": 0.36,
+   "y": 0.46,
+   "texto": "paga",
+   "tam": 170,
+   "peso": 600,
+   "gradiente": [
+    "#F6B73C",
+    "#58C6F0",
+    "#7C8CFF"
+   ],
+   "entrada": {
+    "tipo": "sobe"
+   },
+   "caixa": {
+    "t": 11.9,
+    "cima": "Você",
+    "baixo": "só uma vez",
+    "cor": "#58A6FF"
+   }
+  },
+  {
+   "tipo": "objeto",
+   "de": 11.6,
+   "ate": 14.0,
+   "x": 0.64,
+   "y": 0.5,
+   "z": 60,
+   "emoji": "pig_face",
+   "tam": 420,
+   "entrada": {
+    "tipo": "pop",
+    "dur": 0.5
+   },
+   "flutua": 0.8
+  },
+  {
+   "tipo": "chuva",
+   "de": 11.8,
+   "ate": 14.0,
+   "emoji": "coin",
+   "n": 14,
+   "tam": 110,
+   "espalha": 1.6
+  },
+  {
+   "tipo": "texto",
+   "de": 14.05,
+   "ate": 16.4,
+   "x": 0.36,
+   "y": 0.47,
+   "texto": "Zero",
+   "tam": 330,
+   "peso": 700,
+   "cor": "#121214",
+   "espaco": -0.05,
+   "entrada": {
+    "tipo": "blur",
+    "dur": 0.45
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": 14.3,
+   "ate": 16.4,
+   "x": 0.27,
+   "y": 0.64,
+   "texto": "taxa mensal",
+   "tam": 44,
+   "peso": 500,
+   "cor": "#333",
+   "alinhar": "esquerda",
+   "entrada": {
+    "tipo": "sobe"
+   }
+  },
+  {
+   "tipo": "toro",
+   "de": 14.1,
+   "ate": 16.4,
+   "x": 0.7,
+   "y": 0.47,
+   "z": 350,
+   "raio": 200,
+   "cor": "#2F8BFF",
+   "entrada": {
+    "tipo": "voa",
+    "de": [
+     0.6,
+     0.1
+    ],
+    "dz": -600,
+    "dur": 0.6
+   },
+   "inclina": 30
+  },
+  {
+   "tipo": "toro",
+   "de": 14.2,
+   "ate": 16.4,
+   "x": 0.06,
+   "y": 0.78,
+   "z": 600,
+   "raio": 170,
+   "cor": "#FF8A2A",
+   "entrada": {
+    "tipo": "voa",
+    "de": [
+     -0.5,
+     0.3
+    ],
+    "dz": -400,
+    "dur": 0.6
+   },
+   "inclina": -25,
+   "giroY": -20
+  },
+  {
+   "tipo": "leque",
+   "de": 16.5,
+   "ate": 23.0,
+   "x": 0.6,
+   "y": 0.5,
+   "z": 0,
+   "passo": 1.25,
+   "w": 660,
+   "h": 780,
+   "entrada": {
+    "tipo": "corte"
+   },
+   "itens": [
+    {
+     "titulo": "VMF Captions",
+     "texto": "Legenda animada no tempo da fala,\nsem sair do seu fluxo.",
+     "emoji": "gem_stone",
+     "matiz": 0,
+     "pastel": [
+      "#FFE5D2",
+      "#FFD0B0"
+     ]
+    },
+    {
+     "titulo": "Íris, a IA do VMF",
+     "texto": "Descreva a ideia e ela monta\no ritmo do seu vídeo.",
+     "emoji": "gem_stone",
+     "matiz": 60,
+     "pastel": [
+      "#ECE3FF",
+      "#D7C8FF"
+     ]
+    },
+    {
+     "titulo": "Pack de LUTs",
+     "texto": "Cor de cinema em um clique,\npara pele e cenário.",
+     "emoji": "gem_stone",
+     "matiz": 200,
+     "pastel": [
+      "#E2EAFF",
+      "#C9D6FF"
+     ]
+    },
+    {
+     "titulo": "Presets de motion",
+     "texto": "Transições e títulos prontos\npara arrastar e soltar.",
+     "emoji": "gem_stone",
+     "matiz": 120,
+     "pastel": [
+      "#DDF7E6",
+      "#BDEFCF"
+     ]
+    },
+    {
+     "titulo": "VMF Trilhas",
+     "texto": "Trilhas e efeitos que cortam\nno tempo da edição.",
+     "emoji": "gem_stone",
+     "matiz": 290,
+     "pastel": [
+      "#FFE0EC",
+      "#FFC6DA"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "texto",
+   "de": 23.05,
+   "ate": 26.0,
+   "x": 0.5,
+   "y": 0.36,
+   "texto": "pronto para virar a",
+   "tam": 96,
+   "peso": 600,
+   "cor": "#121214",
+   "entrada": {
+    "tipo": "sobe"
+   }
+  },
+  {
+   "tipo": "toggle",
+   "de": 23.4,
+   "ate": 26.0,
+   "x": 0.36,
+   "y": 0.6,
+   "tam": 230,
+   "liga": 24.4,
+   "entrada": {
+    "tipo": "pop"
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": 23.7,
+   "ate": 26.0,
+   "x": 0.6,
+   "y": 0.6,
+   "texto": "chave",
+   "tam": 180,
+   "peso": 700,
+   "cor": "#121214",
+   "entrada": {
+    "tipo": "blur"
+   }
+  },
+  {
+   "tipo": "cursor",
+   "de": 23.8,
+   "ate": 26.0,
+   "pontos": [
+    {
+     "t": 23.8,
+     "x": 0.55,
+     "y": 0.95
+    },
+    {
+     "t": 24.3,
+     "x": 0.37,
+     "y": 0.63
+    }
+   ],
+   "cliques": [
+    24.35
+   ],
+   "tam": 64
+  },
+  {
+   "tipo": "texto",
+   "de": 26.05,
+   "ate": 28.0,
+   "x": 0.5,
+   "y": 0.46,
+   "texto": "VMF",
+   "tam": 190,
+   "peso": 700,
+   "cor": "#ffffff",
+   "entrada": {
+    "tipo": "blur"
+   }
+  },
+  {
+   "tipo": "texto",
+   "de": 26.35,
+   "ate": 28.0,
+   "x": 0.5,
+   "y": 0.6,
+   "texto": "Black Friday · o pack completo",
+   "tam": 40,
+   "peso": 500,
+   "cor": "#EAF1FF",
+   "entrada": {
+    "tipo": "sobe"
+   }
+  }
+ ],
+ "som": {
+  "cama": 0.05,
+  "tom": "D"
+ }
+}
